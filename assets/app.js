@@ -40,8 +40,6 @@ function render(){
   $('leadlinks').innerHTML=stat(lead)+links(lead);
   $('stories').innerHTML=rest.map((s,k)=>`<article class="card ${s.color}">${media(s,k+1)}<div class="body"><span><span class="tag">${esc(t(s.tag))}</span></span><h3>${esc(t(s.title))}</h3><p>${esc(t(s.summary))}</p>${by(s)}${stat(s)}${links(s)}</div></article>`).join('');
   $('quick').innerHTML=(data.quick||[]).map(q=>`<a class="hit ${q.color}" href="${esc(q.url)}" target="_blank" rel="noopener"><b>${esc(t(q.title))}</b><span>${esc(t(q.text))}</span></a>`).join('');
-  $('quote').hidden=!data.quote;
-  if(data.quote)$('quote').innerHTML=`“${esc(t(data.quote.text))}”<br><a href="${esc(data.quote.url)}" target="_blank" rel="noopener">${esc(u.read)} ${lang==='he'?'←':'→'}</a>`;
   const fl=(data.flash||[]).map(f=>`<a class="fi" href="${esc(f.url)}" target="_blank" rel="noopener"><span class="fwho">${esc(t(f.who))} <span>· ${esc(t(f.role))}</span></span><span class="ft">${esc(t(f.text))}</span><span class="ftime">${esc(rel(f.time))}</span></a>`).join('');
   $('flash').innerHTML=fl+fl.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ');
   requestAnimationFrame(()=>{const w=$('flash').scrollWidth/2;$('flash').style.animationDuration=Math.max(20,w/35)+'s'});
