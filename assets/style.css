@@ -115,3 +115,23 @@ dialog::backdrop{background:#000c}
 .sec{font-weight:900}
 .hit b{font-weight:800}
 .media:has(.play) .num{padding-bottom:70px}
+
+/* data growth chart */
+.dg{margin-top:20px;padding-top:18px;border-top:1px solid #ffffff1f}
+.dg h2{margin:0;font-size:20px;font-weight:900}
+.dgbig{margin:6px 0 4px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.dgbig b{font-size:44px;font-weight:900;color:#ffb400;line-height:1;direction:ltr}
+.dgbig span{font-size:14px;color:#d8d6cf;flex:1 1 120px}
+#dgc{width:100%;display:block;overflow:visible;direction:ltr}
+.dgl{fill:none;stroke:#ffb400;stroke-width:3;stroke-linecap:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 2.4s ease-out forwards}
+.dgl.dash{stroke-dasharray:5 6;stroke-dashoffset:0;opacity:0;animation:fade .8s 2.2s forwards}
+.dga{opacity:0;animation:fade 1.2s 1s forwards}
+.dgm{stroke:#ffffff55;stroke-width:1;stroke-dasharray:2 4}
+.dgt{fill:#e6261f;font-size:11px;font-weight:700}
+.dgp{fill:#ffb400;stroke:#1f1e1d;stroke-width:2}.dgp.f{fill:#1f1e1d;stroke:#ffb400}
+.dgv{fill:#fff;font-size:12px;font-weight:800}
+.dgy{fill:#a7a59d;font-size:11px}
+.dgk{margin:8px 0 0;font-size:15px;line-height:1.45;color:#f0eee6}
+.dg .snote a{color:#ffb400}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.dgl,.dga,.dgl.dash{animation:none;opacity:1;stroke-dashoffset:0}}

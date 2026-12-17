@@ -1,7 +1,7 @@
 {
 const UI={
-  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',yesterday:'אתמול',read:'לכתבה',src:'מקור: ',switch:'English',title:'מה חדש ב-AI',locale:'he-IL'},
-  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',yesterday:'Yesterday',read:'Read more',src:'Source: ',switch:'עברית',title:"What's new in AI",locale:'en-US'}
+  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',dgt:'הפיצוץ של הדאטה',dgs:'יותר מידע נוצר בעולם בשנה מאשר ב-2010',dgn:'זטה-בייט בשנה (ZB). קו מקווקו: תחזית.',dgk:(a,b)=>`מאז ש-ChatGPT יצא, כמות המידע שנוצר בשנה כמעט הוכפלה: מ-${a} ל-${b} זטה-בייט. זטה-בייט אחד הוא מיליארד טרה-בייט.`,dga:'גרף: כמות המידע שנוצר בעולם בכל שנה, 2010 עד 2028',yesterday:'אתמול',read:'לכתבה',src:'מקור: ',switch:'English',title:'מה חדש ב-AI',locale:'he-IL'},
+  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',dgt:'The data explosion',dgs:'more data created per year than in 2010',dgn:'Zettabytes per year (ZB). Dashed: forecast.',dgk:(a,b)=>`Since ChatGPT launched, the data the world creates each year has nearly doubled, from ${a} to ${b} ZB. One zettabyte is a billion terabytes.`,dga:'Chart: data created worldwide per year, 2010 to 2028',yesterday:'Yesterday',read:'Read more',src:'Source: ',switch:'עברית',title:"What's new in AI",locale:'en-US'}
 };
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -48,8 +48,31 @@ function render(){
     $('stocks').innerHTML=st.items.map(x=>{const c=x.pct>0.005?'up':x.pct<-0.005?'down':'flat',a=c==='up'?'▲':c==='down'?'▼':'■',sg=x.chg>0?'+':'';
       return `<li><span class="sname">${esc(t(x.name))} <span class="ssym">${esc(x.sym)}</span></span><span class="sprice">$${Number(x.price).toFixed(2)}</span><span class="schg ${c}">${a} ${sg}${Number(x.pct).toFixed(2)}% (${sg}${Number(x.chg).toFixed(2)})<i style="width:${Math.max(4,Math.abs(x.pct)/mx*90)}px"></i></span></li>`}).join('');
   }
+  drawDG();
   $('sources').innerHTML=(data.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ');
 }
+let DG=null;
+function drawDG(){
+  const svg=$('dgc');if(!DG||!svg)return;
+  const u=UI[lang],P=DG.points,last=P.filter(p=>!p[2]).pop(),cg=P.find(p=>p[0]===2022),now=P.find(p=>p[0]===2025);
+  $('dgx').textContent='×'+Math.round(now[1]/P[0][1]);
+  $('dgk').textContent=u.dgk(cg[1],now[1]);
+  $('dgsrc').innerHTML=DG.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ');
+  svg.setAttribute('aria-label',u.dga);
+  const W=svg.clientWidth||260,H=200,pl=8,pr=8,pt=22,pb=22,x0=2010,x1=2028,ymax=420;
+  const rtl=false,X=y=>{const f=(y-x0)/(x1-x0);return pl+(rtl?1-f:f)*(W-pl-pr)},Y=v=>pt+(1-v/ymax)*(H-pt-pb);
+  const pts=P.map(p=>[X(p[0]),Y(p[1])]);
+  const curve=a=>a.map((p,i)=>{if(!i)return `M${p[0]},${p[1]}`;const q=a[i-1],mx=(q[0]+p[0])/2;return `C${mx},${q[1]} ${mx},${p[1]} ${p[0]},${p[1]}`}).join('');
+  const ai=P.findIndex(p=>p[2]),act=pts.slice(0,ai),fc=pts.slice(ai-1);
+  const area=curve(pts)+`L${pts.at(-1)[0]},${Y(0)}L${pts[0][0]},${Y(0)}Z`;
+  const mk=DG.marks.map(m=>{const x=X(m.year);return `<line x1="${x}" x2="${x}" y1="${pt-6}" y2="${Y(0)}" class="dgm"/><text x="${x}" y="${pt-10}" text-anchor="middle" class="dgt">${esc(m[lang])}</text>`}).join('');
+  const lab=[P[0],cg,now,P.at(-1)].map(p=>{const x=X(p[0]),y=Y(p[1]);return `<circle cx="${x}" cy="${y}" r="4" class="dgp${p[2]?' f':''}"/><text x="${x}" y="${y-9}" text-anchor="${p===P[0]?(rtl?'end':'start'):p===P.at(-1)?(rtl?'start':'end'):'middle'}" class="dgv">${p[1]}</text>`}).join('');
+  const yr=[2010,2016,2022,2028].map(y=>`<text x="${X(y)}" y="${H-4}" text-anchor="middle" class="dgy">${y}</text>`).join('');
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('height',H);
+  svg.innerHTML=`<defs><linearGradient id="dgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb400" stop-opacity=".55"/><stop offset="1" stop-color="#ffb400" stop-opacity="0"/></linearGradient></defs><path d="${area}" fill="url(#dgf)" class="dga"/>${mk}<path d="${curve(act)}" class="dgl"/><path d="${curve(fc)}" class="dgl dash"/>${lab}${yr}`;
+}
+fetch('data/data-growth.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{DG=j;drawDG()}).catch(()=>{const e=document.querySelector('.dg');if(e)e.hidden=true});
+new ResizeObserver(()=>drawDG()).observe($('dgc'));
 function rel(d){if(!data)return d;const diff=Math.round((new Date(data.date)-new Date(d))/864e5);return diff===0?UI[lang].today:diff===1?UI[lang].yesterday:fmt(d,true)}
 function fmt(d,short){const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString(UI[lang].locale,short?{day:'numeric',month:'short',year:'numeric'}:{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
 
