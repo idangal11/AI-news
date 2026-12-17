@@ -1,7 +1,7 @@
 {
 const UI={
-  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',yesterday:'אתמול',read:'לכתבה',switch:'English',title:'מה חדש ב-AI',locale:'he-IL'},
-  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',yesterday:'Yesterday',read:'Read more',switch:'עברית',title:"What's new in AI",locale:'en-US'}
+  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',yesterday:'אתמול',read:'לכתבה',src:'מקור: ',switch:'English',title:'מה חדש ב-AI',locale:'he-IL'},
+  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',yesterday:'Yesterday',read:'Read more',src:'Source: ',switch:'עברית',title:"What's new in AI",locale:'en-US'}
 };
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -9,6 +9,7 @@ let lang=location.hash==='#en'?'en':(localStorage.getItem('lang')||'he');
 let day=null,data=null,days=[];
 
 const t=o=>o&&typeof o==='object'?(o[lang]??o.he??o.en):o;
+const by=s=>s.links&&s.links[0]?`<p class="by">${esc(UI[lang].src+t(s.links[0].label))}</p>`:'';
 const links=s=>`<div class="links">${(s.links||[]).map(l=>`<a class="${l.video?'v':''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t(l.label))}</a>`).join('')}</div>`;
 const media=(s,i)=>{
   if(!s.image&&!s.big)return '';
@@ -28,10 +29,11 @@ function render(){
   if(!data)return;
   $('date').textContent=fmt(data.date);
   $('headline').textContent=t(data.headline);
+  $('sub').textContent=t(data.sub)||'';
   const [lead,...rest]=data.stories;
   $('lead').className=`lead ${lead.color}`;
-  $('lead').innerHTML=`${media(lead,0)}<div><span class="tag">${esc(t(lead.tag))}</span><h2>${esc(t(lead.title))}</h2><p>${esc(t(lead.summary))}</p>${stat(lead)}${links(lead)}</div>`;
-  $('stories').innerHTML=rest.map((s,k)=>`<article class="card ${s.color}">${media(s,k+1)}<div class="body"><span><span class="tag">${esc(t(s.tag))}</span></span><h3>${esc(t(s.title))}</h3><p>${esc(t(s.summary))}</p>${stat(s)}${links(s)}</div></article>`).join('');
+  $('lead').innerHTML=`${media(lead,0)}<div><span class="tag">${esc(t(lead.tag))}</span><h2>${esc(t(lead.title))}</h2><p>${esc(t(lead.summary))}</p>${by(lead)}${stat(lead)}${links(lead)}</div>`;
+  $('stories').innerHTML=rest.map((s,k)=>`<article class="card ${s.color}">${media(s,k+1)}<div class="body"><span><span class="tag">${esc(t(s.tag))}</span></span><h3>${esc(t(s.title))}</h3><p>${esc(t(s.summary))}</p>${by(s)}${stat(s)}${links(s)}</div></article>`).join('');
   $('quick').innerHTML=(data.quick||[]).map(q=>`<a class="hit ${q.color}" href="${esc(q.url)}" target="_blank" rel="noopener"><b>${esc(t(q.title))}</b><span>${esc(t(q.text))}</span></a>`).join('');
   $('quote').hidden=!data.quote;
   if(data.quote)$('quote').innerHTML=`“${esc(t(data.quote.text))}”<br><a href="${esc(data.quote.url)}" target="_blank" rel="noopener">${esc(u.read)} ${lang==='he'?'←':'→'}</a>`;

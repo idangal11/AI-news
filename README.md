@@ -11,6 +11,7 @@ A daily briefing on what's new in the AI world, in Hebrew (main) and English.
 - Images for a day go in `assets/img/YYYY-MM-DD/`. Remote image URLs also work.
 - `flash`: running flashes (who, role, text, time, url) shown as a ynet-style strip.
 - `stocks`: daily closing snapshot (asOf + items with sym, name, price, chg, pct) shown in the sidebar.
+- Writing style (Hebrew): ynet-like. Punchy headlines, often "quote: point" or "number: point", bold and tight; a one-line `sub` under the day headline; summaries as short news subtitles.
 - A story can have `video` (`{"type":"youtube","id":...}` or `{"type":"mp4","src":...}`) and a `big` number callout.
 
 ## Run locally

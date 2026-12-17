@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "headline": {
-    "he": "גוגל משיקה בינה מלאכותית להגנת סייבר, ג'מיני לומד לדבר כמו בן אדם, וסרטוני AI מגיעים ל-45 שניות",
+    "he": "גוגל חושפת נשק נגד האקרים, ג'מיני מדבר כמו בן אדם: יום סוער בעולם ה-AI",
     "en": "Google ships a cyber-defense AI, Gemini learns to talk like a person, and AI video reaches 45 seconds"
   },
   "stories": [
@@ -12,11 +12,11 @@
         "en": "Voice"
       },
       "title": {
-        "he": "ג'מיני יכול עכשיו להקשיב, לראות ולדבר בו-זמנית",
+        "he": "\"אפשר לקטוע אותו באמצע\": ג'מיני מדבר עכשיו כמו בן אדם",
         "en": "Gemini can now listen, watch and talk at the same time"
       },
       "summary": {
-        "he": "Gemini Live Duplex 1 הוא מודל \"דו-כיווני מלא\": אפשר לקטוע אותו, לדבר מעליו ולהראות לו וידאו בזמן שהוא עונה, ממש כמו בשיחה אמיתית.",
+        "he": "המודל החדש של גוגל, Gemini Live Duplex 1, מקשיב, רואה ומדבר בו-זמנית. אפשר לדבר מעליו, להראות לו וידאו בזמן שהוא עונה ולנהל איתו שיחה אמיתית, בלי לחכות לתור",
         "en": "Gemini Live Duplex 1 is a full-duplex model: you can interrupt it, talk over it and show it video while it answers, like a real conversation."
       },
       "image": "assets/img/2026-12-17/duplex.jpg",
@@ -41,11 +41,11 @@
         "en": "Security"
       },
       "title": {
-        "he": "גוגל DeepMind משיקה את Gemini Titanium, בינה מלאכותית להגנת סייבר",
+        "he": "100 פרצות קריטיות ב-48 שעות: הנשק החדש של גוגל נגד האקרים",
         "en": "Google DeepMind launches Gemini Titanium, an AI built for cyber defense"
       },
       "summary": {
-        "he": "מודל חזית שנבנה כדי למצוא ולתקן פרצות תוכנה לפני שהתוקפים מגיעים אליהן. לפי גוגל, הוא מוצא פי 5 יותר פרצות בכרום ממודלים מתחרים. הגישה מוגבלת לצוותי אבטחה וממשלות מאושרים.",
+        "he": "Google DeepMind חושפת את Gemini Titanium, מודל שנבנה לצוד פרצות תוכנה לפני שהתוקפים מגיעים אליהן. לפי גוגל, הוא מוצא פי 5 יותר פרצות בכרום ממודלים מתחרים. הגישה? רק לצוותי אבטחה וממשלות מאושרים",
         "en": "A frontier model built to find and fix software flaws before attackers do. Google says it finds 5x more Chrome flaws than rival models. Access is limited to approved security teams and governments."
       },
       "image": "https://lh3.googleusercontent.com/FpsIRBmLy0GGmtCoom7VHHqdP4oJIxt443kJKcG5aB61XwsjGr75ZggzUa75Lk8XHssQe5ZCDOQpAIIw_TerTqWSbUlRdKhm6VSeZxNUi4YK-GBJ=w704-h704-n-nu",
@@ -73,11 +73,11 @@
         "en": "Agents"
       },
       "title": {
-        "he": "אנתרופיק מריצה 43,000 סוכני AI במקביל",
+        "he": "43 אלף סוכנים במקביל: כך נראית העבודה באנתרופיק",
         "en": "Anthropic runs 43,000 AI agents at once"
       },
       "summary": {
-        "he": "בערך 8 סוכנים לכל עובד. לפי הדוח, צוותי סוכנים גדולים מסיימים משימות מחקר הרבה יותר מהר. בנוסף, לפי הדיווחים אנתרופיק מבקשת כ-17 מיליארד דולר ממלווים כדי לקנות שבבי Nvidia.",
+        "he": "8 סוכני AI לכל עובד, וזינוק של פי 500 בשעות העבודה שלהם בתוך שנה. במקביל מדווח שהחברה מבקשת 17 מיליארד דולר ממלווים כדי לקנות עוד שבבים של Nvidia",
         "en": "About 8 agents per employee. Bigger agent teams finish research tasks much faster, the report says. Anthropic is also reportedly seeking about $17B from lenders to buy Nvidia chips."
       },
       "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
@@ -117,11 +117,11 @@
         "en": "Music"
       },
       "title": {
-        "he": "Lyria 4 של גוגל הופך את ההקלטות שלכם לשירים שלמים",
+        "he": "מקליטים, והוא מפיק שיר שלם: Lyria 4 של גוגל כבר כאן",
         "en": "Google Lyria 4 turns your recordings into full songs"
       },
       "summary": {
-        "he": "המודל מתכנן שיר קטע אחר קטע, כך שאפשר לערוך רק את הפזמון, להחליף כלי אחד או לשנות ז'אנר בלי לייצר הכול מחדש. זמין באפליקציית ג'מיני, ב-AI Studio וב-API.",
+        "he": "מודל המוזיקה החדש מתכנן שיר קטע אחר קטע: אפשר לערוך רק את הפזמון, להחליף כלי אחד או לשנות ז'אנר, בלי להתחיל מאפס. זמין כבר באפליקציית ג'מיני, ב-AI Studio וב-API",
         "en": "It plans a song section by section, so you can edit only the chorus, swap one instrument or change genre without regenerating everything. Rolling out in the Gemini app, AI Studio and the API."
       },
       "image": "assets/img/2026-12-17/lyria.jpg",
@@ -142,11 +142,11 @@
         "en": "Video"
       },
       "title": {
-        "he": "סרטוני AI מגיעים ל-45 שניות: Kling 4.5 מצטרף למרוץ",
+        "he": "45 שניות של קולנוע: מלחמת המחירים בסרטוני AI מתחממת",
         "en": "AI video hits 45 seconds as Kling 4.5 joins the race"
       },
       "summary": {
-        "he": "Kling 4.5 Preview של Kuaishou מייצר קליפים של עד 45 שניות, שישה ימים אחרי שעליבאבא הגיעה לאותו אורך. מלחמת מחירים בווידאו AI בעיצומה.",
+        "he": "Kuaishou הסינית משיקה את Kling 4.5, שמייצר קליפים של עד 45 שניות, שישה ימים בלבד אחרי שעליבאבא הגיעה לאותו אורך. ויש גם מצב טיוטה זול במיוחד",
         "en": "Kuaishou's Kling 4.5 Preview makes clips up to 45 seconds, six days after Alibaba reached the same length. An AI video price war is on."
       },
       "image": "https://media.zenfs.com/en/thestreet_881/07f23ce9287ed635395b436f6b05dcdf.jpg",
@@ -174,11 +174,11 @@
         "en": "Math"
       },
       "title": {
-        "he": "עבודה של OpenAI טוענת להוכחה של השערת ביל",
+        "he": "בעיה בת 33 שנה, פרס של מיליון דולר: האם ה-AI פיצח את השערת ביל?",
         "en": "OpenAI-authored work claims a proof of Beal's Conjecture"
       },
       "summary": {
-        "he": "בעיה מ-1993 עם פרס של מיליון דולר. מתמטיקאי מ-MIT דיווח שקובצי ההוכחה הפורמלית עברו בדיקה, אבל הביקורת המלאה וההחלטה על הפרס עדיין ממתינות.",
+        "he": "עבודה של OpenAI טוענת להוכחה לבעיה מתמטית מ-1993. מתמטיקאי מ-MIT אישר שקובצי ההוכחה הממוחשבת תקינים, אבל הבדיקה המלאה וההחלטה על הפרס עדיין לא הגיעו",
         "en": "A 1993 problem with a $1M prize. An MIT mathematician reported that the formal proof files check out, but the full review and prize decision are still pending."
       },
       "big": {
@@ -212,11 +212,11 @@
         "en": "Policy"
       },
       "title": {
-        "he": "גוגל משלמת מיליארד דולר על כך שג'מיני הגיע לילדים מתחת לגיל 13",
+        "he": "ההסדר הענק: גוגל תשלם מיליארד דולר כי ג'מיני הגיע לילדים",
         "en": "Google pays $1B over Gemini reaching kids under 13"
       },
       "summary": {
-        "he": "הסדר הפרטיות לילדים (COPPA) הגדול ביותר אי פעם. הורים ובתי ספר יכולים עכשיו להעביר את החיפוש של גוגל למצב בלי פיצ'רים של AI ולכבות את ג'מיני לילדים.",
+        "he": "ה-FTC טען שגוגל הפעילה את ג'מיני לילדים מתחת לגיל 13 בלי הסכמת הורים. זה הסדר פרטיות הילדים הגדול אי פעם, ומעכשיו הורים ובתי ספר יכולים לכבות את ה-AI בחיפוש",
         "en": "The largest children's privacy (COPPA) settlement ever. Parents and schools can now switch Google Search to a mode with no AI features and turn Gemini off for kids."
       },
       "big": {
@@ -541,5 +541,9 @@
         "url": "https://stockanalysis.com/stocks/ant/history/"
       }
     ]
+  },
+  "sub": {
+    "he": "Gemini Titanium מצא מעל 100 פרצות קריטיות ב-48 שעות, ג'מיני לומד לנהל שיחה אמיתית וסרטוני AI מגיעים ל-45 שניות. וגם: אנתרופיק מריצה 43 אלף סוכנים במקביל",
+    "en": "Gemini Titanium found 100+ critical bugs in 48 hours, Gemini learns real conversation and AI video reaches 45 seconds. Plus: Anthropic runs 43,000 agents at once"
   }
 }
