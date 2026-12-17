@@ -644,5 +644,52 @@
         "url": "https://opentools.ai/news/tech-layoffs-december-2026-magic-spinny-pushpress-ai-job-cuts-tracker"
       }
     ]
-  }
+  },
+  "interviews": [
+    {
+      "who": "Dario Amodei",
+      "role": {
+        "he": "מנכ\"ל Anthropic",
+        "en": "Anthropic CEO"
+      },
+      "outlet": "60 Minutes · CBS",
+      "date": "2026-12-13",
+      "title": {
+        "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+        "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+      },
+      "youtube": "V91ZRr9XsZ4",
+      "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+    },
+    {
+      "who": "Jack Clark",
+      "role": {
+        "he": "ממייסדי Anthropic",
+        "en": "Anthropic co-founder"
+      },
+      "outlet": "BBC",
+      "date": "2026-12-16",
+      "title": {
+        "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+        "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+      },
+      "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+      "color": "blue"
+    },
+    {
+      "who": "Sam Altman",
+      "role": {
+        "he": "מנכ\"ל OpenAI",
+        "en": "OpenAI CEO"
+      },
+      "outlet": "Bloomberg Government",
+      "date": "2026-12-16",
+      "title": {
+        "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+        "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+      },
+      "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+      "color": "green"
+    }
+  ]
 }
