@@ -38,7 +38,7 @@ function render(){
   $('sub').textContent=t(lead.summary);
   $('byl').textContent=lead.links&&lead.links[0]?u.src+t(lead.links[0].label):u.byl;
   $('leadlinks').innerHTML=stat(lead)+links(lead);
-  $('stories').innerHTML=rest.map((s,k)=>`<article class="card ${s.color}">${media(s,k+1)}<div class="body"><span><span class="tag">${esc(t(s.tag))}</span></span><h3>${esc(t(s.title))}</h3><p>${esc(t(s.summary))}</p>${by(s)}${stat(s)}${links(s)}</div></article>`).join('');
+  $('stories').innerHTML=rest.map((s,k)=>`<article class="card ${s.color}">${media(s,k+1)}<div class="body"><span><span class="tag">${esc(t(s.tag))}</span></span><h3>${s.links&&s.links[0]?`<a href="${esc(s.links[0].url)}" target="_blank" rel="noopener">${esc(t(s.title))}</a>`:esc(t(s.title))}</h3><p>${esc(t(s.summary))}</p>${by(s)}${stat(s)}${links(s)}</div></article>`).join('');
   $('quick').innerHTML=(data.quick||[]).map(q=>`<a class="hit ${q.color}" href="${esc(q.url)}" target="_blank" rel="noopener"><b>${esc(t(q.title))}</b><span>${esc(t(q.text))}</span></a>`).join('');
   const fl=(data.flash||[]).map(f=>`<a class="fi" href="${esc(f.url)}" target="_blank" rel="noopener"><span class="fwho">${esc(t(f.who))} <span>· ${esc(t(f.role))}</span></span><span class="ft">${esc(t(f.text))}</span><span class="ftime">${esc(rel(f.time))}</span></a>`).join('');
   $('flash').innerHTML=fl+fl.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ');
