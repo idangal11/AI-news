@@ -55,14 +55,40 @@
  ],
  "marks": [
   {
-   "year": 2017,
+   "year": 2017.45,
+   "row": 2,
    "he": "טרנספורמר",
    "en": "Transformer"
   },
   {
+   "year": 2020.4,
+   "row": 1,
+   "he": "GPT-3",
+   "en": "GPT-3"
+  },
+  {
    "year": 2022.9,
+   "row": 0,
    "he": "ChatGPT",
    "en": "ChatGPT"
+  },
+  {
+   "year": 2023.2,
+   "row": 2,
+   "he": "Claude",
+   "en": "Claude"
+  },
+  {
+   "year": 2023.95,
+   "row": 1,
+   "he": "Gemini",
+   "en": "Gemini"
+  },
+  {
+   "year": 2025.15,
+   "row": 0,
+   "he": "Claude Code",
+   "en": "Claude Code"
   }
  ],
  "sources": [

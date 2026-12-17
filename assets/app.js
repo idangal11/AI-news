@@ -59,17 +59,19 @@ function drawDG(){
   $('dgk').textContent=u.dgk(cg[1],now[1]);
   $('dgsrc').innerHTML=DG.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ');
   svg.setAttribute('aria-label',u.dga);
-  const W=svg.clientWidth||260,H=200,pl=8,pr=8,pt=22,pb=22,x0=2010,x1=2028,ymax=420;
+  const W=svg.clientWidth||260,H=230,pl=10,pr=10,pt=24,pb=22,x0=2010,x1=2028,ymax=420;
   const rtl=false,X=y=>{const f=(y-x0)/(x1-x0);return pl+(rtl?1-f:f)*(W-pl-pr)},Y=v=>pt+(1-v/ymax)*(H-pt-pb);
   const pts=P.map(p=>[X(p[0]),Y(p[1])]);
   const curve=a=>a.map((p,i)=>{if(!i)return `M${p[0]},${p[1]}`;const q=a[i-1],mx=(q[0]+p[0])/2;return `C${mx},${q[1]} ${mx},${p[1]} ${p[0]},${p[1]}`}).join('');
   const ai=P.findIndex(p=>p[2]),act=pts.slice(0,ai),fc=pts.slice(ai-1);
   const area=curve(pts)+`L${pts.at(-1)[0]},${Y(0)}L${pts[0][0]},${Y(0)}Z`;
-  const mk=DG.marks.map(m=>{const x=X(m.year);return `<line x1="${x}" x2="${x}" y1="${pt-6}" y2="${Y(0)}" class="dgm"/><text x="${x}" y="${pt-10}" text-anchor="middle" class="dgt">${esc(m[lang])}</text>`}).join('');
+  const at=y=>{for(let i=1;i<P.length;i++)if(y<=P[i][0]){const a=P[i-1],b=P[i],f=(y-a[0])/(b[0]-a[0]);return a[1]+(b[1]-a[1])*f}return P.at(-1)[1]};
+  let prev=1e9;
+  const mk=DG.marks.map((m,i)=>{const x=X(m.year),cy=Y(at(m.year)),ty=Math.min(cy-14,prev-17);prev=ty;const tx=x-12;return `<path d="M${tx+3},${ty-4}L${x},${ty-4}L${x},${cy}" class="dgm"/><circle cx="${x}" cy="${cy}" r="3.5" class="dgmd c${i%3}"/><text x="${tx}" y="${ty}" text-anchor="end" class="dgt c${i%3}">${esc(m[lang])}</text>`}).join('');
   const lab=[P[0],cg,now,P.at(-1)].map(p=>{const x=X(p[0]),y=Y(p[1]);return `<circle cx="${x}" cy="${y}" r="4" class="dgp${p[2]?' f':''}"/><text x="${x}" y="${y-9}" text-anchor="${p===P[0]?(rtl?'end':'start'):p===P.at(-1)?(rtl?'start':'end'):'middle'}" class="dgv">${p[1]}</text>`}).join('');
   const yr=[2010,2016,2022,2028].map(y=>`<text x="${X(y)}" y="${H-4}" text-anchor="middle" class="dgy">${y}</text>`).join('');
   svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('height',H);
-  svg.innerHTML=`<defs><linearGradient id="dgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb400" stop-opacity=".55"/><stop offset="1" stop-color="#ffb400" stop-opacity="0"/></linearGradient></defs><path d="${area}" fill="url(#dgf)" class="dga"/>${mk}<path d="${curve(act)}" class="dgl"/><path d="${curve(fc)}" class="dgl dash"/>${lab}${yr}`;
+  svg.innerHTML=`<defs><linearGradient id="dgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb400" stop-opacity=".55"/><stop offset="1" stop-color="#ffb400" stop-opacity="0"/></linearGradient></defs><path d="${area}" fill="url(#dgf)" class="dga"/><path d="${curve(act)}" class="dgl"/><path d="${curve(fc)}" class="dgl dash"/>${mk}${lab}${yr}`;
 }
 fetch('data/data-growth.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{DG=j;drawDG()}).catch(()=>{const e=document.querySelector('.dg');if(e)e.hidden=true});
 new ResizeObserver(()=>drawDG()).observe($('dgc'));
