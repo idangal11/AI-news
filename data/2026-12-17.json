@@ -483,7 +483,7 @@
       {
         "sym": "NVDA",
         "name": {
-          "he": "אנבידיה",
+          "he": "Nvidia",
           "en": "Nvidia"
         },
         "price": 123.28,
@@ -493,7 +493,7 @@
       {
         "sym": "ANT",
         "name": {
-          "he": "אנתרופיק",
+          "he": "Anthropic",
           "en": "Anthropic"
         },
         "price": 131.36,
@@ -503,7 +503,7 @@
       {
         "sym": "META",
         "name": {
-          "he": "מטא",
+          "he": "Meta",
           "en": "Meta"
         },
         "price": 677.91,
@@ -513,8 +513,8 @@
       {
         "sym": "GOOG",
         "name": {
-          "he": "אלפבית (גוגל)",
-          "en": "Alphabet (Google)"
+          "he": "Google",
+          "en": "Google"
         },
         "price": 261.96,
         "chg": 3.04,
@@ -523,7 +523,7 @@
       {
         "sym": "MSFT",
         "name": {
-          "he": "מיקרוסופט",
+          "he": "Microsoft",
           "en": "Microsoft"
         },
         "price": 422.29,

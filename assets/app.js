@@ -31,11 +31,13 @@ function render(){
    let heb='';try{const pr=new Intl.DateTimeFormat('he-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric'}).formatToParts(dt),g=k=>pr.find(x=>x.type===k)?.value;heb=`${gem(+g('day'))} ב${g('month')} ה${gem(+g('year')%1000)}`}catch(e){}
    $('date').textContent=lang==='he'&&heb?`${num}  |  ${heb}`:fmt(data.date);}
   $('hot').innerHTML=(data.hot||[]).slice(0,3).map(h=>`<li><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(t(h))}</a></li>`).join('');
-  $('headline').textContent=t(data.headline);
-  $('sub').textContent=t(data.sub)||'';
   const [lead,...rest]=data.stories;
-  $('lead').className=`lead ${lead.color}`;
-  $('lead').innerHTML=`${media(lead,0)}<div><span class="tag">${esc(t(lead.tag))}</span><h2>${esc(t(lead.title))}</h2><p>${esc(t(lead.summary))}</p>${by(lead)}${stat(lead)}${links(lead)}</div>`;
+  $('leadwrap').className=`lead ${lead.color}`;
+  $('leadmedia').innerHTML=media(lead,0);
+  $('headline').textContent=t(lead.title);
+  $('sub').textContent=t(lead.summary);
+  $('byl').textContent=lead.links&&lead.links[0]?u.src+t(lead.links[0].label):u.byl;
+  $('leadlinks').innerHTML=stat(lead)+links(lead);
   $('stories').innerHTML=rest.map((s,k)=>`<article class="card ${s.color}">${media(s,k+1)}<div class="body"><span><span class="tag">${esc(t(s.tag))}</span></span><h3>${esc(t(s.title))}</h3><p>${esc(t(s.summary))}</p>${by(s)}${stat(s)}${links(s)}</div></article>`).join('');
   $('quick').innerHTML=(data.quick||[]).map(q=>`<a class="hit ${q.color}" href="${esc(q.url)}" target="_blank" rel="noopener"><b>${esc(t(q.title))}</b><span>${esc(t(q.text))}</span></a>`).join('');
   $('quote').hidden=!data.quote;

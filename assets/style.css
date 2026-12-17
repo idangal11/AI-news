@@ -8,7 +8,7 @@ img{display:block;max-width:100%}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .red{--c:var(--red)}.blue{--c:var(--blue)}.amber{--c:var(--amber)}.green{--c:var(--green)}
 
-.top{background:var(--top);color:var(--ink);padding-bottom:28px;border-bottom:1px solid var(--line)}
+.top{background:var(--top);color:var(--ink);border-bottom:1px solid var(--line)}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
 .ring{width:26px;height:26px;border-radius:50%;border:6px solid var(--red)}
@@ -17,7 +17,7 @@ img{display:block;max-width:100%}
 .ctrl select option{color:#111}
 .ctrl button{background:var(--ink);color:var(--bg);font-weight:700;border-color:var(--ink)}
 :focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-.hero{padding-top:28px}
+
 .date{margin:0 0 10px;color:var(--mut);font-weight:500;font-size:16px;white-space:pre}
 h1{font-weight:900;font-size:clamp(36px,6vw,64px);line-height:1;letter-spacing:-.02em;margin:0;max-width:20ch}
 .sub{margin:12px 0 0;font-size:clamp(18px,1.9vw,21px);line-height:1.45;color:var(--ink);max-width:62ch;font-weight:400}
@@ -144,3 +144,12 @@ dialog::backdrop{background:#000c}
 .dg .dgt{opacity:0;animation:fade .6s 2.4s forwards}
 @media(prefers-reduced-motion:reduce){.dgmd,.dg .dgt,.dgl,.dga,.dgl.dash{animation:none;opacity:1;stroke-dashoffset:0}}
 @media(max-width:700px){.hot{flex-direction:column}.hot li+li::before{width:6px;height:6px;border-radius:50%;background:var(--red);margin-inline:0 8px}}
+.lead h1{font-size:clamp(34px,4.6vw,54px);line-height:1;font-weight:900;letter-spacing:-.02em;margin:0}
+.lead .sub{margin:12px 0 0}
+.lead #leadlinks{margin-top:14px}
+.lead #leadlinks .stat{margin-bottom:10px}
+.flash{margin-top:16px}
+.lead p.date{margin:0 0 10px;color:var(--mut);font-size:15px;font-weight:500}
+.lead p.byl{margin:10px 0 0;color:var(--mut);font-size:14px}
+.lead p.sub{font-size:clamp(18px,1.9vw,21px);line-height:1.45}
+.lead .hot{flex-direction:column}.lead .hot li+li::before{width:6px;height:6px;border-radius:50%;background:var(--red);margin-inline:0 8px}
