@@ -1,7 +1,7 @@
 {
 const UI={
-  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',read:'לכתבה',switch:'English',title:'מה חדש ב-AI',locale:'he-IL'},
-  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',read:'Read more',switch:'עברית',title:"What's new in AI",locale:'en-US'}
+  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',yesterday:'אתמול',read:'לכתבה',switch:'English',title:'מה חדש ב-AI',locale:'he-IL'},
+  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',yesterday:'Yesterday',read:'Read more',switch:'עברית',title:"What's new in AI",locale:'en-US'}
 };
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -35,8 +35,18 @@ function render(){
   $('quick').innerHTML=(data.quick||[]).map(q=>`<a class="hit ${q.color}" href="${esc(q.url)}" target="_blank" rel="noopener"><b>${esc(t(q.title))}</b><span>${esc(t(q.text))}</span></a>`).join('');
   $('quote').hidden=!data.quote;
   if(data.quote)$('quote').innerHTML=`“${esc(t(data.quote.text))}”<br><a href="${esc(data.quote.url)}" target="_blank" rel="noopener">${esc(u.read)} ${lang==='he'?'←':'→'}</a>`;
+  $('flash').innerHTML=(data.flash||[]).map(f=>`<a class="fi" href="${esc(f.url)}" target="_blank" rel="noopener"><span class="fwho">${esc(t(f.who))} <span>· ${esc(t(f.role))}</span></span><span class="ft">${esc(t(f.text))}</span><span class="ftime">${esc(rel(f.time))}</span></a>`).join('');
+  document.querySelector('.flash').hidden=!(data.flash||[]).length;
+  const st=data.stocks;document.querySelector('.stocks').hidden=!st;
+  if(st){
+    $('asof').textContent=u.asof+fmt(st.asOf,true);
+    const mx=Math.max(1,...st.items.map(x=>Math.abs(x.pct)));
+    $('stocks').innerHTML=st.items.map(x=>{const c=x.pct>0.005?'up':x.pct<-0.005?'down':'flat',a=c==='up'?'▲':c==='down'?'▼':'■',sg=x.chg>0?'+':'';
+      return `<li><span class="sname">${esc(t(x.name))} <span class="ssym">${esc(x.sym)}</span></span><span class="sprice">$${Number(x.price).toFixed(2)}</span><span class="schg ${c}">${a} ${sg}${Number(x.pct).toFixed(2)}% (${sg}${Number(x.chg).toFixed(2)})<i style="width:${Math.max(4,Math.abs(x.pct)/mx*90)}px"></i></span></li>`}).join('');
+  }
   $('sources').innerHTML=(data.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ');
 }
+function rel(d){if(!data)return d;const diff=Math.round((new Date(data.date)-new Date(d))/864e5);return diff===0?UI[lang].today:diff===1?UI[lang].yesterday:fmt(d,true)}
 function fmt(d,short){const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString(UI[lang].locale,short?{day:'numeric',month:'short',year:'numeric'}:{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
 
 async function load(d){
@@ -55,6 +65,8 @@ $('player').addEventListener('close',()=>$('frame').innerHTML='');
 $('player').addEventListener('click',e=>{if(e.target===$('player'))$('player').close()});
 document.addEventListener('click',e=>{const b=e.target.closest('.play');if(b)play(+b.dataset.i)});
 $('lang').addEventListener('click',()=>{lang=lang==='he'?'en':'he';try{localStorage.setItem('lang',lang)}catch(e){}history.replaceState(null,'',lang==='en'?'#en':location.pathname);render()});
+const fs=k=>{const tr=$('flash'),w=tr.querySelector('.fi')?.offsetWidth||300,dir=getComputedStyle(tr).direction==='rtl'?-1:1;tr.scrollBy({left:k*w*dir,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('fprev').addEventListener('click',()=>fs(-1));$('fnext').addEventListener('click',()=>fs(1));
 $('day').addEventListener('change',e=>load(e.target.value));
 
 (async()=>{

@@ -31,10 +31,26 @@
   </div>
 </header>
 
+<section class="flash wrap" aria-labelledby="flash-h">
+  <div class="fhead"><span class="bell" aria-hidden="true"></span><h2 id="flash-h" data-t="flash">מבזקים</h2>
+    <div class="fnav"><button type="button" id="fprev" aria-label="Previous">‹</button><button type="button" id="fnext" aria-label="Next">›</button></div></div>
+  <div class="ftrack" id="flash"></div>
+</section>
+
 <main class="wrap">
   <section id="lead" class="lead"></section>
-  <h2 class="sec" data-t="top">הסיפורים הגדולים</h2>
-  <section id="stories" class="stories"></section>
+  <div class="cols">
+    <div>
+      <h2 class="sec" data-t="top">הסיפורים הגדולים</h2>
+      <section id="stories" class="stories"></section>
+    </div>
+    <aside class="stocks" aria-labelledby="stk-h">
+      <h2 id="stk-h" data-t="stocks">מניות AI ושבבים</h2>
+      <p class="asof" id="asof"></p>
+      <ul id="stocks"></ul>
+      <p class="snote" data-t="snote">מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.</p>
+    </aside>
+  </div>
   <h2 class="sec" data-t="quick">בקצרה</h2>
   <section id="quick" class="quick"></section>
   <blockquote id="quote" class="quote"></blockquote>

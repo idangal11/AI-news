@@ -7,92 +7,539 @@
   "stories": [
     {
       "color": "blue",
-      "tag": {"he": "קול", "en": "Voice"},
-      "title": {"he": "ג'מיני יכול עכשיו להקשיב, לראות ולדבר בו-זמנית", "en": "Gemini can now listen, watch and talk at the same time"},
-      "summary": {"he": "Gemini Live Duplex 1 הוא מודל \"דו-כיווני מלא\": אפשר לקטוע אותו, לדבר מעליו ולהראות לו וידאו בזמן שהוא עונה, ממש כמו בשיחה אמיתית.", "en": "Gemini Live Duplex 1 is a full-duplex model: you can interrupt it, talk over it and show it video while it answers, like a real conversation."},
+      "tag": {
+        "he": "קול",
+        "en": "Voice"
+      },
+      "title": {
+        "he": "ג'מיני יכול עכשיו להקשיב, לראות ולדבר בו-זמנית",
+        "en": "Gemini can now listen, watch and talk at the same time"
+      },
+      "summary": {
+        "he": "Gemini Live Duplex 1 הוא מודל \"דו-כיווני מלא\": אפשר לקטוע אותו, לדבר מעליו ולהראות לו וידאו בזמן שהוא עונה, ממש כמו בשיחה אמיתית.",
+        "en": "Gemini Live Duplex 1 is a full-duplex model: you can interrupt it, talk over it and show it video while it answers, like a real conversation."
+      },
       "image": "assets/img/2026-12-17/duplex.jpg",
-      "video": {"type": "youtube", "id": "fUG4HaMqnek"},
-      "links": [{"label": {"he": "הבלוג של גוגל", "en": "Google blog"}, "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"}]
+      "video": {
+        "type": "youtube",
+        "id": "fUG4HaMqnek"
+      },
+      "links": [
+        {
+          "label": {
+            "he": "הבלוג של גוגל",
+            "en": "Google blog"
+          },
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      ]
     },
     {
       "color": "red",
-      "tag": {"he": "סייבר", "en": "Security"},
-      "title": {"he": "גוגל DeepMind משיקה את Gemini Titanium, בינה מלאכותית להגנת סייבר", "en": "Google DeepMind launches Gemini Titanium, an AI built for cyber defense"},
-      "summary": {"he": "מודל חזית שנבנה כדי למצוא ולתקן פרצות תוכנה לפני שהתוקפים מגיעים אליהן. לפי גוגל, הוא מוצא פי 5 יותר פרצות בכרום ממודלים מתחרים. הגישה מוגבלת לצוותי אבטחה וממשלות מאושרים.", "en": "A frontier model built to find and fix software flaws before attackers do. Google says it finds 5x more Chrome flaws than rival models. Access is limited to approved security teams and governments."},
+      "tag": {
+        "he": "סייבר",
+        "en": "Security"
+      },
+      "title": {
+        "he": "גוגל DeepMind משיקה את Gemini Titanium, בינה מלאכותית להגנת סייבר",
+        "en": "Google DeepMind launches Gemini Titanium, an AI built for cyber defense"
+      },
+      "summary": {
+        "he": "מודל חזית שנבנה כדי למצוא ולתקן פרצות תוכנה לפני שהתוקפים מגיעים אליהן. לפי גוגל, הוא מוצא פי 5 יותר פרצות בכרום ממודלים מתחרים. הגישה מוגבלת לצוותי אבטחה וממשלות מאושרים.",
+        "en": "A frontier model built to find and fix software flaws before attackers do. Google says it finds 5x more Chrome flaws than rival models. Access is limited to approved security teams and governments."
+      },
       "image": "https://lh3.googleusercontent.com/FpsIRBmLy0GGmtCoom7VHHqdP4oJIxt443kJKcG5aB61XwsjGr75ZggzUa75Lk8XHssQe5ZCDOQpAIIw_TerTqWSbUlRdKhm6VSeZxNUi4YK-GBJ=w704-h704-n-nu",
-      "big": {"value": "100+", "label": {"he": "פרצות קריטיות שחמישה חוקרים מצאו ב-48 שעות", "en": "critical bugs five researchers found in 48 hours"}},
-      "links": [{"label": {"he": "ההכרזה של גוגל", "en": "Google announcement"}, "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"}]
+      "big": {
+        "value": "100+",
+        "label": {
+          "he": "פרצות קריטיות שחמישה חוקרים מצאו ב-48 שעות",
+          "en": "critical bugs five researchers found in 48 hours"
+        }
+      },
+      "links": [
+        {
+          "label": {
+            "he": "ההכרזה של גוגל",
+            "en": "Google announcement"
+          },
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ]
     },
     {
       "color": "amber",
-      "tag": {"he": "סוכנים", "en": "Agents"},
-      "title": {"he": "אנתרופיק מריצה 43,000 סוכני AI במקביל", "en": "Anthropic runs 43,000 AI agents at once"},
-      "summary": {"he": "בערך 8 סוכנים לכל עובד. לפי הדוח, צוותי סוכנים גדולים מסיימים משימות מחקר הרבה יותר מהר. בנוסף, לפי הדיווחים אנתרופיק מבקשת כ-17 מיליארד דולר ממלווים כדי לקנות שבבי Nvidia.", "en": "About 8 agents per employee. Bigger agent teams finish research tasks much faster, the report says. Anthropic is also reportedly seeking about $17B from lenders to buy Nvidia chips."},
+      "tag": {
+        "he": "סוכנים",
+        "en": "Agents"
+      },
+      "title": {
+        "he": "אנתרופיק מריצה 43,000 סוכני AI במקביל",
+        "en": "Anthropic runs 43,000 AI agents at once"
+      },
+      "summary": {
+        "he": "בערך 8 סוכנים לכל עובד. לפי הדוח, צוותי סוכנים גדולים מסיימים משימות מחקר הרבה יותר מהר. בנוסף, לפי הדיווחים אנתרופיק מבקשת כ-17 מיליארד דולר ממלווים כדי לקנות שבבי Nvidia.",
+        "en": "About 8 agents per employee. Bigger agent teams finish research tasks much faster, the report says. Anthropic is also reportedly seeking about $17B from lenders to buy Nvidia chips."
+      },
       "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
-      "video": {"type": "mp4", "src": "https://assets.claude.com/24057fb15b56e6d80266d020ece04e03734d6492.mp4"},
-      "big": {"value": "×500", "label": {"he": "גידול בשעות העבודה של סוכנים בתוך שנה", "en": "growth in agent work hours in one year"}},
+      "video": {
+        "type": "mp4",
+        "src": "https://assets.claude.com/24057fb15b56e6d80266d020ece04e03734d6492.mp4"
+      },
+      "big": {
+        "value": "×500",
+        "label": {
+          "he": "גידול בשעות העבודה של סוכנים בתוך שנה",
+          "en": "growth in agent work hours in one year"
+        }
+      },
       "links": [
-        {"label": {"he": "הדוח המלא", "en": "Read the report"}, "url": "https://www.anthropic.com/institute/scaling-agents"},
-        {"label": {"he": "בלומברג על 17 המיליארד", "en": "Bloomberg on the $17B"}, "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video", "video": true}
+        {
+          "label": {
+            "he": "הדוח המלא",
+            "en": "Read the report"
+          },
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        {
+          "label": {
+            "he": "בלומברג על 17 המיליארד",
+            "en": "Bloomberg on the $17B"
+          },
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+          "video": true
+        }
       ]
     },
     {
       "color": "green",
-      "tag": {"he": "מוזיקה", "en": "Music"},
-      "title": {"he": "Lyria 4 של גוגל הופך את ההקלטות שלכם לשירים שלמים", "en": "Google Lyria 4 turns your recordings into full songs"},
-      "summary": {"he": "המודל מתכנן שיר קטע אחר קטע, כך שאפשר לערוך רק את הפזמון, להחליף כלי אחד או לשנות ז'אנר בלי לייצר הכול מחדש. זמין באפליקציית ג'מיני, ב-AI Studio וב-API.", "en": "It plans a song section by section, so you can edit only the chorus, swap one instrument or change genre without regenerating everything. Rolling out in the Gemini app, AI Studio and the API."},
+      "tag": {
+        "he": "מוזיקה",
+        "en": "Music"
+      },
+      "title": {
+        "he": "Lyria 4 של גוגל הופך את ההקלטות שלכם לשירים שלמים",
+        "en": "Google Lyria 4 turns your recordings into full songs"
+      },
+      "summary": {
+        "he": "המודל מתכנן שיר קטע אחר קטע, כך שאפשר לערוך רק את הפזמון, להחליף כלי אחד או לשנות ז'אנר בלי לייצר הכול מחדש. זמין באפליקציית ג'מיני, ב-AI Studio וב-API.",
+        "en": "It plans a song section by section, so you can edit only the chorus, swap one instrument or change genre without regenerating everything. Rolling out in the Gemini app, AI Studio and the API."
+      },
       "image": "assets/img/2026-12-17/lyria.jpg",
-      "links": [{"label": {"he": "הבלוג של גוגל", "en": "Google blog"}, "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"}]
+      "links": [
+        {
+          "label": {
+            "he": "הבלוג של גוגל",
+            "en": "Google blog"
+          },
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        }
+      ]
     },
     {
       "color": "red",
-      "tag": {"he": "וידאו", "en": "Video"},
-      "title": {"he": "סרטוני AI מגיעים ל-45 שניות: Kling 4.5 מצטרף למרוץ", "en": "AI video hits 45 seconds as Kling 4.5 joins the race"},
-      "summary": {"he": "Kling 4.5 Preview של Kuaishou מייצר קליפים של עד 45 שניות, שישה ימים אחרי שעליבאבא הגיעה לאותו אורך. מלחמת מחירים בווידאו AI בעיצומה.", "en": "Kuaishou's Kling 4.5 Preview makes clips up to 45 seconds, six days after Alibaba reached the same length. An AI video price war is on."},
+      "tag": {
+        "he": "וידאו",
+        "en": "Video"
+      },
+      "title": {
+        "he": "סרטוני AI מגיעים ל-45 שניות: Kling 4.5 מצטרף למרוץ",
+        "en": "AI video hits 45 seconds as Kling 4.5 joins the race"
+      },
+      "summary": {
+        "he": "Kling 4.5 Preview של Kuaishou מייצר קליפים של עד 45 שניות, שישה ימים אחרי שעליבאבא הגיעה לאותו אורך. מלחמת מחירים בווידאו AI בעיצומה.",
+        "en": "Kuaishou's Kling 4.5 Preview makes clips up to 45 seconds, six days after Alibaba reached the same length. An AI video price war is on."
+      },
       "image": "https://media.zenfs.com/en/thestreet_881/07f23ce9287ed635395b436f6b05dcdf.jpg",
-      "big": {"value": "45s", "label": {"he": "אורך קליפ מקסימלי", "en": "maximum clip length"}},
-      "links": [{"label": {"he": "TheStreet", "en": "TheStreet"}, "url": "https://finance.yahoo.com/technology/ai/articles/kuaishous-kling-hits-45-second-041700448.html"}]
+      "big": {
+        "value": "45s",
+        "label": {
+          "he": "אורך קליפ מקסימלי",
+          "en": "maximum clip length"
+        }
+      },
+      "links": [
+        {
+          "label": {
+            "he": "TheStreet",
+            "en": "TheStreet"
+          },
+          "url": "https://finance.yahoo.com/technology/ai/articles/kuaishous-kling-hits-45-second-041700448.html"
+        }
+      ]
     },
     {
       "color": "blue",
-      "tag": {"he": "מתמטיקה", "en": "Math"},
-      "title": {"he": "עבודה של OpenAI טוענת להוכחה של השערת ביל", "en": "OpenAI-authored work claims a proof of Beal's Conjecture"},
-      "summary": {"he": "בעיה מ-1993 עם פרס של מיליון דולר. מתמטיקאי מ-MIT דיווח שקובצי ההוכחה הפורמלית עברו בדיקה, אבל הביקורת המלאה וההחלטה על הפרס עדיין ממתינות.", "en": "A 1993 problem with a $1M prize. An MIT mathematician reported that the formal proof files check out, but the full review and prize decision are still pending."},
-      "big": {"value": "$1M", "label": {"he": "פרס על בעיה פתוחה מ-1993", "en": "prize for a problem open since 1993"}},
+      "tag": {
+        "he": "מתמטיקה",
+        "en": "Math"
+      },
+      "title": {
+        "he": "עבודה של OpenAI טוענת להוכחה של השערת ביל",
+        "en": "OpenAI-authored work claims a proof of Beal's Conjecture"
+      },
+      "summary": {
+        "he": "בעיה מ-1993 עם פרס של מיליון דולר. מתמטיקאי מ-MIT דיווח שקובצי ההוכחה הפורמלית עברו בדיקה, אבל הביקורת המלאה וההחלטה על הפרס עדיין ממתינות.",
+        "en": "A 1993 problem with a $1M prize. An MIT mathematician reported that the formal proof files check out, but the full review and prize decision are still pending."
+      },
+      "big": {
+        "value": "$1M",
+        "label": {
+          "he": "פרס על בעיה פתוחה מ-1993",
+          "en": "prize for a problem open since 1993"
+        }
+      },
       "links": [
-        {"label": {"he": "המאמר", "en": "Paper"}, "url": "https://www.alphaxiv.org/abs/2612.beals-conjecture-and-primes-of-order-three.pdf"},
-        {"label": {"he": "העמוד ב-MIT", "en": "MIT page"}, "url": "https://math.mit.edu/~drew/beal/"}
+        {
+          "label": {
+            "he": "המאמר",
+            "en": "Paper"
+          },
+          "url": "https://www.alphaxiv.org/abs/2612.beals-conjecture-and-primes-of-order-three.pdf"
+        },
+        {
+          "label": {
+            "he": "העמוד ב-MIT",
+            "en": "MIT page"
+          },
+          "url": "https://math.mit.edu/~drew/beal/"
+        }
       ]
     },
     {
       "color": "amber",
-      "tag": {"he": "רגולציה", "en": "Policy"},
-      "title": {"he": "גוגל משלמת מיליארד דולר על כך שג'מיני הגיע לילדים מתחת לגיל 13", "en": "Google pays $1B over Gemini reaching kids under 13"},
-      "summary": {"he": "הסדר הפרטיות לילדים (COPPA) הגדול ביותר אי פעם. הורים ובתי ספר יכולים עכשיו להעביר את החיפוש של גוגל למצב בלי פיצ'רים של AI ולכבות את ג'מיני לילדים.", "en": "The largest children's privacy (COPPA) settlement ever. Parents and schools can now switch Google Search to a mode with no AI features and turn Gemini off for kids."},
-      "big": {"value": "$1B", "label": {"he": "הסדר COPPA הגדול בהיסטוריה", "en": "largest COPPA settlement to date"}},
+      "tag": {
+        "he": "רגולציה",
+        "en": "Policy"
+      },
+      "title": {
+        "he": "גוגל משלמת מיליארד דולר על כך שג'מיני הגיע לילדים מתחת לגיל 13",
+        "en": "Google pays $1B over Gemini reaching kids under 13"
+      },
+      "summary": {
+        "he": "הסדר הפרטיות לילדים (COPPA) הגדול ביותר אי פעם. הורים ובתי ספר יכולים עכשיו להעביר את החיפוש של גוגל למצב בלי פיצ'רים של AI ולכבות את ג'מיני לילדים.",
+        "en": "The largest children's privacy (COPPA) settlement ever. Parents and schools can now switch Google Search to a mode with no AI features and turn Gemini off for kids."
+      },
+      "big": {
+        "value": "$1B",
+        "label": {
+          "he": "הסדר COPPA הגדול בהיסטוריה",
+          "en": "largest COPPA settlement to date"
+        }
+      },
       "links": [
-        {"label": {"he": "הגרדיאן", "en": "The Guardian"}, "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"},
-        {"label": {"he": "CNET", "en": "CNET"}, "url": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/"}
+        {
+          "label": {
+            "he": "הגרדיאן",
+            "en": "The Guardian"
+          },
+          "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+        },
+        {
+          "label": {
+            "he": "CNET",
+            "en": "CNET"
+          },
+          "url": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/"
+        }
       ]
     }
   ],
   "quick": [
-    {"color": "blue", "title": {"he": "Replit קונה את Cline", "en": "Replit buys Cline"}, "text": {"he": "סוכן הקוד בקוד פתוח (15 מיליון+ הורדות) נשאר קוד פתוח.", "en": "The open-source coding agent (15M+ downloads) stays open source."}, "url": "https://replit.com/blog"},
-    {"color": "green", "title": {"he": "סמסונג משקיעה עד 133 מיליארד דולר בטקסס", "en": "Samsung bets up to $133B on Texas"}, "text": {"he": "שלושה מפעלי שבבים חדשים ב-2 ננומטר.", "en": "Three new 2nm chip fabs."}, "url": "https://news.samsung.com/"},
-    {"color": "red", "title": {"he": "Claude Code מקבל מצב קולי", "en": "Claude Code gets voice mode"}, "text": {"he": "בטא: מתארים משימות קוד בקול ושומעים את Claude עונה.", "en": "Beta: describe coding tasks out loud and hear Claude answer."}, "url": "https://claude.com/changelog/voice-conversations-in-claude-code"},
-    {"color": "amber", "title": {"he": "Muse של מטא במשקפי ריי-באן", "en": "Meta Muse on Ray-Ban glasses"}, "text": {"he": "סוכן ה-AI מגיע למשקפיים החכמים בארה\"ב בגרסת בטא.", "en": "The AI agent arrives on smart glasses in the US as a beta."}, "url": "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/"},
-    {"color": "green", "title": {"he": "Physical Intelligence גייסה 1.5 מיליארד דולר+", "en": "Physical Intelligence raises $1.5B+"}, "text": {"he": "סטארטאפ ה\"מוח לרובוטים\" שווה עכשיו 20.6 מיליארד דולר.", "en": "The robot-brain startup is now valued at $20.6B."}, "url": "https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/"},
-    {"color": "blue", "title": {"he": "Databricks בקצב הכנסות של 8 מיליארד דולר", "en": "Databricks hits an $8B run-rate"}, "text": {"he": "גייסה 4 מיליארד דולר לפי שווי של 236 מיליארד.", "en": "Raised $4B at a $236B valuation."}, "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation"},
-    {"color": "red", "title": {"he": "ארבע מדינות בארה\"ב תובעות את מעבדות ה-AI", "en": "Four US states sue the AI labs"}, "text": {"he": "OpenAI, אנתרופיק, גוגל, מטא ואחרות, בטענה לסיכוני בטיחות.", "en": "OpenAI, Anthropic, Google, Meta and others, over frontier AI safety."}, "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"},
-    {"color": "amber", "title": {"he": "שבבי Nvidia גנובים בשווי 200 מיליון דולר נמצאו", "en": "$200M of stolen Nvidia chips found"}, "text": {"he": "אותרו במשאיות בקליפורניה.", "en": "Recovered from tractor-trailers in California."}, "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"}
+    {
+      "color": "blue",
+      "title": {
+        "he": "Replit קונה את Cline",
+        "en": "Replit buys Cline"
+      },
+      "text": {
+        "he": "סוכן הקוד בקוד פתוח (15 מיליון+ הורדות) נשאר קוד פתוח.",
+        "en": "The open-source coding agent (15M+ downloads) stays open source."
+      },
+      "url": "https://replit.com/blog"
+    },
+    {
+      "color": "green",
+      "title": {
+        "he": "סמסונג משקיעה עד 133 מיליארד דולר בטקסס",
+        "en": "Samsung bets up to $133B on Texas"
+      },
+      "text": {
+        "he": "שלושה מפעלי שבבים חדשים ב-2 ננומטר.",
+        "en": "Three new 2nm chip fabs."
+      },
+      "url": "https://news.samsung.com/"
+    },
+    {
+      "color": "red",
+      "title": {
+        "he": "Claude Code מקבל מצב קולי",
+        "en": "Claude Code gets voice mode"
+      },
+      "text": {
+        "he": "בטא: מתארים משימות קוד בקול ושומעים את Claude עונה.",
+        "en": "Beta: describe coding tasks out loud and hear Claude answer."
+      },
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+    },
+    {
+      "color": "amber",
+      "title": {
+        "he": "Muse של מטא במשקפי ריי-באן",
+        "en": "Meta Muse on Ray-Ban glasses"
+      },
+      "text": {
+        "he": "סוכן ה-AI מגיע למשקפיים החכמים בארה\"ב בגרסת בטא.",
+        "en": "The AI agent arrives on smart glasses in the US as a beta."
+      },
+      "url": "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/"
+    },
+    {
+      "color": "green",
+      "title": {
+        "he": "Physical Intelligence גייסה 1.5 מיליארד דולר+",
+        "en": "Physical Intelligence raises $1.5B+"
+      },
+      "text": {
+        "he": "סטארטאפ ה\"מוח לרובוטים\" שווה עכשיו 20.6 מיליארד דולר.",
+        "en": "The robot-brain startup is now valued at $20.6B."
+      },
+      "url": "https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/"
+    },
+    {
+      "color": "blue",
+      "title": {
+        "he": "Databricks בקצב הכנסות של 8 מיליארד דולר",
+        "en": "Databricks hits an $8B run-rate"
+      },
+      "text": {
+        "he": "גייסה 4 מיליארד דולר לפי שווי של 236 מיליארד.",
+        "en": "Raised $4B at a $236B valuation."
+      },
+      "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation"
+    },
+    {
+      "color": "red",
+      "title": {
+        "he": "ארבע מדינות בארה\"ב תובעות את מעבדות ה-AI",
+        "en": "Four US states sue the AI labs"
+      },
+      "text": {
+        "he": "OpenAI, אנתרופיק, גוגל, מטא ואחרות, בטענה לסיכוני בטיחות.",
+        "en": "OpenAI, Anthropic, Google, Meta and others, over frontier AI safety."
+      },
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    },
+    {
+      "color": "amber",
+      "title": {
+        "he": "שבבי Nvidia גנובים בשווי 200 מיליון דולר נמצאו",
+        "en": "$200M of stolen Nvidia chips found"
+      },
+      "text": {
+        "he": "אותרו במשאיות בקליפורניה.",
+        "en": "Recovered from tractor-trailers in California."
+      },
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+    }
   ],
   "quote": {
-    "text": {"he": "ג'ק קלארק, ממייסדי אנתרופיק, אמר ל-BBC שלדעתו \"הסינגולריות\" של ה-AI כבר התחילה, ושב-2027 הקצב ירגיש מהיר פי עשרה מ-2026.", "en": "Anthropic co-founder Jack Clark told the BBC he thinks the AI \"singularity\" has begun, and that 2027 could feel about ten times faster than 2026."},
+    "text": {
+      "he": "ג'ק קלארק, ממייסדי אנתרופיק, אמר ל-BBC שלדעתו \"הסינגולריות\" של ה-AI כבר התחילה, ושב-2027 הקצב ירגיש מהיר פי עשרה מ-2026.",
+      "en": "Anthropic co-founder Jack Clark told the BBC he thinks the AI \"singularity\" has begun, and that 2027 could feel about ten times faster than 2026."
+    },
     "url": "https://www.bbc.com/news/articles/cq1436k00yvlo"
   },
   "sources": [
-    {"label": "The Neuron", "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"},
-    {"label": "DEV AI Daily Digest", "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"},
-    {"label": "AIE News", "url": "https://aienews.org/digest/2026-12-17/"}
-  ]
+    {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+    },
+    {
+      "label": "DEV AI Daily Digest",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
+    },
+    {
+      "label": "AIE News",
+      "url": "https://aienews.org/digest/2026-12-17/"
+    }
+  ],
+  "flash": [
+    {
+      "time": "2026-12-17",
+      "who": {
+        "he": "בראד סמית'",
+        "en": "Brad Smith"
+      },
+      "role": {
+        "he": "נשיא מיקרוסופט",
+        "en": "Microsoft president"
+      },
+      "text": {
+        "he": "מיקרוסופט ואמזון מצטרפות להסכם הבטיחות של הבית הלבן; סמית' מזהיר מעלייה בהתקפות סייבר",
+        "en": "Microsoft and Amazon join the White House AI safety pact; Smith warns of rising cyber-attacks"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+    },
+    {
+      "time": "2026-12-17",
+      "who": {
+        "he": "אילון מאסק",
+        "en": "Elon Musk"
+      },
+      "role": {
+        "he": "מנכ\"ל SpaceX",
+        "en": "SpaceX CEO"
+      },
+      "text": {
+        "he": "מכחיש את הדיווח ש-SpaceX מפתחת שבב AI עם ברודקום כדי להיפטר מהתלות ב-Nvidia",
+        "en": "Disputes the report that SpaceX is building an AI chip with Broadcom to cut its reliance on Nvidia"
+      },
+      "url": "https://aienews.org/digest/2026-12-17/"
+    },
+    {
+      "time": "2026-12-16",
+      "who": {
+        "he": "סם אלטמן",
+        "en": "Sam Altman"
+      },
+      "role": {
+        "he": "מנכ\"ל OpenAI",
+        "en": "OpenAI CEO"
+      },
+      "text": {
+        "he": "\"נפגש עם מחוקקים בשני בתי הקונגרס על מגבלות משותפות ותקני בטיחות ל-AI\", כולל אולי סוכנות פדרלית חדשה",
+        "en": "Meeting lawmakers in both chambers on \"common limits and safety standards\" for AI, possibly a new federal agency"
+      },
+      "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-"
+    },
+    {
+      "time": "2026-12-16",
+      "who": {
+        "he": "ג'ק קלארק",
+        "en": "Jack Clark"
+      },
+      "role": {
+        "he": "ממייסדי אנתרופיק",
+        "en": "Anthropic co-founder"
+      },
+      "text": {
+        "he": "\"הסינגולריות של ה-AI כבר התחילה\". לדבריו, 2027 תרגיש מהירה פי עשרה מ-2026",
+        "en": "\"The AI singularity has begun.\" He says 2027 could feel about ten times faster than 2026"
+      },
+      "url": "https://www.bbc.com/news/articles/cq1436k00yvlo"
+    },
+    {
+      "time": "2026-12-15",
+      "who": {
+        "he": "דונלד טראמפ",
+        "en": "Donald Trump"
+      },
+      "role": {
+        "he": "נשיא ארה\"ב",
+        "en": "US president"
+      },
+      "text": {
+        "he": "דוחה בפסגת G20 רגולטור AI עולמי, אבל משאיר פתח לשיחות בטיחות עם סין",
+        "en": "Rejects a global AI regulator at the G20, but leaves the door open to safety talks with China"
+      },
+      "url": "https://www.semafor.com/article/12/15/2026/trump-rejects-calls-for-global-ai-regulatory-body"
+    },
+    {
+      "time": "2026-12-14",
+      "who": {
+        "he": "דריו אמודיי",
+        "en": "Dario Amodei"
+      },
+      "role": {
+        "he": "מנכ\"ל אנתרופיק",
+        "en": "Anthropic CEO"
+      },
+      "text": {
+        "he": "ב-60 דקות: \"אנחנו לא יודעים איך הם עובדים\". ועל קצב הפיתוח: \"אנחנו לא צריכים לעצור את המכונית\"",
+        "en": "On 60 Minutes: \"We don't know how they work, right?\" And on the pace: \"We don't need to stop the car.\""
+      },
+      "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit"
+    },
+    {
+      "time": "2026-03-13",
+      "who": {
+        "he": "בוריס צ'רני",
+        "en": "Boris Cherny"
+      },
+      "role": {
+        "he": "ראש Claude Code",
+        "en": "Head of Claude Code"
+      },
+      "text": {
+        "he": "\"לא כתבתי אף שורת קוד אחת מאז נובמבר\". היום הוא מנהל צי של סוכנים במקום",
+        "en": "\"I have not written a single line of code since November.\" He runs a fleet of agents instead"
+      },
+      "url": "https://stationf.co/news/boris-cherny"
+    }
+  ],
+  "stocks": {
+    "asOf": "2026-12-16",
+    "items": [
+      {
+        "sym": "NVDA",
+        "name": {
+          "he": "אנבידיה",
+          "en": "Nvidia"
+        },
+        "price": 123.28,
+        "chg": 4.06,
+        "pct": 3.4
+      },
+      {
+        "sym": "ANT",
+        "name": {
+          "he": "אנתרופיק",
+          "en": "Anthropic"
+        },
+        "price": 131.36,
+        "chg": 2.14,
+        "pct": 1.66
+      },
+      {
+        "sym": "META",
+        "name": {
+          "he": "מטא",
+          "en": "Meta"
+        },
+        "price": 677.91,
+        "chg": 20.19,
+        "pct": 3.1
+      },
+      {
+        "sym": "GOOG",
+        "name": {
+          "he": "אלפבית (גוגל)",
+          "en": "Alphabet (Google)"
+        },
+        "price": 261.96,
+        "chg": 3.04,
+        "pct": 1.17
+      },
+      {
+        "sym": "MSFT",
+        "name": {
+          "he": "מיקרוסופט",
+          "en": "Microsoft"
+        },
+        "price": 422.29,
+        "chg": 0.01,
+        "pct": 0.0
+      }
+    ],
+    "sources": [
+      {
+        "label": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+      },
+      {
+        "label": "StockAnalysis",
+        "url": "https://stockanalysis.com/stocks/ant/history/"
+      }
+    ]
+  }
 }
