@@ -2,7 +2,7 @@
 
 A daily briefing on what's new in the AI world, in Hebrew (main) and English.
 
-**Live site:** https://idangal11.github.io/ai-news/
+**Live site:** https://idangal11.github.io/AI-news/
 
 ## How it works
 - Static site, no build step. GitHub Pages serves the `main` branch.
