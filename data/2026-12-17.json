@@ -545,5 +545,22 @@
   "sub": {
     "he": "Gemini Titanium מצא מעל 100 פרצות קריטיות ב-48 שעות, ג'מיני לומד לנהל שיחה אמיתית וסרטוני AI מגיעים ל-45 שניות. וגם: אנתרופיק מריצה 43 אלף סוכנים במקביל",
     "en": "Gemini Titanium found 100+ critical bugs in 48 hours, Gemini learns real conversation and AI video reaches 45 seconds. Plus: Anthropic runs 43,000 agents at once"
-  }
+  },
+  "hot": [
+    {
+      "he": "אנתרופיק מבקשת 17 מיליארד דולר לשבבי Nvidia",
+      "en": "Anthropic seeks $17B for Nvidia chips",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+    },
+    {
+      "he": "Replit קונה את Cline",
+      "en": "Replit buys Cline",
+      "url": "https://replit.com/blog"
+    },
+    {
+      "he": "ארבע מדינות תובעות את מעבדות ה-AI",
+      "en": "Four states sue the AI labs",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    }
+  ]
 }

@@ -9,6 +9,7 @@ A daily briefing on what's new in the AI world, in Hebrew (main) and English.
 - Each day is one file: `data/YYYY-MM-DD.json`, with every text in `{"he": ..., "en": ...}`.
 - `data/index.json` lists the days; the newest one opens first, older ones are in the archive menu.
 - Images for a day go in `assets/img/YYYY-MM-DD/`. Remote image URLs also work.
+- `hot`: up to 3 extra hot headlines shown as bullets under the main headline (he, en, url).
 - `flash`: running flashes (who, role, text, time, url) shown as a ynet-style strip.
 - `stocks`: daily closing snapshot (asOf + items with sym, name, price, chg, pct) shown in the sidebar.
 - Writing style (Hebrew): ynet-like. Punchy headlines, often "quote: point" or "number: point", bold and tight; a one-line `sub` under the day headline; summaries as short news subtitles.

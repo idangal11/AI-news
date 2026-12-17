@@ -1,7 +1,7 @@
 {
 const UI={
-  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',dgt:'הפיצוץ של הדאטה',dgs:'יותר מידע נוצר בעולם בשנה מאשר ב-2010',dgn:'זטה-בייט בשנה (ZB). קו מקווקו: תחזית.',dgk:(a,b)=>`מאז ש-ChatGPT יצא, כמות המידע שנוצר בשנה כמעט הוכפלה: מ-${a} ל-${b} זטה-בייט. זטה-בייט אחד הוא מיליארד טרה-בייט.`,dga:'גרף: כמות המידע שנוצר בעולם בכל שנה, 2010 עד 2028',yesterday:'אתמול',read:'לכתבה',src:'מקור: ',switch:'English',title:'מה חדש ב-AI',locale:'he-IL'},
-  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',dgt:'The data explosion',dgs:'more data created per year than in 2010',dgn:'Zettabytes per year (ZB). Dashed: forecast.',dgk:(a,b)=>`Since ChatGPT launched, the data the world creates each year has nearly doubled, from ${a} to ${b} ZB. One zettabyte is a billion terabytes.`,dga:'Chart: data created worldwide per year, 2010 to 2028',yesterday:'Yesterday',read:'Read more',src:'Source: ',switch:'עברית',title:"What's new in AI",locale:'en-US'}
+  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',dgt:'הפיצוץ של הדאטה',dgs:'יותר מידע נוצר בעולם בשנה מאשר ב-2010',dgn:'זטה-בייט בשנה (ZB). קו מקווקו: תחזית.',dgk:(a,b)=>`מאז ש-ChatGPT יצא, כמות המידע שנוצר בשנה כמעט הוכפלה: מ-${a} ל-${b} זטה-בייט. זטה-בייט אחד הוא מיליארד טרה-בייט.`,dga:'גרף: כמות המידע שנוצר בעולם בכל שנה, 2010 עד 2028',yesterday:'אתמול',read:'לכתבה',src:'מקור: ',switch:'English',title:'מה חדש ב-AI',byl:'מערכת מה חדש ב-AI',locale:'he-IL'},
+  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',dgt:'The data explosion',dgs:'more data created per year than in 2010',dgn:'Zettabytes per year (ZB). Dashed: forecast.',dgk:(a,b)=>`Since ChatGPT launched, the data the world creates each year has nearly doubled, from ${a} to ${b} ZB. One zettabyte is a billion terabytes.`,dga:'Chart: data created worldwide per year, 2010 to 2028',yesterday:'Yesterday',read:'Read more',src:'Source: ',switch:'עברית',title:"What's new in AI",byl:"What's new in AI desk",locale:'en-US'}
 };
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -27,7 +27,10 @@ function render(){
   $('lang').textContent=u.switch;
   $('day').innerHTML=days.map(d=>`<option value="${esc(d)}"${d===day?' selected':''}>${esc(fmt(d,true))}</option>`).join('');
   if(!data)return;
-  $('date').textContent=fmt(data.date);
+  {const [y,m,dd]=data.date.split('-').map(Number),dt=new Date(y,m-1,dd),num=`${String(dd).padStart(2,'0')}.${String(m).padStart(2,'0')}.${String(y).slice(2)}`;
+   let heb='';try{const pr=new Intl.DateTimeFormat('he-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric'}).formatToParts(dt),g=k=>pr.find(x=>x.type===k)?.value;heb=`${gem(+g('day'))} ב${g('month')} ה${gem(+g('year')%1000)}`}catch(e){}
+   $('date').textContent=lang==='he'&&heb?`${num}  |  ${heb}`:fmt(data.date);}
+  $('hot').innerHTML=(data.hot||[]).slice(0,3).map(h=>`<li><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(t(h))}</a></li>`).join('');
   $('headline').textContent=t(data.headline);
   $('sub').textContent=t(data.sub)||'';
   const [lead,...rest]=data.stories;
@@ -75,6 +78,9 @@ function drawDG(){
 }
 fetch('data/data-growth.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{DG=j;drawDG()}).catch(()=>{const e=document.querySelector('.dg');if(e)e.hidden=true});
 new ResizeObserver(()=>drawDG()).observe($('dgc'));
+function gem(n){const L=[[400,'ת'],[300,'ש'],[200,'ר'],[100,'ק'],[90,'צ'],[80,'פ'],[70,'ע'],[60,'ס'],[50,'נ'],[40,'מ'],[30,'ל'],[20,'כ'],[10,'י'],[9,'ט'],[8,'ח'],[7,'ז'],[6,'ו'],[5,'ה'],[4,'ד'],[3,'ג'],[2,'ב'],[1,'א']];let r='';
+  for(const [v,c] of L)while(n>=v){if(n===15||n===16){r+=n===15?'טו':'טז';n=0;break}r+=c;n-=v}
+  return r.length>1?r.slice(0,-1)+'"'+r.slice(-1):r+"'"}
 function rel(d){if(!data)return d;const diff=Math.round((new Date(data.date)-new Date(d))/864e5);return diff===0?UI[lang].today:diff===1?UI[lang].yesterday:fmt(d,true)}
 function fmt(d,short){const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString(UI[lang].locale,short?{day:'numeric',month:'short',year:'numeric'}:{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
 
