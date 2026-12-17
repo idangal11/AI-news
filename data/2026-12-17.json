@@ -562,5 +562,94 @@
       "en": "Four states sue the AI labs",
       "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
     }
-  ]
+  ],
+  "layoffs": {
+    "items": [
+      {
+        "company": "Vanta",
+        "date": "2026-12-16",
+        "num": "16%",
+        "what": {
+          "he": "מהעובדים",
+          "en": "of staff"
+        },
+        "ai": false,
+        "note": {
+          "he": "ההנהלה: החברה נעשתה איטית מדי ככל שגדלה",
+          "en": "CEO says the company got sluggish as it grew"
+        },
+        "url": "https://workinsiders.com/layoffs/2026-12/"
+      },
+      {
+        "company": "Oracle",
+        "date": "2026-12-11",
+        "num": "546",
+        "what": {
+          "he": "עובדים",
+          "en": "jobs"
+        },
+        "ai": false,
+        "note": {
+          "he": "קיצוץ נוסף בזמן שהחוב של החברה נסחר ברמות לחץ",
+          "en": "Another cut as Oracle's debt trades at stressed levels"
+        },
+        "url": "https://scanx.trade/stock-market-news/companies/oracle-cuts-546-jobs-project-jupiter-debt-trades-stressed-levels/51644370"
+      },
+      {
+        "company": "Magic",
+        "date": "2026-12-09",
+        "num": "⅓",
+        "what": {
+          "he": "מהעובדים",
+          "en": "of staff"
+        },
+        "ai": true,
+        "note": {
+          "he": "מפסיקה להתחרות במעבדות הגדולות ועוברת לבטיחות AI",
+          "en": "Stops racing the frontier labs, pivots to AI alignment"
+        },
+        "url": "https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger"
+      },
+      {
+        "company": "Spinny",
+        "date": "2026-12-02",
+        "num": "60",
+        "what": {
+          "he": "מצוות הפיתוח",
+          "en": "from the tech team"
+        },
+        "ai": true,
+        "note": {
+          "he": "לפי הדיווח, AI כותב כבר כמעט 90% מהקוד",
+          "en": "AI reportedly writes nearly 90% of its code"
+        },
+        "url": "https://m.economictimes.com/tech/startups/ipo-bound-spinny-lays-off-50-60-people-from-tech-team-as-ai-adoption-rises-sources/articleshow/136377772.cms"
+      },
+      {
+        "company": "Canva",
+        "date": "2026-12-01",
+        "num": "22%",
+        "what": {
+          "he": "מהעובדים",
+          "en": "of staff"
+        },
+        "ai": false,
+        "note": {
+          "he": "וגם סוגרת את כלי הסרת הרקע remove.bg",
+          "en": "Also shuts down the remove.bg tool"
+        },
+        "url": "https://wisevoter.com/world/2026/12/01/canva-shuts-down-removebg-cuts-jobs"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WorkInsiders",
+        "url": "https://workinsiders.com/layoffs/2026-12/"
+      },
+      {
+        "label": "OpenTools",
+        "url": "https://opentools.ai/news/tech-layoffs-december-2026-magic-spinny-pushpress-ai-job-cuts-tracker"
+      }
+    ]
+  }
 }
