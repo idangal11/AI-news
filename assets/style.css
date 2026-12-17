@@ -123,7 +123,7 @@ dialog::backdrop{background:#000c}
 .media:has(.play) .num{padding-bottom:70px}
 
 /* data growth chart */
-.dg{margin-top:20px;padding-top:18px;border-top:1px solid #ffffff1f}
+.dg{}
 .dg h2{margin:0;font-size:20px;font-weight:900}
 .dgbig{margin:6px 0 4px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .dgbig b{font-size:44px;font-weight:900;color:#ffb400;line-height:1;direction:ltr}
@@ -155,7 +155,7 @@ dialog::backdrop{background:#000c}
 .lead .hot{flex-direction:column}.lead .hot li+li::before{width:6px;height:6px;border-radius:50%;background:var(--red);margin-inline:0 8px}
 
 /* layoffs */
-.lo{margin-top:20px;padding-top:18px;border-top:1px solid #ffffff1f}
+.lo{}
 .lo h2{margin:0;font-size:20px;font-weight:900}
 .lo ul{list-style:none;margin:0;padding:0}
 .lo li a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid #ffffff14;text-decoration:none;color:#fff}
@@ -169,3 +169,9 @@ dialog::backdrop{background:#000c}
 .lnote{font-size:14px;color:#d8d6cf;line-height:1.4}
 .ldate{font-size:12px;color:#ff6b63;font-weight:700}
 .lo .snote a{color:#ffb400}
+
+/* separate sidebar panels */
+.stocks{background:none!important;padding:0!important;display:flex;flex-direction:column;gap:18px}
+.panel{background:light-dark(#30302e,#1f1e1d);color:#fff;border-radius:18px;padding:20px;margin:0!important;border-top:6px solid var(--green)}
+.panel.lo{border-top-color:var(--red)}.panel.dg{border-top-color:var(--amber)}
+.panel .snote{margin-bottom:0}
