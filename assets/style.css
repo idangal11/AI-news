@@ -190,4 +190,13 @@ dialog::backdrop{background:#000c}
 .ivti{font-size:15px;line-height:1.35;color:#e8e6df}
 .ivc:hover .ivti{text-decoration:underline}
 .ivgo{font-size:12px;font-weight:700;color:#6fa3ff}
-@media(min-width:981px){.cols{grid-template-columns:300px minmax(0,1fr)}.cols>aside{order:-1}}
+
+
+/* three-column layout: interviews | stories | data panels */
+.wrap{max-width:1400px}
+.side{display:flex;flex-direction:column;gap:18px;margin-top:28px}
+.cols{grid-template-columns:280px minmax(0,1fr) 280px}
+.cols .stories{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+@media(max-width:1180px){.cols{grid-template-columns:minmax(0,1fr) 280px}.sright{grid-column:1/-1;order:3}.sright .ivwrap{display:grid}}
+@media(max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}.sright{order:-1}.stocks{order:0}}
+.iv h2{margin:0;font-size:20px;font-weight:900}.iv .asof{margin:2px 0 12px;color:#a7b0bc;font-size:14px}

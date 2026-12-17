@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261217144122">
+<link rel="stylesheet" href="assets/style.css?v=20261217144456">
 </head>
 <body>
 <header class="top">
@@ -44,16 +44,18 @@
     </div>
   </section>
   <div class="cols">
-    <div>
-      <h2 class="sec" data-t="top">הסיפורים הגדולים</h2>
-      <section id="stories" class="stories"></section>
-    </div>
-    <aside class="stocks" aria-labelledby="stk-h">
+    <aside class="side sright" aria-label="interviews">
       <section class="iv panel" aria-labelledby="iv-h">
         <h2 id="iv-h" data-t="ivt">ראיונות</h2>
         <p class="asof" data-t="ivs">האנשים הגדולים בתעשייה, במילים שלהם</p>
         <div id="interviews"></div>
       </section>
+    </aside>
+    <div class="mid">
+      <h2 class="sec" data-t="top">הסיפורים הגדולים</h2>
+      <section id="stories" class="stories"></section>
+    </div>
+    <aside class="stocks side sleft" aria-labelledby="stk-h">
       <section class="panel pst">
       <h2 id="stk-h" data-t="stocks">מניות AI ושבבים</h2>
       <p class="asof" id="asof"></p>
@@ -85,6 +87,6 @@
 </footer>
 
 <dialog id="player"><button id="close" type="button" aria-label="Close">✕</button><div id="frame"></div></dialog>
-<script src="assets/app.js?v=20261217144122"></script>
+<script src="assets/app.js?v=20261217144456"></script>
 </body>
 </html>
