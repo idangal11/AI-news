@@ -268,3 +268,10 @@ dialog::backdrop{background:#000c}
   .card .play::before{border-width:6px 0 6px 10px;margin-inline-start:3px}
   .ivout{max-width:calc(100% - 8px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
+.fpause{margin-inline-start:auto;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.fpause:hover{border-color:var(--red)}
+.fpi{width:10px;height:12px;border-inline:3px solid currentColor;box-sizing:border-box}
+.fpi.play{width:0;height:0;border-inline:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent currentColor}
+[dir=rtl] .fpi.play{transform:scaleX(-1)}
+.ftrack.paused .frun{animation-play-state:paused}
+.ftrack.paused{overflow-x:auto}
