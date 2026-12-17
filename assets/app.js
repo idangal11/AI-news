@@ -35,7 +35,9 @@ function render(){
   $('quick').innerHTML=(data.quick||[]).map(q=>`<a class="hit ${q.color}" href="${esc(q.url)}" target="_blank" rel="noopener"><b>${esc(t(q.title))}</b><span>${esc(t(q.text))}</span></a>`).join('');
   $('quote').hidden=!data.quote;
   if(data.quote)$('quote').innerHTML=`“${esc(t(data.quote.text))}”<br><a href="${esc(data.quote.url)}" target="_blank" rel="noopener">${esc(u.read)} ${lang==='he'?'←':'→'}</a>`;
-  $('flash').innerHTML=(data.flash||[]).map(f=>`<a class="fi" href="${esc(f.url)}" target="_blank" rel="noopener"><span class="fwho">${esc(t(f.who))} <span>· ${esc(t(f.role))}</span></span><span class="ft">${esc(t(f.text))}</span><span class="ftime">${esc(rel(f.time))}</span></a>`).join('');
+  const fl=(data.flash||[]).map(f=>`<a class="fi" href="${esc(f.url)}" target="_blank" rel="noopener"><span class="fwho">${esc(t(f.who))} <span>· ${esc(t(f.role))}</span></span><span class="ft">${esc(t(f.text))}</span><span class="ftime">${esc(rel(f.time))}</span></a>`).join('');
+  $('flash').innerHTML=fl+fl.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ');
+  requestAnimationFrame(()=>{const w=$('flash').scrollWidth/2;$('flash').style.animationDuration=Math.max(20,w/35)+'s'});
   document.querySelector('.flash').hidden=!(data.flash||[]).length;
   const st=data.stocks;document.querySelector('.stocks').hidden=!st;
   if(st){
@@ -65,8 +67,6 @@ $('player').addEventListener('close',()=>$('frame').innerHTML='');
 $('player').addEventListener('click',e=>{if(e.target===$('player'))$('player').close()});
 document.addEventListener('click',e=>{const b=e.target.closest('.play');if(b)play(+b.dataset.i)});
 $('lang').addEventListener('click',()=>{lang=lang==='he'?'en':'he';try{localStorage.setItem('lang',lang)}catch(e){}history.replaceState(null,'',lang==='en'?'#en':location.pathname);render()});
-const fs=k=>{const tr=$('flash'),w=tr.querySelector('.fi')?.offsetWidth||300,dir=getComputedStyle(tr).direction==='rtl'?-1:1;tr.scrollBy({left:k*w*dir,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
-$('fprev').addEventListener('click',()=>fs(-1));$('fnext').addEventListener('click',()=>fs(1));
 $('day').addEventListener('change',e=>load(e.target.value));
 
 (async()=>{
