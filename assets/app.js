@@ -1,7 +1,7 @@
 {
 const UI={
-  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',fstop:'עצור',fgo:'המשך',ivt:'ראיונות',ivs:'האנשים הגדולים בתעשייה, במילים שלהם',ivw:'לצפייה בראיון',ivr:'לקריאת הראיון',lot:'פיטורים בהייטק',los:'5 הקיצוצים האחרונים והבולטים',lon:'הקיצוץ קשור ל-AI = 🤖',aiTag:'בגלל AI',dgt:'הפיצוץ של הדאטה',dgs:'יותר מידע נוצר בעולם בשנה מאשר ב-2010',dgn:'זטה-בייט בשנה (ZB). קו מקווקו: תחזית.',dgk:(a,b)=>`מאז ש-ChatGPT יצא, כמות המידע שנוצר בשנה כמעט הוכפלה: מ-${a} ל-${b} זטה-בייט. זטה-בייט אחד הוא מיליארד טרה-בייט.`,dga:'גרף: כמות המידע שנוצר בעולם בכל שנה, 2010 עד 2028',yesterday:'אתמול',read:'לכתבה',src:'מקור: ',switch:'English',title:'מה חדש ב-AI',byl:'מערכת מה חדש ב-AI',locale:'he-IL'},
-  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',fstop:'Pause',fgo:'Play',ivt:'Interviews',ivs:'The biggest names in the industry, in their own words',ivw:'Watch the interview',ivr:'Read the interview',lot:'Tech layoffs',los:'The 5 latest notable cuts',lon:'🤖 = the cut is tied to AI.',aiTag:'AI-driven',dgt:'The data explosion',dgs:'more data created per year than in 2010',dgn:'Zettabytes per year (ZB). Dashed: forecast.',dgk:(a,b)=>`Since ChatGPT launched, the data the world creates each year has nearly doubled, from ${a} to ${b} ZB. One zettabyte is a billion terabytes.`,dga:'Chart: data created worldwide per year, 2010 to 2028',yesterday:'Yesterday',read:'Read more',src:'Source: ',switch:'עברית',title:"What's new in AI",byl:"What's new in AI desk",locale:'en-US'}
+  he:{brand:'מה חדש ב-AI',archive:'ארכיון',top:'הסיפורים הגדולים',quick:'בקצרה',sources:'מקורות:',note:'מתעדכן כל בוקר ב-8:00. המספרים של החברות הם כפי שדווחו על ידן.',watch:'צפו בסרטון',flash:'מבזקים',stocks:'מניות AI ושבבים',snote:'מחירי סגירה מהמסחר האחרון בוול סטריט, מתעדכנים כל בוקר. לא בזמן אמת ולא המלצת השקעה.',asof:'נכון לסגירה ב-',today:'היום',fstop:'עצור',fgo:'המשך',ivt:'ראיונות',ivs:'האנשים הגדולים בתעשייה, במילים שלהם',ivw:'לצפייה בראיון',ivr:'לקריאת הראיון',lot:'פיטורים בהייטק',los:'5 הקיצוצים האחרונים והבולטים',lon:'הקיצוץ קשור ל-AI = 🤖',aiTag:'בגלל AI',dgt:'הפיצוץ של הדאטה',dgs:'יותר מידע נוצר בעולם בשנה מאשר ב-2010',dgn:'זטה-בייט בשנה (ZB). קו מקווקו: תחזית.',dgk:(a,b)=>`מאז ש-ChatGPT יצא, כמות המידע שנוצר בשנה כמעט הוכפלה: מ-${a} ל-${b} זטה-בייט. זטה-בייט אחד הוא מיליארד טרה-בייט.`,dga:'גרף: כמות המידע שנוצר בעולם בכל שנה, 2010 עד 2028',yesterday:'אתמול',read:'לכתבה',src:'מקור: ',switch:'English',sw:'EN',title:'מה חדש ב-AI',byl:'מערכת מה חדש ב-AI',locale:'he-IL'},
+  en:{brand:"What's new in AI",archive:'Archive',top:'Top stories',quick:'Quick hits',sources:'Sources:',note:"Updated every morning at 8:00. Company figures are as reported by the companies.",watch:'Watch video',flash:'Flashes',stocks:'AI & chip stocks',snote:'Closing prices from the last Wall Street session, updated every morning. Not real-time and not investment advice.',asof:'As of close on ',today:'Today',fstop:'Pause',fgo:'Play',ivt:'Interviews',ivs:'The biggest names in the industry, in their own words',ivw:'Watch the interview',ivr:'Read the interview',lot:'Tech layoffs',los:'The 5 latest notable cuts',lon:'🤖 = the cut is tied to AI.',aiTag:'AI-driven',dgt:'The data explosion',dgs:'more data created per year than in 2010',dgn:'Zettabytes per year (ZB). Dashed: forecast.',dgk:(a,b)=>`Since ChatGPT launched, the data the world creates each year has nearly doubled, from ${a} to ${b} ZB. One zettabyte is a billion terabytes.`,dga:'Chart: data created worldwide per year, 2010 to 2028',yesterday:'Yesterday',read:'Read more',src:'Source: ',switch:'עברית',sw:'עב',title:"What's new in AI",byl:"What's new in AI desk",locale:'en-US'}
 };
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -19,12 +19,16 @@ const media=(s,i)=>{
 };
 const stat=s=>s.image&&s.big?`<div class="stat"><b>${esc(s.big.value)}</b><span>${esc(t(s.big.label))}</span></div>`:'';
 
+let hi=0;
+function showHot(){const l=[...document.querySelectorAll('#hot li')];l.forEach((e,k)=>e.classList.toggle('on',k===hi%l.length))}
+document.addEventListener('click',e=>{if(e.target.closest('#hnext')){hi++;showHot()}});
+setInterval(()=>{if(matchMedia('(max-width:700px)').matches&&!document.hidden){hi++;showHot()}},6000);
 function render(){
   const u=UI[lang];
   document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';
   document.title=u.title;
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=u[e.dataset.t]);
-  $('lang').textContent=u.switch;
+  $('lang').innerHTML=`<span class="lf">${u.switch}</span><span class="ls">${u.sw}</span>`;
   setFP();
   $('day').innerHTML=days.map(d=>`<option value="${esc(d)}"${d===day?' selected':''}>${esc(fmt(d,true))}</option>`).join('');
   if(!data)return;
@@ -32,6 +36,7 @@ function render(){
    let heb='';try{const pr=new Intl.DateTimeFormat('he-u-ca-hebrew',{day:'numeric',month:'long',year:'numeric'}).formatToParts(dt),g=k=>pr.find(x=>x.type===k)?.value;heb=`${gem(+g('day'))} ב${g('month')} ה${gem(+g('year')%1000)}`}catch(e){}
    $('date').textContent=lang==='he'&&heb?`${num}  |  ${heb}`:fmt(data.date);}
   $('hot').innerHTML=(data.hot||[]).slice(0,3).map(h=>`<li><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(t(h))}</a></li>`).join('');
+  hi=0;showHot();
   const [lead,...rest]=data.stories;
   $('leadwrap').className=`lead ${lead.color}`;
   $('leadmedia').innerHTML=media(lead,0);
@@ -89,6 +94,7 @@ function drawDG(){
 }
 fetch('data/data-growth.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{DG=j;drawDG()}).catch(()=>{const e=document.querySelector('.dg');if(e)e.hidden=true});
 new ResizeObserver(()=>drawDG()).observe($('dgc'));
+new ResizeObserver(()=>{const f=$('flash');if(f)f.style.animationDuration=Math.max(20,f.scrollWidth/2/35)+'s'}).observe($('flash'));
 function gem(n){const L=[[400,'ת'],[300,'ש'],[200,'ר'],[100,'ק'],[90,'צ'],[80,'פ'],[70,'ע'],[60,'ס'],[50,'נ'],[40,'מ'],[30,'ל'],[20,'כ'],[10,'י'],[9,'ט'],[8,'ח'],[7,'ז'],[6,'ו'],[5,'ה'],[4,'ד'],[3,'ג'],[2,'ב'],[1,'א']];let r='';
   for(const [v,c] of L)while(n>=v){if(n===15||n===16){r+=n===15?'טו':'טז';n=0;break}r+=c;n-=v}
   return r.length>1?r.slice(0,-1)+'"'+r.slice(-1):r+"'"}
@@ -112,7 +118,7 @@ $('player').addEventListener('click',e=>{if(e.target===$('player'))$('player').c
 document.addEventListener('click',e=>{const b=e.target.closest('.play');if(b)play(+b.dataset.i)});
 $('lang').addEventListener('click',()=>{lang=lang==='he'?'en':'he';try{localStorage.setItem('lang',lang)}catch(e){}history.replaceState(null,'',lang==='en'?'#en':location.pathname);render()});
 let fpaused=false;try{fpaused=localStorage.getItem('fpaused')==='1'}catch(e){}
-function setFP(){const b=$('fpause'),u=UI[lang];document.querySelector('.ftrack').classList.toggle('paused',fpaused);b.setAttribute('aria-pressed',fpaused);b.innerHTML=fpaused?`<span class="fpi play"></span>${u.fgo}`:`<span class="fpi"></span>${u.fstop}`}
+function setFP(){const b=$('fpause'),u=UI[lang];document.querySelector('.ftrack').classList.toggle('paused',fpaused);b.setAttribute('aria-pressed',fpaused);b.setAttribute('aria-label',fpaused?u.fgo:u.fstop);b.innerHTML=fpaused?`<span class="fpi play"></span><span class="fpt">${u.fgo}</span>`:`<span class="fpi"></span><span class="fpt">${u.fstop}</span>`}
 $('fpause').addEventListener('click',()=>{fpaused=!fpaused;try{localStorage.setItem('fpaused',fpaused?'1':'0')}catch(e){}setFP()});
 $('day').addEventListener('change',e=>load(e.target.value));
 
