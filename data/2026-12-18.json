@@ -1,0 +1,711 @@
+{
+ "date": "2026-12-18",
+ "headline": {
+  "he": "Claude מוצא תגליות בביולוגיה, מטא מייצרת סרטונים עם סאונד ושבבי Nvidia בסנאט",
+  "en": "Claude finds biology ideas, Meta's video AI gets sound, and Nvidia chips hit the Senate"
+ },
+ "sub": {
+  "he": "אנתרופיק נותנת 100 מיליון דולר לבדוק 270 השערות של Claude, Muse Video 2 מגיע לאינסטגרם, ואפשר לדבר עם Claude Code. וגם: Nvidia קפצה ב-11.75%",
+  "en": "Anthropic offers $100M to test 270 Claude conjectures, Muse Video 2 hits Instagram, and Claude Code learns to talk. Plus: Nvidia jumps 11.75%"
+ },
+ "stories": [
+  {
+   "color": "amber",
+   "tag": {
+    "he": "מדע",
+    "en": "Science"
+   },
+   "title": {
+    "he": "\"שותף חדש למעבדה\": Claude מצא 270 תגליות בביולוגיה",
+    "en": "Claude agents found hundreds of possible biology discoveries, and Anthropic offers $100M to test them"
+   },
+   "summary": {
+    "he": "אלפי סוכנים של Claude סרקו במשך חודשיים נתוני גנומים וחלבונים, ומצאו עשרות אלפי רעיונות. 270 הטובים פורסמו בקטלוג פתוח, ביניהם קוד גנטי של 8 אותיות בנגיפים וגן נשכח במוח האדם. כל מעבדה שתבדוק אחד מהם תקבל 120 אלף דולר",
+    "en": "Thousands of Claude agents spent two months mining public genome and protein data. The 270 best ideas are in an open catalog, from viruses that may read DNA in 8-letter groups to an overlooked gene in the human brain. Labs that test one get $120K plus Claude credits."
+   },
+   "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+   "big": {
+    "value": "$100M",
+    "label": {
+     "he": "במענקים למדענים שיבדקו את ההשערות",
+     "en": "in grants for scientists to test the ideas"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "ההכרזה של Anthropic",
+      "en": "Anthropic announcement"
+     },
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "label": {
+      "he": "הקטלוג המלא",
+      "en": "The open catalog"
+     },
+     "url": "https://conjectures.claude.com/"
+    },
+    {
+     "label": {
+      "he": "SiliconANGLE",
+      "en": "SiliconANGLE"
+     },
+     "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "וידאו",
+    "en": "Video"
+   },
+   "title": {
+    "he": "30 שניות עם סאונד: מטא משיקה את Muse Video 2 לאינסטגרם ולוואטסאפ",
+    "en": "Meta's Muse Video 2 makes 30-second clips with sound, inside Instagram and WhatsApp"
+   },
+   "summary": {
+    "he": "המודל החדש של מטא יוצר קליפים של עד 30 שניות עם אודיו מסונכרן ומחבר סצנות לסיפור ארוך. לצידו Muse Image 2 לעריכת תמונות. הכל נכנס לאינסטגרם, וואטסאפ, מסנג'ר ו-Meta AI, עם סימן מים בלתי נראה",
+    "en": "Muse Video 2 makes clips up to 30 seconds with synced audio and can stitch scenes into longer stories. Muse Image 2 upgrades editing. Both land in Instagram, WhatsApp, Messenger and Meta AI, with an invisible watermark."
+   },
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+   "video": {
+    "type": "mp4",
+    "src": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4"
+   },
+   "links": [
+    {
+     "label": {
+      "he": "ההכרזה של מטא",
+      "en": "Meta announcement"
+     },
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+     "label": {
+      "he": "צפו בסרטון",
+      "en": "Watch the video"
+     },
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
+     "video": true
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "קוד",
+    "en": "Code"
+   },
+   "title": {
+    "he": "\"תגיד לו בקול\": עכשיו אפשר לדבר עם Claude Code",
+    "en": "You can now talk to Claude Code out loud"
+   },
+   "summary": {
+    "he": "אנתרופיק פותחת בבטא שיחות קוליות ב-Claude Code. אומרים לו מה לבנות, והוא עונה בקול ומספר מה הוא עושה תוך כדי. עובד במחשב ובדפדפן למנויי Pro, Max, Ultra ו-Team. פקודות רגישות עדיין דורשות אישור",
+    "en": "Anthropic opened a beta of voice conversations in Claude Code: say what to build and it answers aloud, narrating as it works. Desktop and web, for Pro, Max, Ultra and Team. Sensitive commands still need approval."
+   },
+   "big": {
+    "value": "4",
+    "label": {
+     "he": "מסלולי מנוי שמקבלים קול: Pro, Max, Ultra, Team",
+     "en": "plans get voice: Pro, Max, Ultra, Team"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Dataconomy",
+      "en": "Dataconomy"
+     },
+     "url": "https://dataconomy.com/2026/12/17/anthropic-adds-beta-voice-conversations-to-claude-code/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "רובוטים",
+    "en": "Robots"
+   },
+   "title": {
+    "he": "כמעט 7 דקות בלי לעצור: הרובוט שלמד \"זיכרון שריר\"",
+    "en": "Physical Intelligence's π1 keeps a robot on one task for almost 7 minutes"
+   },
+   "summary": {
+    "he": "Physical Intelligence משיקה את π1, מודל שמחזיק רובוט במשימה אחת כמעט 7 דקות, לעומת 39 שניות בדור הקודם. במקביל דווח שהחברה גייסה 1.5 מיליארד דולר בשווי של 20.6 מיליארד",
+    "en": "π1 keeps a robot on one task for just under seven minutes, up from 39 seconds for the last model. The company reportedly raised $1.5B at a $20.6B valuation."
+   },
+   "image": "https://media.thenextweb.com/2026/12/physical-intelligence-robot-folding-clothes-bedroom.jpg",
+   "big": {
+    "value": "×10",
+    "label": {
+     "he": "משימות ארוכות יותר מהדור הקודם",
+     "en": "longer tasks than the last model"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "הבלוג של החברה",
+      "en": "Company blog"
+     },
+     "url": "https://www.pi.website/blog/pi1"
+    },
+    {
+     "label": {
+      "he": "The Next Web",
+      "en": "The Next Web"
+     },
+     "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "עבודה",
+    "en": "Jobs"
+   },
+   "title": {
+    "he": "ה-AI עוד לא לוקח משרות, אבל מעלה את התפוקה ב-20%",
+    "en": "AI isn't killing US jobs yet, but exposed industries got 20% more productive"
+   },
+   "summary": {
+    "he": "דו\"ח חדש של אנתרופיק: אין עדיין פער באבטלה או בשכר בגלל AI. אבל בענפים החשופים לו, כמו תוכנה ובנקאות, התפוקה לשעה עלתה ביותר מ-20% מאז סוף 2022, לעומת 3% בשאר. מי שעלול להיפגע ראשון: בוגרים צעירים",
+    "en": "Anthropic's Economic Index finds no AI gap in unemployment or wages yet. But output per hour in the most exposed industries rose 20%+ since late 2022, versus 3% elsewhere. Young graduates may feel it first."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers-1200x675.png",
+   "big": {
+    "value": "20%+",
+    "label": {
+     "he": "יותר תפוקה לשעה בענפים החשופים ל-AI",
+     "en": "more output per hour in AI-exposed industries"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "הדו\"ח של Anthropic",
+      "en": "Anthropic report"
+     },
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "\"שקרי לגמרי\": שר המסחר נחקר בסנאט על הברחת שבבי Nvidia לסין",
+    "en": "Lutnick grilled in the Senate over Nvidia chips smuggled to China"
+   },
+   "summary": {
+    "he": "מזכר של משרד החוץ האמריקאי הזהיר כבר ביוני מרשת הברחה \"בהיקף תעשייתי\" של שבבי Nvidia לסין, בשווי של לפחות 1.2 מיליארד דולר. בשימוע סוער של שלוש שעות הטיל השר לוטניק את האשמה על אחרים, וצפה כתבי אישום \"בקרוב מאוד\"",
+    "en": "A June State Department cable warned of an \"industrial-scale\" network that moved at least $1.2B of Nvidia chips to China. In a three-hour hearing, Lutnick blamed others and said indictments are coming \"very, very soon\"."
+   },
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg",
+   "big": {
+    "value": "$1.2B",
+    "label": {
+     "he": "בשבבים שהוברחו לסין דרך טייוואן",
+     "en": "in chips smuggled to China via Taiwan"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "CBS News",
+      "en": "CBS News"
+     },
+     "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion"
+    },
+    {
+     "label": {
+      "he": "וידאו ב-CBS",
+      "en": "CBS video"
+     },
+     "url": "https://www.cbsnews.com/video/state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year/",
+     "video": true
+    },
+    {
+     "label": {
+      "he": "Engadget: מה למדנו מהשימוע",
+      "en": "Engadget: hearing takeaways"
+     },
+     "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "סוכנים",
+    "en": "Agents"
+   },
+   "title": {
+    "he": "4 סוכנים שבודקים זה את זה: Perplexity עוקפת את GPT-6.2 Sol",
+    "en": "Perplexity's Hydra 1 Flash: four agents that check each other beat GPT-6.2 Sol"
+   },
+   "summary": {
+    "he": "Perplexity משחררת את Hydra 1 Flash, סוכני מחקר שמחלקים ביניהם את העבודה ובודקים זה את המקורות של זה. לפי החברה, סוכן אחד השתווה ל-Claude Opus 5.5 בזול יותר, וצוות של ארבעה ניצח את GPT-6.2 Sol. המשקלות פתוחים",
+    "en": "Hydra 1 Flash splits research across agents that cross-check sources. Perplexity says one agent matched Claude Opus 5.5 for less, and a four-agent team beat GPT-6.2 Sol. Weights are open."
+   },
+   "big": {
+    "value": "4×",
+    "label": {
+     "he": "סוכנים בצוות שניצח את GPT-6.2 Sol",
+     "en": "agents in the team that beat GPT-6.2 Sol"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "ההכרזה ב-X",
+      "en": "Announcement on X"
+     },
+     "url": "https://x.com/perplexity_ai/status/2133248476440117552"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "blue",
+   "title": {
+    "he": "Cyera גייסה מיליארד דולר",
+    "en": "Cyera raises $1B"
+   },
+   "text": {
+    "he": "חברת אבטחת הסוכנים שווה עכשיו 20 מיליארד דולר, לעומת 12 קודם.",
+    "en": "The agent-security firm is now valued at $20B, up from $12B."
+   },
+   "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "כפתור כיבוי ל-AI ב-Photoshop",
+    "en": "Adobe adds an AI off switch"
+   },
+   "text": {
+    "he": "Photoshop ו-Lightroom מאפשרים לכבות את הכלים הגנרטיביים.",
+    "en": "Photoshop and Lightroom can now turn generative features off."
+   },
+   "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "פחות אתרים חוסמים את סוכני ChatGPT",
+    "en": "Fewer sites block ChatGPT agents"
+   },
+   "text": {
+    "he": "החסימה ירדה ביותר מחצי ב-1,000 האתרים הגדולים. אמזון עדיין חוסמת.",
+    "en": "Blocking fell by over half across the top 1,000 sites. Amazon still blocks."
+   },
+   "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "SpaceX מפתחת שבב AI עם Broadcom",
+    "en": "SpaceX building an AI chip with Broadcom"
+   },
+   "text": {
+    "he": "לפי רויטרס, ייצור כבר ב-2028. מאסק הכחיש את הדיווח.",
+    "en": "Reuters says production could start in 2028. Musk disputed it."
+   },
+   "url": "https://www.thehindubusinessline.com/info-tech/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/article71825492.ece"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Gemini Decision 2",
+    "en": "Gemini Decision 2"
+   },
+   "text": {
+    "he": "מודל של גוגל שמדרג טקסט, תמונות ווידאו בלי לייצר מילים, ב-10 סנט למיליון טוקנים.",
+    "en": "Google's model scores text, images and video without generating, at $0.10 per million tokens."
+   },
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "Cognition קונה את Zellic",
+    "en": "Cognition buys Zellic"
+   },
+   "text": {
+    "he": "יוצרת Devin רוכשת חברת אבטחה כדי לבנות את Devin Security.",
+    "en": "Devin's maker buys a security firm for Devin Security."
+   },
+   "url": "https://cognition.com/blog/zellic-joining-cognition"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Character.AI נמכרה ב-24.7 מיליון",
+    "en": "Character.AI sold for $24.7M"
+   },
+   "text": {
+    "he": "שופטת פשיטת רגל אישרה את המכירה למרות הצעה של 40 מיליון.",
+    "en": "A bankruptcy judge approved the sale over a $40M rival bid."
+   },
+   "url": "https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "AI גילה 6 סגסוגות מתכת",
+    "en": "AI finds six new metal alloys"
+   },
+   "text": {
+    "he": "אחת מהן מתחמצנת ב-85% פחות ב-1,000 מעלות. אולי למנועי סילון.",
+    "en": "One oxidizes 85% less at 1,000°C, a candidate for jet engines."
+   },
+   "url": "https://timesofindia.indiatimes.com/science/discovery/ai-discovers-six-new-metal-alloys-in-just-weeks-one-shows-85-less-oxidation-mass-gain-at-1000c-than-conventional-superalloys-and-could-help-build-future-jet-engines/articleshow/136790350.cms"
+  }
+ ],
+ "hot": [
+  {
+   "he": "מאסק: Grok 4.8 יוצא בשבוע הבא",
+   "en": "Musk: Grok 4.8 ships next week",
+   "url": "https://panews.io/articles/01a2871e-e05f-7692-8df2-6b82117cdd8d"
+  },
+  {
+   "he": "Ramp קפצה לשווי של 78 מיליארד דולר",
+   "en": "Ramp jumps to a $78B valuation",
+   "url": "https://ramp.com/blog/ramp-at-78-billion"
+  },
+  {
+   "he": "TSMC משקיעה 22.6 מיליארד דולר בקמפוס שבבים בטקסס",
+   "en": "TSMC to invest $22.6B in a Texas chip campus",
+   "url": "https://aienews.org/digest/2026-12-17/"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל xAI",
+    "en": "xAI CEO"
+   },
+   "text": {
+    "he": "Grok 4.8 ייצא בשבוע הבא: \"שיפור משמעותי, אבל עוד לא מודל מוביל\"",
+    "en": "Grok 4.8 ships next week: \"a significant improvement, but not yet a leading model\""
+   },
+   "url": "https://panews.io/articles/01a2871e-e05f-7692-8df2-6b82117cdd8d"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "הווארד לוטניק",
+    "en": "Howard Lutnick"
+   },
+   "role": {
+    "he": "שר המסחר האמריקאי",
+    "en": "US Commerce Secretary"
+   },
+   "text": {
+    "he": "בשימוע בסנאט: כתבי אישום על הברחת שבבי Nvidia יוגשו \"בקרוב מאוד\"; ג'נסן הואנג \"עשה מה שהיה צריך\"",
+    "en": "At the Senate: Nvidia smuggling indictments are coming \"very, very soon\"; Jensen Huang \"did what he was supposed to do\""
+   },
+   "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "סרגיי לוין",
+    "en": "Sergey Levine"
+   },
+   "role": {
+    "he": "ממייסדי Physical Intelligence",
+    "en": "Physical Intelligence co-founder"
+   },
+   "text": {
+    "he": "על π1: נותנים לרובוטים \"זיכרון שריר\", מעבר למה שאפשר לתאר במילים ובקוד",
+    "en": "On π1: it gives robots \"muscle memory\", beyond what words and code can describe"
+   },
+   "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1"
+  },
+  {
+   "time": "2026-12-16",
+   "who": {
+    "he": "חכים ג'פריס",
+    "en": "Hakeem Jeffries"
+   },
+   "role": {
+    "he": "יו\"ר הבית הנכנס",
+    "en": "Incoming House Speaker"
+   },
+   "text": {
+    "he": "חושף \"מגילת זכויות ל-AI\" של הדמוקרטים: רגולציה פדרלית במקום רגולציה עצמית",
+    "en": "Unveils Democrats' AI Bill of Rights: federal rules instead of self-regulation"
+   },
+   "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+  },
+  {
+   "time": "2026-12-16",
+   "who": {
+    "he": "תיבו סוטיו",
+    "en": "Thibault Sottiaux"
+   },
+   "role": {
+    "he": "מנהל מוצר ב-OpenAI",
+    "en": "OpenAI product lead"
+   },
+   "text": {
+    "he": "ב-2027 כל הסוכנים יתאחדו לממשק אחד בתוך ChatGPT",
+    "en": "In 2027, OpenAI's agents will merge into one ChatGPT interface"
+   },
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+  },
+  {
+   "time": "2026-12-16",
+   "who": {
+    "he": "מארק וורנר",
+    "en": "Mark Warner"
+   },
+   "role": {
+    "he": "סנאטור אמריקאי",
+    "en": "US senator"
+   },
+   "text": {
+    "he": "יחקור אם הברחת שבבי Nvidia הייתה רחבה הרבה יותר ממה שידוע",
+    "en": "Will probe whether Nvidia chip smuggling went far wider than known"
+   },
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-17",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 137.77,
+    "chg": 14.49,
+    "pct": 11.75
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 137.5,
+    "chg": 6.14,
+    "pct": 4.67
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 703.8,
+    "chg": 25.89,
+    "pct": 3.82
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 275.29,
+    "chg": 13.33,
+    "pct": 5.09
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 439.2,
+    "chg": 16.91,
+    "pct": 4.0
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   },
+   {
+    "company": "CableLabs",
+    "date": "2026-12-16",
+    "num": "30%",
+    "what": {
+     "he": "מהעובדים",
+     "en": "of staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "\"איפוס אסטרטגי\" במעבדת המחקר של תעשיית הכבלים",
+     "en": "A \"strategic reset\" at the cable industry's R&D lab"
+    },
+    "url": "https://www.lightreading.com/cable-technology/cablelabs-cuts-nearly-30-of-workforce-in-strategic-reset"
+   },
+   {
+    "company": "Vanta",
+    "date": "2026-12-15",
+    "num": "16%",
+    "what": {
+     "he": "מהעובדים",
+     "en": "of staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ההנהלה: החברה נעשתה איטית מדי ככל שגדלה",
+     "en": "CEO says the company got sluggish as it grew"
+    },
+    "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+   },
+   {
+    "company": "Moon Active",
+    "date": "2026-12-10",
+    "num": "200",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יוצרת Coin Master הישראלית מפטרת למרות הכנסות שיא",
+     "en": "The Israeli maker of Coin Master cuts despite record revenue"
+    },
+    "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/"
+   },
+   {
+    "company": "Spotify",
+    "date": "2026-12-09",
+    "num": "400",
+    "what": {
+     "he": "עובדים (5%)",
+     "en": "jobs (5%)"
+    },
+    "ai": true,
+    "note": {
+     "he": "לפי רויטרס, בין הסיבות: אתגרי ה-AI הגנרטיבי",
+     "en": "Reuters cites the challenges of generative AI"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Design News",
+    "url": "https://www.designnews.com/business/happy-holidays-you-ve-been-let-go"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+  },
+  {
+   "label": "Daimonia",
+   "url": "https://daimonia.ai/ai-news/2026-12-17/"
+  },
+  {
+   "label": "Rio Rundown",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-17-2026-ai-regulation"
+  },
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-17/"
+  }
+ ]
+}
