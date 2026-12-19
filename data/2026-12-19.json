@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-19",
+ "headline": {
+  "he": "אנתרופיק עוברת 2 טריליון דולר, מיסטרל משיקה את Mistral 5 ו-AI מנחש קוד של אייפון",
+  "en": "Anthropic tops $2 trillion, Mistral 5 arrives, and an AI guesses iPhone PINs"
+ },
+ "sub": {
+  "he": "מניית אנתרופיק זינקה ב-12.8% לפני הכניסה לנאסד\"ק 100, מיסטרל משחררת את המודלים הפתוחים הכי חזקים באירופה, ו-Micron מכה את התחזיות. וגם: מדברים עם Claude בכל אפליקציה",
+  "en": "Anthropic jumps 12.8% before joining the Nasdaq-100, Mistral ships Europe's strongest open models, and Micron smashes records. Plus: dictate to Claude in any app"
+ },
+ "stories": [
+  {
+   "color": "green",
+   "tag": {
+    "he": "שוק ההון",
+    "en": "Markets"
+   },
+   "title": {
+    "he": "2 טריליון דולר: אנתרופיק זינקה ב-12.8% לשיא של כל הזמנים",
+    "en": "Anthropic jumps 12.8% and closes above $2 trillion for the first time"
+   },
+   "summary": {
+    "he": "מניית אנתרופיק נסגרה ב-155.07 דולר, ושווי החברה עבר לראשונה את 2 טריליון דולר, חודש בלבד אחרי ההנפקה. ביום שני היא נכנסת למדד נאסד\"ק 100, וקרנות המדדים יצטרכו לקנות",
+    "en": "ANT closed at a record $155.07, pushing Anthropic past a $2 trillion market value about a month after its IPO. It joins the Nasdaq-100 on Monday, so index funds must buy in."
+   },
+   "image": "https://s.yimg.com/lo/mysterio/api/11e92f94b47cc330e662c0c505b466248aa6ca298f8c310e56be3555302bf41b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_business_491%2F03842d894d8b31353c298dc7948367dc.jpg",
+   "big": {
+    "value": "$2T",
+    "label": {
+     "he": "שווי השוק של אנתרופיק, שיא חדש",
+     "en": "Anthropic's market value, a new record"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Yahoo Finance",
+      "en": "Yahoo Finance"
+     },
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+    },
+    {
+     "label": {
+      "he": "Motley Fool: למה המניה עולה",
+      "en": "Motley Fool: why it's up"
+     },
+     "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "קוד פתוח",
+    "en": "Open models"
+   },
+   "title": {
+    "he": "\"המודלים הפתוחים הטובים ביותר אי פעם\": מיסטרל משיקה את Mistral 5",
+    "en": "Mistral 5 Nano and Flash: Europe's new open models, built with Nvidia"
+   },
+   "summary": {
+    "he": "מיסטרל הצרפתית חושפת שני מודלים פתוחים שפותחו עם Nvidia. Flash קיבל 40.4 במדד האינטליגנציה של Artificial Analysis, המודל הפתוח הטוב ביותר שנבנה מחוץ לסין. Nano רץ על מעבד גרפי אחד",
+    "en": "France's Mistral released two open-weight models built with Nvidia. Flash scored 40.4 on the Artificial Analysis Intelligence Index, the top open model built outside China. Nano runs on a single GPU."
+   },
+   "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "DUl2ZlpAFmM"
+   },
+   "big": {
+    "value": "77%",
+    "label": {
+     "he": "הצלחה במשימות קוד, לעומת 60% בדור הקודם",
+     "en": "coding success, up from 60% last gen"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "ההכרזה של מיסטרל",
+      "en": "Mistral announcement"
+     },
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "label": {
+      "he": "צפו בהדגמה",
+      "en": "Watch the demo"
+     },
+     "url": "https://www.youtube.com/watch?v=DUl2ZlpAFmM",
+     "video": true
+    },
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "פרטיות",
+    "en": "Privacy"
+   },
+   "title": {
+    "he": "4 מתוך 5: המודל של OpenAI ניחש קוד של אייפון רק מתנועות האגודל",
+    "en": "GPT-6.3 Astra guessed iPhone PINs from thumb movements in 4 of 5 videos"
+   },
+   "summary": {
+    "he": "בבדיקה של פלטפורמת Intelligence צולמו חמישה סרטונים של אגודל מקליד קוד, בלי לראות את המסך. GPT-6.3 Astra מצא את הקוד הנכון בתוך 10 ניסיונות ב-4 מהם. Claude Opus 5.5 סירב לבצע את המשימה",
+    "en": "A test by the benchmark platform Intelligence filmed five videos of thumbs typing a passcode, screen hidden. GPT-6.3 Astra found the right PIN within 10 guesses in 4 of them. Claude Opus 5.5 refused."
+   },
+   "image": "https://image.theregister.com/5220288.jpg?imageId=5220288&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "big": {
+    "value": "4/5",
+    "label": {
+     "he": "קודים שפוצחו מסרטון של האגודל בלבד",
+     "en": "PINs cracked from thumb video alone"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Register",
+      "en": "The Register"
+     },
+     "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "קול ווידאו",
+    "en": "Voice & video"
+   },
+   "title": {
+    "he": "רואה, שומע ומחליט מתי לדבר: המודל החדש של מירה מוראטי",
+    "en": "Thinking Machines' Inkling Interaction watches your screen and decides when to speak"
+   },
+   "summary": {
+    "he": "Thinking Machines, החברה של מנהלת הטכנולוגיה לשעבר של OpenAI, משיקה מודל שמחובר כל הזמן לקול, לווידאו ולמסך. הוא מחליט לבד מתי להתערב, ומפעיל סוכנים ברקע בלי לעצור את השיחה. עונה תוך כחצי שנייה",
+    "en": "Mira Murati's Thinking Machines launched an always-on model for voice, video and screen. It decides when to speak up and spins off background agents without pausing the chat, answering in about half a second."
+   },
+   "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+   "big": {
+    "value": "0.55s",
+    "label": {
+     "he": "עד שהוא מתחיל לענות בקול",
+     "en": "to the first spoken reply"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Thinking Machines",
+      "en": "Thinking Machines"
+     },
+     "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "פי 4.7 בשנה: הרבעון ההיסטורי של Micron בזכות ה-AI",
+    "en": "Micron's AI memory boom: quarterly revenue up 4.7x to $63.6B"
+   },
+   "summary": {
+    "he": "יצרנית הזיכרון Micron דיווחה על הכנסות של 63.6 מיליארד דולר ברבעון, לעומת 13.6 מיליארד לפני שנה, ורווח של 47 מיליארד. הביקוש לזיכרון לחוות שרתים של AI מפוצץ את המספרים. ואפל חתמה איתה על עסקה של 8.5 מיליארד",
+    "en": "Micron posted $63.6B in quarterly revenue, up from $13.6B a year ago, and $47B in net income as AI data centers soak up memory. Apple also signed an $8.5B memory deal with it."
+   },
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales.webp",
+   "big": {
+    "value": "$63.6B",
+    "label": {
+     "he": "הכנסות ברבעון, לעומת 13.6 מיליארד לפני שנה",
+     "en": "quarterly revenue, from $13.6B a year ago"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Unite.AI",
+      "en": "Unite.AI"
+     },
+     "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+    },
+    {
+     "label": {
+      "he": "Semafor: עסקת אפל",
+      "en": "Semafor: the Apple deal"
+     },
+     "url": "https://www.semafor.com/article/12/17/2026/optimism-over-ai-deals-lifts-global-stock-markets"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "כלים",
+    "en": "Tools"
+   },
+   "title": {
+    "he": "מדברים במקום להקליד: Claude כותב בשבילכם בכל אפליקציה",
+    "en": "Claude Quick Write: dictate into any app and let Claude tidy it up"
+   },
+   "summary": {
+    "he": "פיצ'ר חדש באפליקציית Claude למחשב: לוחצים על קיצור מקלדת, מדברים, והטקסט מופיע איפה שהסמן נמצא, בכל אפליקציה או אתר. Claude גם מסדר את הניסוח ומנסח תשובות. בטא, כולל למשתמשים בחינם. ובטלפון: תרגום חי",
+    "en": "Hold a shortcut, speak, and the text appears wherever your cursor is, in almost any app or site. Claude can clean it up or draft replies. Beta on Mac, Windows and Linux, including free plans. Live translation is coming to phones."
+   },
+   "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+   "links": [
+    {
+     "label": {
+      "he": "Claude",
+      "en": "Claude"
+     },
+     "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "מדע",
+    "en": "Science"
+   },
+   "title": {
+    "he": "מחשב מתאי מוח חיים: 800 אשכולות נוירונים על פרוסת סיליקון",
+    "en": "A Shanghai startup grows living brain cells as AI hardware"
+   },
+   "summary": {
+    "he": "הסטארט-אפ Brain Intelli משנגחאי מגדל תאי מוח חיים ומשתמש בהם כחומרה ל-AI: 800 אשכולות נוירונים על פרוסת סיליקון של 12 אינץ'. האם זה באמת חוסך חשמל? עוד לא הוכח",
+    "en": "Shanghai's Brain Intelli cultivates living neurons as AI hardware: 800 neural clusters on a 12-inch silicon wafer. Whether it actually saves energy is still unproven."
+   },
+   "big": {
+    "value": "800",
+    "label": {
+     "he": "אשכולות של תאי מוח על שבב אחד",
+     "en": "clusters of brain cells on one wafer"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Yahoo Tech",
+      "en": "Yahoo Tech"
+     },
+     "url": "https://tech.yahoo.com/science/articles/shanghai-startup-brain-intelli-cultivates-170454100.html"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "blue",
+   "title": {
+    "he": "מטא פותחת את הקול של Muse",
+    "en": "Meta's Muse Realtime Voice"
+   },
+   "text": {
+    "he": "200 קולות ב-11 שפות למפתחים, ב-2 סנט לדקה.",
+    "en": "200+ voices in 11 languages for developers, $0.02 a minute."
+   },
+   "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Perplexity לבתי תוכנה",
+    "en": "Perplexity for Engineering"
+   },
+   "text": {
+    "he": "מחליף בין מודלי קוד באמצע משימה ומריץ סוכנים על מחשבים מרוחקים.",
+    "en": "Switches coding models mid-task and runs agents on remote machines."
+   },
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "Suno בלי פרומפט",
+    "en": "Suno Spin"
+   },
+   "text": {
+    "he": "מרמיקסים שירי AI עם כפתורים, בלי לכתוב מילה.",
+    "en": "Remix AI songs with controls instead of prompts."
+   },
+   "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "תמונה ב-3 סנט",
+    "en": "3-cent AI images"
+   },
+   "text": {
+    "he": "Hy Image 3.5 של טנסנט מייצר תמונות 2K בכ-3 סנט ליחידה.",
+    "en": "Tencent's Hy Image 3.5 makes 2K images for about $0.03 each."
+   },
+   "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "גוגל לחיפוש רפואי",
+    "en": "Google's medical search model"
+   },
+   "text": {
+    "he": "EmbeddingGemma לביו-רפואה ניצח ב-26 מתוך 27 מבחנים. קוד פתוח.",
+    "en": "EmbeddingGemma for Biomedicine won 26 of 27 benchmarks. Open."
+   },
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "צינור גז לחוות של OpenAI",
+    "en": "Gas pipeline for OpenAI's data center"
+   },
+   "text": {
+    "he": "הרגולטור אישר צינור לפרויקט Jupiter בניו מקסיקו, בשווי עד 165 מיליארד.",
+    "en": "Regulators approved a pipeline for Project Jupiter, worth up to $165B."
+   },
+   "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "עליבאבא: 4.5 מיליארד מ-AI",
+    "en": "Alibaba's AI hits $4.5B"
+   },
+   "text": {
+    "he": "ההכנסות השנתיות ממוצרי AI עברו את היעד שלושה חודשים מוקדם.",
+    "en": "Annualized AI revenue hit its target three months early."
+   },
+   "url": "https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "דיסני ו-Character.AI",
+    "en": "Disney licenses Character.AI"
+   },
+   "text": {
+    "he": "בית המשפט אישר רישיון של 20 מיליון דולר לטכנולוגיה.",
+    "en": "A court approved Disney's $20M license to the technology."
+   },
+   "url": "https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs"
+  }
+ ],
+ "hot": [
+  {
+   "he": "1.2 מיליון ליש\"ט בממוצע: כמה הרוויחו עובדי אנתרופיק בלונדון",
+   "en": "Anthropic's London staff averaged £1.2M each in 2025",
+   "url": "https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025"
+  },
+  {
+   "he": "OpenAI: יותר מ-1.2 מיליארד משתמשים בשבוע",
+   "en": "OpenAI: over 1.2 billion weekly users",
+   "url": "https://openai.com/index/pbc-impact-report-2026/"
+  },
+  {
+   "he": "Nvidia מבקשת מחברות הענן לדווח על הברחות שבבים",
+   "en": "Nvidia asks cloud partners to report chip smuggling",
+   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-18",
+   "who": {
+    "he": "דן אייבס",
+    "en": "Dan Ives"
+   },
+   "role": {
+    "he": "אנליסט טכנולוגיה, Wedbush",
+    "en": "Wedbush tech analyst"
+   },
+   "text": {
+    "he": "על הזינוק של מניות הטק: \"שדה קרב\" ו\"שוק מבלבל ותנודתי מאוד\"",
+    "en": "On the tech rally: \"a battle zone\" in \"a very confusing and volatile market\""
+   },
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+  },
+  {
+   "time": "2026-12-18",
+   "who": {
+    "he": "סונדאר פיצ'אי",
+    "en": "Sundar Pichai"
+   },
+   "role": {
+    "he": "מנכ\"ל גוגל",
+    "en": "Google CEO"
+   },
+   "text": {
+    "he": "משיק את EmbeddingGemma לביו-רפואה, מודל פתוח לחיפוש מידע רפואי",
+    "en": "Launches EmbeddingGemma for Biomedicine, an open model for medical search"
+   },
+   "url": "https://x.com/sundarpichai/status/2133608343839400353"
+  },
+  {
+   "time": "2026-12-18",
+   "who": {
+    "he": "סרגיי ברין",
+    "en": "Sergey Brin"
+   },
+   "role": {
+    "he": "ממייסדי גוגל",
+    "en": "Google co-founder"
+   },
+   "text": {
+    "he": "לפי דיווח, הוא זה שמחליט עכשיו איזה פרויקט AI בגוגל מקבל שבבים",
+    "en": "Reportedly now decides which Google AI projects get chips"
+   },
+   "url": "https://www.billionaires.africa/2026/12/18/billionaire-google-co-founder-sergey-brin-now-decides-which-ai-projects-get-chips/"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "מכחיש את הדיווח של רויטרס ש-SpaceX מפתחת שבב AI עם Broadcom",
+    "en": "Denies Reuters' report that SpaceX is building an AI chip with Broadcom"
+   },
+   "url": "https://www.semafor.com/article/12/17/2026/optimism-over-ai-deals-lifts-global-stock-markets"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "ברנדן פודי",
+    "en": "Brendan Foody"
+   },
+   "role": {
+    "he": "מנכ\"ל Mercor",
+    "en": "Mercor CEO"
+   },
+   "text": {
+    "he": "אחרי שלקוחות עצרו פרויקטים: החברה \"לא מזקקת מודלים למעבדות סיניות\"",
+    "en": "After clients paused projects: Mercor \"does not distill models for Chinese labs\""
+   },
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "מירה מוראטי",
+    "en": "Mira Murati"
+   },
+   "role": {
+    "he": "מנכ\"לית Thinking Machines",
+    "en": "Thinking Machines CEO"
+   },
+   "text": {
+    "he": "החברה שלה משיקה את Inkling Interaction, מודל שרואה את המסך ומדבר בזמן אמת",
+    "en": "Her company launches Inkling Interaction, a real-time model that sees your screen"
+   },
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "הווארד לוטניק",
+    "en": "Howard Lutnick"
+   },
+   "role": {
+    "he": "שר המסחר האמריקאי",
+    "en": "US Commerce Secretary"
+   },
+   "text": {
+    "he": "בשימוע בסנאט: כתבי אישום על הברחת שבבי Nvidia יוגשו \"בקרוב מאוד\"",
+    "en": "At the Senate: Nvidia smuggling indictments are coming \"very, very soon\""
+   },
+   "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-18",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.22,
+    "chg": 3.45,
+    "pct": 2.5
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 155.07,
+    "chg": 17.57,
+    "pct": 12.78
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 712.46,
+    "chg": 8.66,
+    "pct": 1.23
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 278.61,
+    "chg": 3.32,
+    "pct": 1.21
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 452.15,
+    "chg": 12.95,
+    "pct": 2.95
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off"
+   },
+   {
+    "label": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://wtbx.com/2026/12/18/qualcomm-confirms-it-is-cutting-jobs/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   },
+   {
+    "company": "CableLabs",
+    "date": "2026-12-16",
+    "num": "30%",
+    "what": {
+     "he": "מהעובדים",
+     "en": "of staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "\"איפוס אסטרטגי\" במעבדת המחקר של תעשיית הכבלים",
+     "en": "A \"strategic reset\" at the cable industry's R&D lab"
+    },
+    "url": "https://www.lightreading.com/cable-technology/cablelabs-cuts-nearly-30-of-workforce-in-strategic-reset"
+   },
+   {
+    "company": "Nokia",
+    "date": "2026-12-15",
+    "num": "205",
+    "what": {
+     "he": "עובדים בפינלנד",
+     "en": "jobs in Finland"
+    },
+    "ai": false,
+    "note": {
+     "he": "רובם עוזבים בפרישה מרצון",
+     "en": "Mostly voluntary exits"
+    },
+    "url": "https://www.indiatoday.in/jobs/story/nokia-cuts-205-jobs-says-many-employees-are-taking-voluntary-exit-tchc-3061405-2026-12-15"
+   },
+   {
+    "company": "Vanta",
+    "date": "2026-12-15",
+    "num": "16%",
+    "what": {
+     "he": "מהעובדים",
+     "en": "of staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ההנהלה: החברה נעשתה איטית מדי ככל שגדלה",
+     "en": "CEO says the company got sluggish as it grew"
+    },
+    "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   },
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+  },
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-18/"
+  }
+ ]
+}
