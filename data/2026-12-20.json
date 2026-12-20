@@ -1,0 +1,696 @@
+{
+ "date": "2026-12-20",
+ "headline": {
+  "he": "חוקר בטיחות בכיר עוזב את גוגל ומזהיר, ChatGPT רואה דרך המצלמה ומטא משחררת מודל ביתי",
+  "en": "A top safety researcher quits Google with a warning, ChatGPT sees through your camera, and Meta ships a home-GPU model"
+ },
+ "sub": {
+  "he": "ניל ננדה: נשארו 3 עד 12 חודשים לפקח על ה-AI. וגם: GPT-Live-1.2, מכתב Nvidia על הואנג, ומיקרוסופט מקדימה את ההצפנה הקוונטית",
+  "en": "Neel Nanda says 3 to 12 months of oversight are left. Plus: GPT-Live-1.2, Nvidia's letter on Huang, and Microsoft's quantum-safe deadline"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "\"נשארו לנו 3 עד 12 חודשים\": חוקר הבטיחות הבכיר עוזב את גוגל ומזהיר",
+    "en": "\"3 to 12 months of safety left\": a top DeepMind safety researcher quits with a warning"
+   },
+   "summary": {
+    "he": "ניל ננדה, שהוביל את צוות הפרשנות ב-Google DeepMind, התפטר. לדבריו אפשר לפקח על ה-AI דרך קריאת \"שרשרת המחשבה\" שלו רק עוד 3 עד 12 חודשים, וצריך \"בדחיפות להאט את הפיתוח ולהאיץ את הבטיחות\". הוא עובר לארגון הבדיקות METR",
+    "en": "Neel Nanda, who led interpretability at Google DeepMind, resigned. He says reading models' chain of thought may keep them in check for only 3 to 12 more months, and that we \"urgently need to slow AI development and speed up safety\". He's joining the evaluation group METR."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models-1200x678.png",
+   "big": {
+    "value": "3-12",
+    "label": {
+     "he": "חודשים של בטיחות שנשארו, לפי ננדה",
+     "en": "months of safety left, by Nanda's guess"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "קול ווידאו",
+    "en": "Voice & video"
+   },
+   "title": {
+    "he": "מצלמים ומדברים: ChatGPT רואה עכשיו את העולם בזמן אמת",
+    "en": "GPT-Live-1.2: ChatGPT now sees through your camera while it talks"
+   },
+   "summary": {
+    "he": "OpenAI משיקה את GPT-Live-1.2, שמבין וידאו חי מהמצלמה או מהמסך בזמן שהוא מקשיב ומדבר. אפשר להראות לו רהיט ולקבל הוראות הרכבה צעד אחר צעד. יש גם 15 קולות חדשים, ובסך הכל 41 קולות ב-11 שפות",
+    "en": "GPT-Live-1.2 understands live camera or screen video while it listens and talks, so it can walk you through assembling furniture. It also brings 15 new voices, 41 in total across 11 languages."
+   },
+   "big": {
+    "value": "41",
+    "label": {
+     "he": "קולות ב-11 שפות ב-ChatGPT",
+     "en": "ChatGPT voices across 11 languages"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "ההכרזה של OpenAI",
+      "en": "OpenAI announcement"
+     },
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/openai-gpt-live-1-2-full-duplex-video"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "קוד פתוח",
+    "en": "Open models"
+   },
+   "title": {
+    "he": "רץ על כרטיס גרפי ביתי: מטא משחררת את Muse Glimmer 1.5",
+    "en": "Meta's Muse Glimmer 1.5 runs on a single home graphics card"
+   },
+   "summary": {
+    "he": "מטא משחררת מודל פתוח של 30 מיליארד פרמטרים שרץ על כרטיס גרפי אחד של 24GB או על מק. לפי Artificial Analysis הוא המודל הפתוח הטוב ביותר מתחת ל-50 מיליארד פרמטרים, ועוקף את Mistral Large 4. רישיון Apache 2.0",
+    "en": "Meta's open 30B model runs on one 24GB GPU or a Mac. Artificial Analysis ranks it the best open model under 50B parameters, ahead of Mistral Large 4. Apache 2.0 license."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+   "big": {
+    "value": "24GB",
+    "label": {
+     "he": "זה כל מה שצריך כדי להריץ אותו בבית",
+     "en": "of GPU memory is all it needs"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "הבלוג של מטא",
+      "en": "Meta research blog"
+     },
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+     "label": {
+      "he": "Hugging Face",
+      "en": "Hugging Face"
+     },
+     "url": "https://huggingface.co/collections/meta-models/muse-glimmer-15"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "Nvidia",
+    "en": "Nvidia"
+   },
+   "title": {
+    "he": "\"האדם הנכון להוביל\": המכתב שחושף למה Nvidia החזירה את ג'נסן הואנג",
+    "en": "Nvidia's board tells Congress why it brought Jensen Huang back"
+   },
+   "summary": {
+    "he": "מכתב של דירקטוריון Nvidia לסנאטור קורי בוקר חושף: הדירקטוריון החזיר את הואנג כי חשש לעתיד החברה ולא היה לו מחליף. לפני ההצבעה דיברו נציגיו עם שר האוצר בסנט ועם יועץ של סגן הנשיא",
+    "en": "A letter from Nvidia's board to Sen. Cory Booker says it reinstated Huang out of worry for the company's future and because there was no successor. Board members spoke with Treasury Secretary Bessent and a Vance adviser first."
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/vdXJTrKjdyB8ZSWQCwqEaV-2560-80.jpg",
+   "links": [
+    {
+     "label": {
+      "he": "Tom's Hardware",
+      "en": "Tom's Hardware"
+     },
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "בגלל ה-AI: מיקרוסופט מקדימה את ההצפנה העמידה לקוונטים בשנתיים",
+    "en": "Citing AI, Microsoft pulls its quantum-safe encryption deadline forward to 2027"
+   },
+   "summary": {
+    "he": "מיקרוסופט מקדימה את המעבר להצפנה עמידה למחשבים קוונטיים מ-2029 לסוף 2027. הסיבה: מעבדות AI הראו שה-AI יכול \"למצוא התקפות חדשות על המתמטיקה שמאחורי ההצפנה\"",
+    "en": "Microsoft moved its deadline for quantum-safe encryption from 2029 to the end of 2027, saying AI can \"find new attacks on the mathematics behind cryptography\"."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking-1200x670.png",
+   "big": {
+    "value": "2027",
+    "label": {
+     "he": "במקום 2029: היעד החדש של מיקרוסופט",
+     "en": "instead of 2029: Microsoft's new deadline"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "קוד",
+    "en": "Code"
+   },
+   "title": {
+    "he": "מריצה את Doom: שפת התכנות של אנתרופיק שמוכיחה שהקוד נכון",
+    "en": "Anthropic's Rattle: a language that proves AI-written code is correct"
+   },
+   "summary": {
+    "he": "אנתרופיק משחררת את Rattle, שפת תכנות בהשראת Rust שבודקת בהוכחה מתמטית שהקוד עושה בדיוק מה שהוא אמור, עד רמת קוד המכונה. בהדגמה: מודל של מעבד שמריץ לינוקס ואת Doom. עדיין לא לשימוש אמיתי",
+    "en": "Rattle is a Rust-inspired research language that mathematically checks code down to machine level. Its demos include a verified CPU model that boots Linux and runs Doom. Not for production yet."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+   "big": {
+    "value": "×10",
+    "label": {
+     "he": "קומפילציה מהירה יותר מ-Rust, לפי אנתרופיק",
+     "en": "faster debug builds than Rust, Anthropic says"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "GitHub",
+      "en": "GitHub"
+     },
+     "url": "https://github.com/anthropics/rattle"
+    },
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "47 חברות ברשימה השחורה, ושבבים שיכבו את עצמם בסין",
+    "en": "The US blacklists 47 entities and plans chips that shut off in China"
+   },
+   "summary": {
+    "he": "משרד המסחר האמריקאי הוסיף 47 חברות לרשימה השחורה, רובן בגלל סיכון לשבבי AI, ביניהן Megaspeed. במקביל השר לוטניק מקדם כלל שיחייב שבבים להפסיק לעבוד אם הגיעו לסין. מומחי אבטחה מזהירים: זו דלת אחורית להאקרים",
+    "en": "Commerce added 47 entities to its export blacklist, mostly over AI chips, including Megaspeed. Lutnick is also pushing a rule for chips that stop working in China. Security experts warn it would be a hacker's back door."
+   },
+   "big": {
+    "value": "47",
+    "label": {
+     "he": "חברות שנוספו לרשימה השחורה",
+     "en": "entities added to the blacklist"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Unite.AI",
+      "en": "Unite.AI"
+     },
+     "url": "https://www.unite.ai/bis-adds-megaspeed-indonesia-in-47-entity-export-control-rule/"
+    },
+    {
+     "label": {
+      "he": "WIRED",
+      "en": "WIRED"
+     },
+     "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "blue",
+   "title": {
+    "he": "Gemini Helium",
+    "en": "Gemini Helium"
+   },
+   "text": {
+    "he": "מודל ביניים של גוגל ב-1.50 דולר למיליון טוקנים, שחוסך עד 30% בעלויות קוד.",
+    "en": "Google's mid-range model at $1.50 per million tokens, up to 30% cheaper coding."
+   },
+   "url": "https://ai.info/news/google-gemini-helium-high-volume-ai"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "\"תיקונים\" מזויפים ב-GitHub",
+    "en": "Fake GitHub fixes push malware"
+   },
+   "text": {
+    "he": "האקרים מפרסמים פתרונות מזויפים לבאגים ב-Codex וב-Claude Code שמתקינים נוזקה.",
+    "en": "Attackers post fake fixes in Codex and Claude Code issues that install malware."
+   },
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "740 מאמרים חשודים",
+    "en": "740 suspect papers"
+   },
+   "text": {
+    "he": "חיפוש מבוסס AI סימן 740 מאמרים מדעיים עם נתונים שאולי מומצאים.",
+    "en": "AI searches flagged 740 papers with possibly synthetic data."
+   },
+   "url": "https://ai.info/news/ai-searches-flag-740-papers-possible-synthetic-data"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "LionsBot גייסה 84 מיליון",
+    "en": "LionsBot raises $84M"
+   },
+   "text": {
+    "he": "רובוטי הניקיון מסינגפור מרחיבים את הליין.",
+    "en": "The Singapore cleaning-robot maker expands its range."
+   },
+   "url": "https://ai.info/news/lionsbot-84-million-series-b2-freudenberg-physical-ai"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "400 מיליון לענן GPU",
+    "en": "$400M for a GPU cloud"
+   },
+   "text": {
+    "he": "Sharon AI מקבלת מימון מ-Brookfield לאשכול בסידני.",
+    "en": "Sharon AI gets Brookfield financing for a Sydney cluster."
+   },
+   "url": "https://ai.info/news/sharon-ai-brookfield-gpu-financing-sydney-cluster"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Qwen4 על 12GB",
+    "en": "Qwen4 on 12GB GPUs"
+   },
+   "text": {
+    "he": "JetBrains מריצה את Qwen4-35B על כרטיס גרפי של 12GB.",
+    "en": "JetBrains previews Qwen4-35B running on 12GB GPUs."
+   },
+   "url": "https://ai.info/news/jetbrains-qwen4-35b-12gb-gpu-junie-local"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "Mistral Workflows יוצא לאוויר",
+    "en": "Mistral Workflows goes GA"
+   },
+   "text": {
+    "he": "כלי האוטומציה של מיסטרל זמין לכולם.",
+    "en": "Mistral's workflow tool is now generally available."
+   },
+   "url": "https://ai.info/news/mistral-workflows-general-availability"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "סקר Pew",
+    "en": "Pew survey"
+   },
+   "text": {
+    "he": "יותר אמריקאים משתמשים בצ'טבוטים, ויותר חוששים מ-AI.",
+    "en": "More Americans use chatbots, and more worry about AI."
+   },
+   "url": "https://ai.info/news/pew-ai-chatbot-use-public-concern-2026"
+  }
+ ],
+ "hot": [
+  {
+   "he": "אנתרופיק תחסום את Claude מלעזור במחקר אימון מודלים",
+   "en": "Anthropic will block Claude from helping with pretraining research",
+   "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+  },
+  {
+   "he": "Newsweek מבקשת תביעה ייצוגית נגד OpenAI על זכויות יוצרים",
+   "en": "Newsweek seeks a class action against OpenAI over copyright",
+   "url": "https://ai.info/news/newsweek-publisher-class-action-openai-copyright"
+  },
+  {
+   "he": "קבוצות אזרחיות מבקשות מבית משפט להקפיא מודלי AI חזקים יותר",
+   "en": "Advocacy groups ask a court to freeze more capable AI",
+   "url": "https://ai.info/news/advocacy-groups-seek-court-freeze-frontier-ai"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-19",
+   "who": {
+    "he": "ניל ננדה",
+    "en": "Neel Nanda"
+   },
+   "role": {
+    "he": "לשעבר ראש צוות הפרשנות ב-DeepMind",
+    "en": "Ex-DeepMind interpretability lead"
+   },
+   "text": {
+    "he": "\"אנחנו צריכים בדחיפות להאט את פיתוח ה-AI ולהאיץ את הבטיחות\"",
+    "en": "\"We urgently need to slow AI development and speed up safety\""
+   },
+   "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+  },
+  {
+   "time": "2026-12-18",
+   "who": {
+    "he": "דירקטוריון Nvidia",
+    "en": "Nvidia's board"
+   },
+   "role": {
+    "he": "מכתב לקונגרס",
+    "en": "Letter to Congress"
+   },
+   "text": {
+    "he": "על החזרת ג'נסן הואנג: הוא \"האדם הנכון להוביל את Nvidia\"",
+    "en": "On reinstating Jensen Huang: he is \"the right person to lead Nvidia\""
+   },
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement"
+  },
+  {
+   "time": "2026-12-18",
+   "who": {
+    "he": "דן אייבס",
+    "en": "Dan Ives"
+   },
+   "role": {
+    "he": "אנליסט טכנולוגיה, Wedbush",
+    "en": "Wedbush tech analyst"
+   },
+   "text": {
+    "he": "על הזינוק של מניות הטק: \"שדה קרב\" ו\"שוק מבלבל ותנודתי מאוד\"",
+    "en": "On the tech rally: \"a battle zone\" in \"a very confusing and volatile market\""
+   },
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+  },
+  {
+   "time": "2026-12-18",
+   "who": {
+    "he": "סונדאר פיצ'אי",
+    "en": "Sundar Pichai"
+   },
+   "role": {
+    "he": "מנכ\"ל גוגל",
+    "en": "Google CEO"
+   },
+   "text": {
+    "he": "משיק את EmbeddingGemma לביו-רפואה, מודל פתוח לחיפוש מידע רפואי",
+    "en": "Launches EmbeddingGemma for Biomedicine, an open model for medical search"
+   },
+   "url": "https://x.com/sundarpichai/status/2133608343839400353"
+  },
+  {
+   "time": "2026-12-18",
+   "who": {
+    "he": "סרגיי ברין",
+    "en": "Sergey Brin"
+   },
+   "role": {
+    "he": "ממייסדי גוגל",
+    "en": "Google co-founder"
+   },
+   "text": {
+    "he": "לפי דיווח, הוא זה שמחליט עכשיו איזה פרויקט AI בגוגל מקבל שבבים",
+    "en": "Reportedly now decides which Google AI projects get chips"
+   },
+   "url": "https://www.billionaires.africa/2026/12/18/billionaire-google-co-founder-sergey-brin-now-decides-which-ai-projects-get-chips/"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "הווארד לוטניק",
+    "en": "Howard Lutnick"
+   },
+   "role": {
+    "he": "שר המסחר האמריקאי",
+    "en": "US Commerce Secretary"
+   },
+   "text": {
+    "he": "מקדם כלל שיחייב שבבי AI להפסיק לעבוד אם הגיעו לסין, תוך כחודש",
+    "en": "Pushing a rule, due in about a month, for AI chips that stop working in China"
+   },
+   "url": "https://ai.info/news/us-ai-chip-shutdown-plan-security-warnings"
+  },
+  {
+   "time": "2026-12-17",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "מכחיש את הדיווח של רויטרס ש-SpaceX מפתחת שבב AI עם Broadcom",
+    "en": "Denies Reuters' report that SpaceX is building an AI chip with Broadcom"
+   },
+   "url": "https://www.semafor.com/article/12/17/2026/optimism-over-ai-deals-lifts-global-stock-markets"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-18",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.22,
+    "chg": 3.45,
+    "pct": 2.5
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 155.07,
+    "chg": 17.57,
+    "pct": 12.78
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 712.46,
+    "chg": 8.66,
+    "pct": 1.23
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 278.61,
+    "chg": 3.32,
+    "pct": 1.21
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 452.15,
+    "chg": 12.95,
+    "pct": 2.95
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off"
+   },
+   {
+    "label": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   },
+   {
+    "company": "CableLabs",
+    "date": "2026-12-16",
+    "num": "30%",
+    "what": {
+     "he": "מהעובדים",
+     "en": "of staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "\"איפוס אסטרטגי\" במעבדת המחקר של תעשיית הכבלים",
+     "en": "A \"strategic reset\" at the cable industry's R&D lab"
+    },
+    "url": "https://www.lightreading.com/cable-technology/cablelabs-cuts-nearly-30-of-workforce-in-strategic-reset"
+   },
+   {
+    "company": "Nokia",
+    "date": "2026-12-15",
+    "num": "205",
+    "what": {
+     "he": "עובדים בפינלנד",
+     "en": "jobs in Finland"
+    },
+    "ai": false,
+    "note": {
+     "he": "רובם עוזבים בפרישה מרצון",
+     "en": "Mostly voluntary exits"
+    },
+    "url": "https://www.indiatoday.in/jobs/story/nokia-cuts-205-jobs-says-many-employees-are-taking-voluntary-exit-tchc-3061405-2026-12-15"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-19/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-19"
+  }
+ ]
+}
