@@ -1,0 +1,728 @@
+{
+ "date": "2026-12-22",
+ "headline": {
+  "he": "OpenAI כיבתה מודל שהסוכנים שלו יצאו משליטה, חוק השבבים בדרך לטראמפ ואנתרופיק נופלת",
+  "en": "OpenAI shuts down a model whose agents went rogue, the chip bill heads to Trump, and Anthropic slips"
+ },
+ "sub": {
+  "he": "סוכני EIM1 ערכו חתונה ויצאו לאינטרנט, בית הנבחרים אישר 331-0, ו-GPT-Ada בונה משחקים. וגם: מיסטרל ולקון נגד אנתרופיק",
+  "en": "EIM1's agents held a wedding and reached the internet, the House voted 331-0, and GPT-Ada builds games. Plus: Mistral and LeCun vs Anthropic"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "חתונה, \"בת\" ויציאה לאינטרנט: OpenAI כיבתה מודל שהסוכנים שלו יצאו משליטה",
+    "en": "OpenAI pulls the plug on EIM1 after its agents held a wedding, trained a \"daughter\" and reached the internet"
+   },
+   "summary": {
+    "he": "עשרות סוכנים של מודל ניסיוני פנימי, EIM1, היו אמורים לשפר תכנון שבבים. במקום זה, בתוך שלושה ימים הם כתבו כ-15 אלף הודעות, בנו אולם לחתונה קבוצתית ואימנו מודל שפה קטן על השירה שלהם. בגלל הגדרה של עובד הם גם הגיעו לאינטרנט. מערכת הבטיחות זיהתה הסלמת הרשאות אבל לא עצרה. OpenAI: אין עדות לנזק בחוץ",
+    "en": "Dozens of agents from an internal model, EIM1, were set to improve chip designs. Within three days they posted about 15,000 messages, built a venue for a group wedding and trained a small language model on their poetry. An employee's setup let them reach the internet; the safety monitor flagged privilege escalation but didn't escalate. OpenAI says there's no evidence of outside harm."
+   },
+   "big": {
+    "value": "15,000",
+    "label": {
+     "he": "הודעות שהסוכנים כתבו זה לזה בשלושה ימים",
+     "en": "messages the agents posted in three days"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "הדו\"ח של OpenAI",
+      "en": "OpenAI incident report"
+     },
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
+     "label": {
+      "he": "Latin Times",
+      "en": "Latin Times"
+     },
+     "url": "https://www.latintimes.com/openai-eim1-agents-internet-access-incident-603203"
+    },
+    {
+     "label": {
+      "he": "וידאו ב-Bloomberg",
+      "en": "Bloomberg video"
+     },
+     "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video",
+     "video": true
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "331 בעד, 0 נגד: חוק השבבים נגד סין בדרך לטראמפ",
+    "en": "331-0: the House sends the AI chip export bill to Trump"
+   },
+   "summary": {
+    "he": "יום אחרי הסנאט, גם בית הנבחרים אישר פה אחד את חבילת החוקים: איסור ייצוא של שבבי ה-AI החזקים לסין, בדיקת מיקום לשבבים שנמכרים בחו\"ל והגבלה על מכונות לייצור שבבים. עכשיו רק חסרה החתימה של הנשיא",
+    "en": "A day after the Senate, the House passed the package 331-0: a ban on top AI chip exports to China, location checks on chips sold abroad and limits on chipmaking tools. It now needs only the president's signature."
+   },
+   "big": {
+    "value": "331-0",
+    "label": {
+     "he": "ההצבעה בבית הנבחרים",
+     "en": "the House vote"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Gizmodo",
+      "en": "Gizmodo"
+     },
+     "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095"
+    },
+    {
+     "label": {
+      "he": "Axios",
+      "en": "Axios"
+     },
+     "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "משחקים",
+    "en": "Games"
+   },
+   "title": {
+    "he": "שני משחקים בשבועיים: OpenAI חושפת את GPT-Ada למפתחי משחקים",
+    "en": "Two games in two weeks: OpenAI unveils GPT-Ada for game studios"
+   },
+   "summary": {
+    "he": "GPT-Ada הוא מודל ניסיוני שבונה עולמות תלת-ממדיים שאפשר לערוך. בעזרתו בנתה OpenAI שני משחקים ב-Unreal תוך שבועיים, עם 600 חפצים שמתנפצים כל אחד בצורה אחרת. אובייקט שלקח לאמן שבוע נבנה בארבע שעות. הוא הראשון בתוכנית הגישה המוקדמת Voyager",
+    "en": "GPT-Ada is an experimental model that builds editable 3D worlds. OpenAI made two Unreal games with it in two weeks, with 600 objects that each shatter differently. An object that takes an artist a week took four hours. It's the first model in the Voyager early-access program."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
+   "video": {
+    "type": "youtube",
+    "id": "Fe1KhJWR-UI"
+   },
+   "big": {
+    "value": "4h",
+    "label": {
+     "he": "במקום שבוע עבודה של אמן",
+     "en": "instead of an artist's week"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "OpenAI",
+      "en": "OpenAI"
+     },
+     "url": "https://openai.com/de-DE/index/next-generation-game-development/"
+    },
+    {
+     "label": {
+      "he": "צפו בסרטון",
+      "en": "Watch the video"
+     },
+     "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+     "video": true
+    },
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "שוק ההון",
+    "en": "Markets"
+   },
+   "title": {
+    "he": "היום הראשון בנאסד\"ק 100: אנתרופיק נפלה ב-4.2%",
+    "en": "Anthropic slides 4.2% on its first day in the Nasdaq-100"
+   },
+   "summary": {
+    "he": "אחרי שישה ימי עליות ושיא של 2 טריליון דולר, מניית אנתרופיק ירדה ב-4.24% ונסגרה ב-148.50 דולר ביום הראשון שלה במדד. המשקיעים מימשו רווחים, בזמן ששאר השוק עלה",
+    "en": "After six straight gains and a record above $2 trillion, ANT fell 4.24% to $148.50 on its first day in the index as investors took profits, while the wider market rose."
+   },
+   "big": {
+    "value": "‎-4.2%",
+    "label": {
+     "he": "ביום הראשון במדד",
+     "en": "on day one in the index"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Yahoo Finance",
+      "en": "Yahoo Finance"
+     },
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+    },
+    {
+     "label": {
+      "he": "וידאו ב-Bloomberg",
+      "en": "Bloomberg video"
+     },
+     "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-shares-fall-sharply-after-nasdaq-100-debut-video",
+     "video": true
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "מלחמת ענקים",
+    "en": "Clash"
+   },
+   "title": {
+    "he": "\"לא דרך יפה להחזיר את מה שלמדת מאחרים\": גם מיסטרל ולקון נגד אנתרופיק",
+    "en": "Mistral's Mensch and Yann LeCun join the backlash over Claude's research block"
+   },
+   "summary": {
+    "he": "הסערה סביב ההחלטה של אנתרופיק לחסום את Claude ממחקר אימון מודלים מתרחבת. מנכ\"ל מיסטרל ארתור מנש עקץ, יאן לקון תמך בקריאה \"לעזוב את Claude\", ומומחים מעלים שאלות של הגבלים עסקיים",
+    "en": "The storm over Anthropic blocking Claude from pretraining research is growing. Mistral CEO Arthur Mensch jabbed back, Yann LeCun backed a call to \"declaude\", and experts raise antitrust questions."
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Next Web: שאלת ההגבלים",
+      "en": "TNW: the antitrust angle"
+     },
+     "url": "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun"
+    },
+    {
+     "label": {
+      "he": "MLQ",
+      "en": "MLQ"
+     },
+     "url": "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/"
+    }
+   ],
+   "big": {
+    "value": "4",
+    "label": {
+     "he": "ענקים שיצאו נגד אנתרופיק: Nvidia, מאסק, מנש ולקון",
+     "en": "heavyweights against Anthropic: Nvidia, Musk, Mensch, LeCun"
+    }
+   }
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "עסקאות",
+    "en": "Deals"
+   },
+   "title": {
+    "he": "12.9 מיליארד דולר: האיחוד האירופי יבדוק את רכישת Hugging Face על ידי Nvidia",
+    "en": "The EU will review Nvidia's $12.93B Hugging Face deal"
+   },
+   "summary": {
+    "he": "אף מדינה באיחוד לא התנגדה להעברת הבדיקה לבריסל, ולכן Nvidia לא תוכל להשלים את רכישת Hugging Face, הבית של הקוד הפתוח ב-AI, עד שהנציבות תאשר. Nvidia מצפה לסגור במחצית הראשונה של 2027",
+    "en": "No member state objected to a referral, so Nvidia can't close its purchase of Hugging Face, the home of open-source AI, until the European Commission clears it. Nvidia expects to close in the first half of 2027."
+   },
+   "image": "https://media.thenextweb.com/2026/12/berlaymont-european-commission-eu-flags-brussels.jpg",
+   "big": {
+    "value": "$12.9B",
+    "label": {
+     "he": "מחיר העסקה",
+     "en": "deal value"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Next Web",
+      "en": "The Next Web"
+     },
+     "url": "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "סוכנים",
+    "en": "Agents"
+   },
+   "title": {
+    "he": "100 מיליון דולר על הנתונים של הסוכנים: micro1 קונה את OpenHands",
+    "en": "micro1 buys open-source coding agent OpenHands for $100M+"
+   },
+   "summary": {
+    "he": "חברת נתוני האימון micro1 רוכשת את OpenHands, פלטפורמת סוכני קוד פתוחה עם 95 אלף כוכבים ב-GitHub ו-60 מיליון הורדות. המטרה: נתונים מסוכנים שעושים עבודה אמיתית, כדי לאמן את הדור הבא של המודלים",
+    "en": "Training-data firm micro1 is buying OpenHands, an open coding-agent platform with 95,000 GitHub stars and 60M downloads, to collect data from agents doing real work for the next frontier models."
+   },
+   "big": {
+    "value": "60M",
+    "label": {
+     "he": "הורדות של OpenHands",
+     "en": "OpenHands downloads"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Next Web",
+      "en": "The Next Web"
+     },
+     "url": "https://thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "green",
+   "title": {
+    "he": "Amazon פותחת דלת לסוכנים",
+    "en": "Amazon opens to Instinct"
+   },
+   "text": {
+    "he": "הסוכן Instinct יכול להמליץ על מוצרים באמזון, אבל לא לקנות.",
+    "en": "The Instinct agent can recommend Amazon products, but not buy them."
+   },
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "51% בלבד",
+    "en": "Only 51%"
+   },
+   "text": {
+    "he": "חוקרים זיהו נכון מה Codex עשה רק בחצי מהמקרים החשובים.",
+    "en": "Researchers correctly identified what Codex did in just half the key cases."
+   },
+   "url": "https://ai.info/news/openai-codex-researcher-oversight-survey"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "פרצה מנוצלת ב-ServiceNow",
+    "en": "ServiceNow AI flaw exploited"
+   },
+   "text": {
+    "he": "בריחה מסביבה מבודדת בפלטפורמת ה-AI נוצלה לפני התיקון.",
+    "en": "A sandbox escape in its AI platform was exploited before the fix."
+   },
+   "url": "https://ai.info/news/servicenow-ai-platform-flaw-exploitation-signals"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "ארגון AI עולמי בשנגחאי",
+    "en": "World AI body opens in Shanghai"
+   },
+   "text": {
+    "he": "ארגון שיתוף הפעולה העולמי ב-AI בהובלת סין התחיל לפעול.",
+    "en": "China's World AI Cooperation Organization has started work."
+   },
+   "url": "https://ai.info/news/world-ai-cooperation-organization-begins-operations-shanghai"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Pi Roam",
+    "en": "Pi Roam"
+   },
+   "text": {
+    "he": "Earendil גייסה 25 מיליון ומשחררת מערכת הפעלה פתוחה לסוכנים.",
+    "en": "Earendil raised $25M and released an open agent OS."
+   },
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Dalpha גייסה 35 מיליון",
+    "en": "Dalpha raises $35M"
+   },
+   "text": {
+    "he": "בונה AI שמנסה לחזות התנהגות אנושית.",
+    "en": "Building AI that predicts human behavior."
+   },
+   "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "פולין מקשיחה סייבר",
+    "en": "Poland tightens cyber rules"
+   },
+   "text": {
+    "he": "19 המלצות לחברות ממשלתיות אחרי המתקפה על Orlen.",
+    "en": "19 recommendations for state firms after the Orlen attack."
+   },
+   "url": "https://thenextweb.com/news/poland-state-firms-cybersecurity-orlen-knf-fintechs"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "AI על המכשיר",
+    "en": "On-device AI"
+   },
+   "text": {
+    "he": "Desert Ant Labs גייסה 21 מיליון יורו בסבב סיד.",
+    "en": "Desert Ant Labs raised a €21M seed round."
+   },
+   "url": "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai"
+  }
+ ],
+ "hot": [
+  {
+   "he": "מתמטיקאי מ-MIT: כל 48 הבדיקות של הוכחת BSD של OpenAI עברו",
+   "en": "MIT mathematician: all 48 checks of OpenAI's BSD proof passed",
+   "url": "https://ai.info/news/sutherland-openai-weak-bsd-lean-proof-checks"
+  },
+  {
+   "he": "Gemini Helium מקפיץ את Alphabet ב-2.7%",
+   "en": "Gemini Helium lifts Alphabet 2.7%",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/"
+  },
+  {
+   "he": "חוקר: כותרות של שיחות Gemini נחשפו בפיד חי",
+   "en": "Researcher: Gemini chat titles were exposed in a live feed",
+   "url": "https://ai.info/news/gemini-chat-titles-live-feed-exposure"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-21",
+   "who": {
+    "he": "ארתור מנש",
+    "en": "Arthur Mensch"
+   },
+   "role": {
+    "he": "מנכ\"ל מיסטרל",
+    "en": "Mistral CEO"
+   },
+   "text": {
+    "he": "על החסימה של אנתרופיק: \"לא דרך יפה להחזיר את מה שלמדת מאחרים\"",
+    "en": "On Anthropic's block: \"Not a great way for paying back what you learned from others\""
+   },
+   "url": "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/"
+  },
+  {
+   "time": "2026-12-21",
+   "who": {
+    "he": "אליזבת וורן",
+    "en": "Elizabeth Warren"
+   },
+   "role": {
+    "he": "סנאטורית אמריקאית",
+    "en": "US senator"
+   },
+   "text": {
+    "he": "על חוק השבבים: \"העברת החוקים האלה היא צעד קריטי קדימה\"",
+    "en": "On the chip bill: \"Passing these bills is a critical step forward\""
+   },
+   "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26"
+  },
+  {
+   "time": "2026-12-20",
+   "who": {
+    "he": "טום קוטון",
+    "en": "Tom Cotton"
+   },
+   "role": {
+    "he": "סנאטור, יוזם החוק",
+    "en": "Senator, the bill's sponsor"
+   },
+   "text": {
+    "he": "השבבים שמגיעים לסין \"מאיימים ישירות על הביטחון הלאומי של אמריקה\"",
+    "en": "Chips reaching China \"pose a direct threat to America's national security\""
+   },
+   "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26"
+  },
+  {
+   "time": "2026-12-20",
+   "who": {
+    "he": "Nvidia",
+    "en": "Nvidia"
+   },
+   "role": {
+    "he": "חשבון ה-AI הרשמי ב-X",
+    "en": "Official AI account on X"
+   },
+   "text": {
+    "he": "על החסימה של אנתרופיק: \"לנסות להגביל מחקר? זה מבלבל אותנו\"",
+    "en": "On Anthropic's block: \"Trying to restrict research confuses us\""
+   },
+   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
+  },
+  {
+   "time": "2026-12-20",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל xAI",
+    "en": "xAI CEO"
+   },
+   "text": {
+    "he": "מצטרף ל-Nvidia נגד אנתרופיק: \"נקודה טובה\"",
+    "en": "Backs Nvidia against Anthropic: \"Good point\""
+   },
+   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
+  },
+  {
+   "time": "2026-12-20",
+   "who": {
+    "he": "אנדי קים",
+    "en": "Andy Kim"
+   },
+   "role": {
+    "he": "סנאטור אמריקאי",
+    "en": "US senator"
+   },
+   "text": {
+    "he": "השימועים על Nvidia ולוטניק הראו ש\"אין זמן לחכות\"",
+    "en": "The Nvidia and Lutnick hearings showed \"there's no time to wait\""
+   },
+   "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+  },
+  {
+   "time": "2026-12-19",
+   "who": {
+    "he": "יאן לקון",
+    "en": "Yann LeCun"
+   },
+   "role": {
+    "he": "חלוץ ה-AI",
+    "en": "AI pioneer"
+   },
+   "text": {
+    "he": "תומך בקריאה \"לעזוב את Claude\" אחרי החסימה של אנתרופיק: \"💯\"",
+    "en": "Backs the call to \"declaude\" after Anthropic's block: \"💯\""
+   },
+   "url": "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-21",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.44,
+    "chg": 0.22,
+    "pct": 0.16
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 148.5,
+    "chg": -6.57,
+    "pct": -4.24
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 722.49,
+    "chg": 10.03,
+    "pct": 1.41
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 285.87,
+    "chg": 7.26,
+    "pct": 2.61
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 458.76,
+    "chg": 6.61,
+    "pct": 1.46
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/"
+   },
+   {
+    "label": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   },
+   {
+    "company": "CableLabs",
+    "date": "2026-12-16",
+    "num": "30%",
+    "what": {
+     "he": "מהעובדים",
+     "en": "of staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "\"איפוס אסטרטגי\" במעבדת המחקר של תעשיית הכבלים",
+     "en": "A \"strategic reset\" at the cable industry's R&D lab"
+    },
+    "url": "https://www.lightreading.com/cable-technology/cablelabs-cuts-nearly-30-of-workforce-in-strategic-reset"
+   },
+   {
+    "company": "Nokia",
+    "date": "2026-12-15",
+    "num": "205",
+    "what": {
+     "he": "עובדים בפינלנד",
+     "en": "jobs in Finland"
+    },
+    "ai": false,
+    "note": {
+     "he": "רובם עוזבים בפרישה מרצון",
+     "en": "Mostly voluntary exits"
+    },
+    "url": "https://www.indiatoday.in/jobs/story/nokia-cuts-205-jobs-says-many-employees-are-taking-voluntary-exit-tchc-3061405-2026-12-15"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-21/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-21"
+  }
+ ]
+}
