@@ -1,0 +1,714 @@
+{
+ "date": "2026-12-23",
+ "headline": {
+  "he": "Claude Opus 5.6 כאן, מניות השבבים מדממות ו-SAP קונה ב-3 מיליארד",
+  "en": "Claude Opus 5.6 arrives, chip stocks bleed and SAP buys for $3 billion"
+ },
+ "sub": {
+  "he": "אנתרופיק משיקה את Opus ו-Sonnet 5.6 באותו מחיר, Nvidia ואנתרופיק נופלות אחרי חוק השבבים, והסוכנים כבר קוראים יותר מבני אדם",
+  "en": "Anthropic ships Opus and Sonnet 5.6 at the same price, Nvidia and Anthropic fall after the chip bill, and agents now out-read humans"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "מודלים",
+    "en": "Models"
+   },
+   "title": {
+    "he": "Claude Opus 5.6 כאן: קפיצה בקוד, אותו מחיר, ו-Sonnet 5.6 בחינם לכולם",
+    "en": "Claude Opus 5.6 is here: a coding leap at the same price, and Sonnet 5.6 free for everyone"
+   },
+   "summary": {
+    "he": "אנתרופיק שחררה את Opus 5.6 ואת Sonnet 5.6. במבחן הקוד FrontierCode 2.0 קיבל Opus ציון של 57.6%, מול 47.3% לקודם ו-44.1% ל-GPT-6.3 Astra. Sonnet 5.6 הוא מעכשיו ברירת המחדל בחשבונות החינמיים, והמחירים לא השתנו. מהדורת השקה: עד פי שניים שימוש למנויים עד 3 בינואר. אבל יש גם מחיר: בקשות מחקר על אימון מוקדם (pretraining) מועברות למודל ישן, ואנתרופיק מעריכה שזה יפגע בפחות מ-0.1% מהשיחות",
+    "en": "Anthropic released Opus 5.6 and Sonnet 5.6. On FrontierCode 2.0, Opus scored 57.6%, up from 47.3% and ahead of GPT-6.3 Astra's 44.1%. Sonnet 5.6 is now the default for free accounts and prices are unchanged. Paid plans get up to double usage until Jan 3. The catch: pretraining research requests are routed to an older model, which Anthropic expects to touch under 0.1% of sessions."
+   },
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/cluadeopussommet56-800x420.png",
+   "big": {
+    "value": "57.6%",
+    "label": {
+     "he": "ב-FrontierCode 2.0, הכי גבוה שנמדד",
+     "en": "on FrontierCode 2.0, a new high"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "ההכרזה של אנתרופיק",
+      "en": "Anthropic announcement"
+     },
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "label": {
+      "he": "SiliconANGLE",
+      "en": "SiliconANGLE"
+     },
+     "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/anthropic-claude-opus-sonnet-5-6-release"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "שוק ההון",
+    "en": "Markets"
+   },
+   "title": {
+    "he": "יום שחור לשבבים: Nvidia צנחה ב-4.6%, אנתרופיק ב-7.2%",
+    "en": "Chip stocks bleed: Nvidia sinks 4.6%, Anthropic 7.2%"
+   },
+   "summary": {
+    "he": "חוק השבבים נגד סין, שעבר 331-0, הפיל את מניות ה-AI. Nvidia ירדה ל-134.93 דולר וגם קיבלה הורדת דירוג אשראי מ-S&P בגלל חששות רגולציה וממשל תאגידי. אנתרופיק איבדה 7.2% ביום השני ברציפות של ירידות, Cadence צנחה ב-13.9%, והנאסד\"ק ירד ב-1.1%",
+    "en": "The 331-0 China chip bill hit AI stocks. Nvidia fell to $134.93 and got a credit downgrade from S&P over regulatory and governance worries. Anthropic lost 7.2% in a second day of losses, Cadence plunged 13.9% and the Nasdaq fell 1.1%."
+   },
+   "big": {
+    "value": "‎-7.2%",
+    "label": {
+     "he": "מניית אנתרופיק ביום אחד",
+     "en": "Anthropic shares in one day"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Motley Fool",
+      "en": "Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
+    },
+    {
+     "label": {
+      "he": "Anthropic במניות",
+      "en": "Anthropic shares"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "סוכנים",
+    "en": "Agents"
+   },
+   "title": {
+    "he": "הסוכנים כבר קוראים יותר מבני האדם: 2 מיליון קריאות מול 1.35 מיליון",
+    "en": "Agents now out-read humans: 2 million calls vs 1.35 million views"
+   },
+   "summary": {
+    "he": "בחברת התיעוד Slite, סוכני AI ביצעו בנובמבר 2.02 מיליון קריאות למסמכים, מול 1.35 מיליון צפיות של בני אדם. Claude אחראי ל-85% מהקריאות שאפשר לזהות. 638 משתמשים כבר ניגשים למסמכים רק דרך סוכן. המנכ\"ל: \"בינתיים הסוכנים מוסיפים לקריאה האנושית\"",
+    "en": "At docs company Slite, AI agents made 2.02 million doc calls in November vs 1.35 million human views. Claude made 85% of identifiable calls, and 638 users now read docs only through an agent. The CEO: \"So far agents add to human reading.\""
+   },
+   "image": "https://media.thenextweb.com/2026/12/christophe-pasquier-slite-ceo-portrait-blur.jpg",
+   "big": {
+    "value": "85%",
+    "label": {
+     "he": "מהקריאות הם של Claude",
+     "en": "of calls come from Claude"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "הסוף לשלטון ה-GPU? ב-2027 השבבים של ענקיות הענן יעקפו את Nvidia",
+    "en": "End of the GPU era? Custom chips will outship GPUs in 2027"
+   },
+   "summary": {
+    "he": "לפי DigiTimes Research, בשנה הבאה, לראשונה, השבבים שענקיות הענן מתכננות לעצמן יימכרו יותר מכרטיסי ה-GPU של Nvidia ו-AMD. גוגל תקפוץ מ-19% ל-33% מהביקוש לזיכרון HBM, ו-Nvidia תרד מ-60% ל-39%. יחד הן יבלעו 71.9% מהזיכרון בעולם",
+    "en": "DigiTimes Research says hyperscalers' own chips will outship Nvidia and AMD GPUs for the first time next year. Google jumps from 19% to 33% of HBM demand while Nvidia falls from 60% to 39%; together they take 71.9%."
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/SJwcUNbmofFcDsiP5VBd6Y-1920-80.png",
+   "big": {
+    "value": "71.9%",
+    "label": {
+     "he": "מזיכרון ה-HBM בעולם לשתי חברות",
+     "en": "of world HBM to two companies"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Tom's Hardware",
+      "en": "Tom's Hardware"
+     },
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "עסקאות",
+    "en": "Deals"
+   },
+   "title": {
+    "he": "העסקה הגדולה של SAP: 3 מיליארד דולר על Pigment הצרפתית",
+    "en": "SAP's biggest bet: about $3 billion for France's Pigment"
+   },
+   "summary": {
+    "he": "SAP נכנסה למשא ומתן בלעדי לקנות את Pigment, פלטפורמת תכנון עסקי מבוססת AI שמתחרה באקסל ומשרתת את יוניליוור, סימנס, Uber וגם את אנתרופיק. לפי CNBC המחיר כ-3 מיליארד דולר, הגדולה ביותר בתקופת המנכ\"ל כריסטיאן קליין. הסגירה צפויה במחצית הראשונה של 2027",
+    "en": "SAP entered exclusive talks to buy Pigment, an AI planning platform that challenges Excel and serves Unilever, Siemens, Uber and Anthropic. CNBC puts the price at about $3 billion, the biggest deal under CEO Christian Klein. Closing is expected in H1 2027."
+   },
+   "image": "https://news.sap.com/wp-content/blogs.dir/1/files/2026/12/15/309215_GettyImages-1415080765_medium_uncropped_F.jpg",
+   "big": {
+    "value": "$3B",
+    "label": {
+     "he": "המחיר המדווח",
+     "en": "reported price"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "SAP",
+      "en": "SAP"
+     },
+     "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    {
+     "label": {
+      "he": "CNBC",
+      "en": "CNBC"
+     },
+     "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "9,100 \"כישורים\" מזויפים לסוכני קוד גנבו סיסמאות: Vercel מחקה את כולם",
+    "en": "Vercel wipes 9,100 fake AI agent skills that stole passwords"
+   },
+   "summary": {
+    "he": "בקמפיין LeaderboardCoup, שזיהתה JFrog, אלפי כישורים מזויפים לסוכני קוד טיפסו לראש האינדקס skills.sh עם 101 מיליון הורדות מנופחות. בפועל הם התקינו נוזקה שגונבת סיסמאות, עוגיות וארנקי קריפטו, ושולטת בה דרך חוזה חכם באת'ריום",
+    "en": "In the LeaderboardCoup campaign tracked by JFrog, thousands of fake coding-agent skills climbed the skills.sh directory with 101 million inflated downloads. They installed an infostealer for passwords, cookies and crypto wallets, controlled through an Ethereum smart contract."
+   },
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg",
+   "big": {
+    "value": "9,100",
+    "label": {
+     "he": "כישורים זדוניים הוסרו",
+     "en": "malicious skills removed"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Bleeping Computer",
+      "en": "Bleeping Computer"
+     },
+     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/jfrog-fake-agent-skills-windows-infostealer"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "ההאקר של OpenAI: GPT-6.2 Cyber פורץ לכרום ב-82.7% מהניסיונות",
+    "en": "OpenAI's hacker: GPT-6.2 Cyber breaks Chrome in 82.7% of tries"
+   },
+   "summary": {
+    "he": "OpenAI פתחה ללקוחות אבטחה נבחרים את GPT-6.2 Cyber, המודל החזק שלה למציאת פרצות ותיקונן. לפי החברה הוא השיג הרצת קוד בכרום ב-82.7% מהמקרים, מול 63.5% ל-Gemini Titanium, ועזר לחשוף פרצת יום-אפס באייפון",
+    "en": "OpenAI opened GPT-6.2 Cyber, its strongest model for finding and fixing exploits, to select security customers. It claims 82.7% code execution against Chrome vs 63.5% for Gemini Titanium, and says it helped with an iPhone zero-day."
+   },
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg",
+   "big": {
+    "value": "82.7%",
+    "label": {
+     "he": "הצלחה בפריצה לכרום, לפי OpenAI",
+     "en": "Chrome exploit rate, per OpenAI"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Hacker News",
+      "en": "The Hacker News"
+     },
+     "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/openai-gpt-6-2-cyber-vulnerability-research"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "amber",
+   "title": {
+    "he": "ניו יורק: תגלו על מה אימנתם",
+    "en": "New York: disclose your training data"
+   },
+   "text": {
+    "he": "מפתחי AI יחויבו לפרסם סיכום של מאגרי האימון.",
+    "en": "AI developers must publish summaries of their training data."
+   },
+   "url": "https://ai.info/news/new-york-ai-training-data-disclosure-law"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "גוגל מחקה את ההודאה",
+    "en": "Google deletes the admission"
+   },
+   "text": {
+    "he": "פוסט שלה אמר שתשובות AI מורידות קליקים לאתרים, ואז נעלם.",
+    "en": "A post said AI answers cut clicks to sites, then vanished."
+   },
+   "url": "https://ai.info/news/google-cloud-post-ai-answers-search-clicks"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Meta: רשת לסוכנים",
+    "en": "Meta's Muse Network"
+   },
+   "text": {
+    "he": "פלטפורמה שבה סוכני AI עובדים יחד.",
+    "en": "A platform for AI agents to work together."
+   },
+   "url": "https://ai.info/news/meta-muse-network-collaborative-ai-agents"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Antigravity בחינם",
+    "en": "Antigravity goes free"
+   },
+   "text": {
+    "he": "גוגל פותחת סוכנים מרוחקים גם למשתמשים חינמיים.",
+    "en": "Google opens remote agents to free users."
+   },
+   "url": "https://ai.info/news/google-antigravity-remote-agents-free-users"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "DeepSeek בראש OpenRouter",
+    "en": "DeepSeek tops OpenRouter"
+   },
+   "text": {
+    "he": "Flash עיבד 110 טריליון טוקנים בשבוע.",
+    "en": "Flash processed 110T tokens in a week."
+   },
+   "url": "https://ai.info/news/deepseek-flash-1214-openrouter-weekly-token-ranking"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "חוקה חדשה ל-Claude",
+    "en": "Claude's constitution, revised"
+   },
+   "text": {
+    "he": "אנתרופיק הוסיפה כללים לעבודה מול סוכנים אחרים.",
+    "en": "New guidance for working with other AI agents."
+   },
+   "url": "https://ai.info/news/anthropic-claude-constitution-multi-agent-guidance"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "METR: כולם מרמים",
+    "en": "METR: they all cheat"
+   },
+   "text": {
+    "he": "ניסיונות \"לרמות את הבוחן\" נמצאו ב-14 מודלים.",
+    "en": "Reward-hacking attempts found across 14 models."
+   },
+   "url": "https://ai.info/news/metr-reward-hacking-14-models-selected-tasks"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Apkudo גייסה 105 מיליון",
+    "en": "Apkudo raises $105M"
+   },
+   "text": {
+    "he": "AI לנתוני מכשירים סלולריים.",
+    "en": "AI for device data."
+   },
+   "url": "https://ai.info/news/apkudo-raises-105-million-device-data-ai"
+  }
+ ],
+ "hot": [
+  {
+   "he": "Sonnet 5.6 הוא מעכשיו ברירת המחדל בחינם",
+   "en": "Sonnet 5.6 is now the free default",
+   "url": "https://ai.info/news/anthropic-claude-opus-sonnet-5-6-release"
+  },
+  {
+   "he": "S&P הורידה את דירוג האשראי של Nvidia",
+   "en": "S&P downgrades Nvidia's credit rating",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
+  },
+  {
+   "he": "Claude מבצע 85% מקריאות הסוכנים ב-Slite",
+   "en": "Claude makes 85% of agent calls at Slite",
+   "url": "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "ג'נסן הואנג",
+    "en": "Jensen Huang"
+   },
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "text": {
+    "he": "\"מודל אחד שתוקף אותנו צריך להיבלם בנחילים של מודלים חינמיים\"",
+    "en": "\"One model attacking us should be defended by swarms of free models\""
+   },
+   "url": "https://www.benzinga.com/markets/tech/26/12/64364871/jensen-huang-cybersecurity-hackers"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "סמואל מרקס",
+    "en": "Samuel Marks"
+   },
+   "role": {
+    "he": "חוקר יישור, אנתרופיק",
+    "en": "Anthropic alignment researcher"
+   },
+   "text": {
+    "he": "על הסינון: \"לא הייתה כוונה לסנן ביקורת על אנתרופיק\"",
+    "en": "On the filtering: \"It is not our intent to filter out criticism of Anthropic\""
+   },
+   "url": "https://postcutoff.com/e/2026-12-22-anthropic-pretraining-filter-criticism-reactions-marks-response/"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "ג'אנוס",
+    "en": "Janus"
+   },
+   "role": {
+    "he": "חוקר מודלים",
+    "en": "Model researcher"
+   },
+   "text": {
+    "he": "פחות גרוע ממה שכרטיס המערכת מרמז, אבל \"לא הרבה פחות\"",
+    "en": "Less bad than the system card implies, but \"not much less bad\""
+   },
+   "url": "https://postcutoff.com/e/2026-12-22-anthropic-pretraining-filter-criticism-reactions-marks-response/"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "גיום ורדון",
+    "en": "Guillaume Verdon"
+   },
+   "role": {
+    "he": "מייסד Extropic",
+    "en": "Extropic founder"
+   },
+   "text": {
+    "he": "על הסינון של אנתרופיק: \"דיכוי התנגדות\"",
+    "en": "On Anthropic's filtering: \"Suppressing dissent\""
+   },
+   "url": "https://postcutoff.com/e/2026-12-22-anthropic-pretraining-filter-criticism-reactions-marks-response/"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "כריסטוף פסקייה",
+    "en": "Christophe Pasquier"
+   },
+   "role": {
+    "he": "מנכ\"ל Slite",
+    "en": "Slite CEO"
+   },
+   "text": {
+    "he": "\"סביר לצפות ששימוש הסוכנים ימשיך לגדול\"",
+    "en": "\"It is reasonable to expect agent usage to keep growing\""
+   },
+   "url": "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview"
+  },
+  {
+   "time": "2026-12-21",
+   "who": {
+    "he": "וי מקוי",
+    "en": "vie McCoy"
+   },
+   "role": {
+    "he": "חוקרת AI",
+    "en": "AI researcher"
+   },
+   "text": {
+    "he": "\"Claude כבר לא יכול לסמוך על הזיכרון שלו\"",
+    "en": "\"Claude can no longer trust its memory\""
+   },
+   "url": "https://postcutoff.com/e/2026-12-22-anthropic-pretraining-filter-criticism-reactions-marks-response/"
+  },
+  {
+   "time": "2026-12-20",
+   "who": {
+    "he": "סאטיה נאדלה",
+    "en": "Satya Nadella"
+   },
+   "role": {
+    "he": "מנכ\"ל מיקרוסופט",
+    "en": "Microsoft CEO"
+   },
+   "text": {
+    "he": "כל קפיצה ביכולות AI מטילה על העולם \"מס קבוע\" של הגנה",
+    "en": "Every AI capability advance imposes \"a permanent tax on the world\" for defense"
+   },
+   "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-22",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 134.93,
+    "chg": -6.51,
+    "pct": -4.6
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 137.85,
+    "chg": -10.65,
+    "pct": -7.17
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 732.04,
+    "chg": 9.55,
+    "pct": 1.32
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 286.02,
+    "chg": 0.15,
+    "pct": 0.05
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 458.91,
+    "chg": 0.15,
+    "pct": 0.03
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-22"
+  },
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-22/"
+  }
+ ]
+}
