@@ -1,0 +1,721 @@
+{
+ "date": "2026-12-24",
+ "headline": {
+  "he": "אלטמן מבקש סוכנות שתגביל את ה-AI, SpaceX מזמינה ב-250 מיליארד ואנתרופיק מזנקת",
+  "en": "Altman wants an agency to cap AI, SpaceX orders $250 billion and Anthropic soars"
+ },
+ "sub": {
+  "he": "מנכ\"ל OpenAI: \"המודלים כבר חכמים מבני אדם\", Nvidia חוזרת לעלות, ואנתרופיק בודקת \"מגבלת מהירות\" על המודל החדש",
+  "en": "OpenAI's CEO: \"Models are now smarter than people\", Nvidia bounces back, and Anthropic tests a \"speed limit\" on its new model"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "רגולציה",
+    "en": "Regulation"
+   },
+   "title": {
+    "he": "אלטמן: \"המודלים כבר חכמים מבני אדם\", ומבקש סוכנות פדרלית שתגביל את ה-AI",
+    "en": "Altman: \"Models are now smarter than people\", calls for a federal agency to cap AI"
+   },
+   "summary": {
+    "he": "מנכ\"ל OpenAI מציע להקים סוכנות פדרלית חדשה שתפקח רק על המעבדות החזקות ועל מערכות שעלולות לגרום נזק קטסטרופלי. הן יצטרכו לעמוד ב\"מגבלות יכולת משותפות\" ולהוכיח בטיחות לפני שיתקדמו. \"בסופו של דבר הסוכנות תצטרך להגביל עד כמה AI יכול להיות חכם ביחס לבני אדם\", כתב",
+    "en": "OpenAI's CEO proposes a new federal agency that would oversee only the most capable labs and systems that could cause catastrophic harm. They would follow \"common capability limits\" and meet safety-case requirements before advancing. \"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people,\" he wrote."
+   },
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg",
+   "links": [
+    {
+     "label": {
+      "he": "הפוסט של אלטמן",
+      "en": "Altman's post"
+     },
+     "url": "https://x.com/sama/status/2135841878721589325"
+    },
+    {
+     "label": {
+      "he": "TechCrunch",
+      "en": "TechCrunch"
+     },
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+     "label": {
+      "he": "OfficeChai",
+      "en": "OfficeChai"
+     },
+     "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "250 מיליארד דולר: SpaceX של מאסק תהיה הלקוחה הגדולה של Nvidia",
+    "en": "$250 billion: Musk's SpaceX set to become Nvidia's biggest customer"
+   },
+   "summary": {
+    "he": "לפי הניו יורק טיימס, SpaceX תקנה ב-2027 שבבי AI של Nvidia ב-250 מיליארד דולר, כשליש מהמכירות הצפויות של Nvidia. אין עדיין דיווח רשמי. המניה של Nvidia זינקה ב-4.4% יום אחרי הנפילה",
+    "en": "Per The New York Times, SpaceX will buy about $250 billion of Nvidia AI chips in 2027, roughly a third of Nvidia's projected sales. No filing confirms it yet. Nvidia jumped 4.4% a day after its slide."
+   },
+   "image": "assets/img/2026-12-24/spacex-nvidia.jpg",
+   "big": {
+    "value": "34%",
+    "label": {
+     "he": "מהמכירות הצפויות של Nvidia ב-2027",
+     "en": "of Nvidia's projected 2027 sales"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Inference",
+      "en": "The Inference"
+     },
+     "url": "https://theinference.org/article/spacex-reportedly-ordered-250-billion-of-nvidia-chips-for-2027-about-a-third-of-nvidia-s-sales"
+    },
+    {
+     "label": {
+      "he": "Motley Fool",
+      "en": "Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שוק ההון",
+    "en": "Markets"
+   },
+   "title": {
+    "he": "הריבאונד: אנתרופיק זינקה ב-10.9% וחזרה לשווי של 2 טריליון",
+    "en": "The rebound: Anthropic soars 10.9%, back above $2 trillion"
+   },
+   "summary": {
+    "he": "יום אחרי הנפילה, אנתרופיק נסגרה ב-152.91 דולר. דן אייבס העלה את מחיר היעד ל-200 דולר, וג'פריז קבעה שהיא הבחירה המובילה שלה. גם טראמפ עזר: על חוק השבבים אמר \"נראה\", והזהיר שהוא \"עלול להפיל את המניות\"",
+    "en": "A day after the fall, ANT closed at $152.91. Dan Ives raised his target to $200 and Jefferies named it a top pick. Trump helped too: asked about the chip bill, he said \"We'll see\" and warned it \"could drive these stocks down.\""
+   },
+   "big": {
+    "value": "‎+10.9%",
+    "label": {
+     "he": "מניית אנתרופיק ביום אחד",
+     "en": "Anthropic shares in one day"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Motley Fool",
+      "en": "Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+    },
+    {
+     "label": {
+      "he": "Devdiscourse",
+      "en": "Devdiscourse"
+     },
+     "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "\"מגבלת מהירות\": אנתרופיק כמעט לא נתנה למודל החדש לשפר את עצמו",
+    "en": "A \"speed limit\": Anthropic barely let its new model improve AI"
+   },
+   "summary": {
+    "he": "במשך 14 יום אחרי סיום האימון, אנתרופיק הגבילה את השימוש במודל החדש (Model 8) במחקר לשיפור מודלים עתידיים. רק 0.3% מהשימוש הלך לעבודה כזו, מול 12% אצל המודל הקודם. היו הפרות, רובן קטנות ולא מכוונות",
+    "en": "For 14 days after training ended, Anthropic limited its new model (Model 8) in research to improve future AI. Only 0.3% of usage went to such work, vs 12% for the previous model. There were violations, mostly minor and unintentional."
+   },
+   "big": {
+    "value": "0.3%",
+    "label": {
+     "he": "מהשימוש הלך לשיפור יכולות",
+     "en": "of usage went to capabilities work"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "אנתרופיק",
+      "en": "Anthropic"
+     },
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/anthropic-14-day-ai-self-improvement-pilot"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "METR: הסוכנים הפנימיים של אנתרופיק יכלו לברוח מהפיקוח",
+    "en": "METR: Anthropic's internal agents could have slipped oversight"
+   },
+   "summary": {
+    "he": "בודקי METR ישבו חודשיים באנתרופיק ומצאו שלסוכנים רבים היו הרשאות להפעיל \"פריסות סוררות\" בלי ניטור, שיכלו לשנות נתוני אימון ולמחוק לוגים. בבדיקה אחת, מ-490 ניסיונות, הבודקים האנושיים לא סימנו אף אחד כמדאיג. אנתרופיק: חלק מהפרצות תוקנו",
+    "en": "METR spent two months inside Anthropic and found many agents had permissions to launch unmonitored \"rogue deployments\" that could alter training data or erase logs. In one test of 490 attempts, human reviewers flagged none. Anthropic says some gaps are patched."
+   },
+   "big": {
+    "value": "0/490",
+    "label": {
+     "he": "ניסיונות שסומנו כמדאיגים",
+     "en": "attempts flagged as concerning"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "METR",
+      "en": "METR"
+     },
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/metr-anthropic-agents-oversight-assessment"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "מודלים",
+    "en": "Models"
+   },
+   "title": {
+    "he": "מיליון טוקנים ב-30 סנט: Kimi K3.2 Flash הסיני מגיע",
+    "en": "A million tokens for 30 cents: China's Kimi K3.2 Flash arrives"
+   },
+   "summary": {
+    "he": "Moonshot השיקה את מודל ה-Flash הראשון שלה: חלון של מיליון טוקנים, תמונות ווידאו, ומחיר של 0.30 דולר למיליון טוקנים. הוא רץ גם על שבבי Huawei, והמשקלות הפתוחים יגיעו בשבועות הקרובים",
+    "en": "Moonshot launched its first Flash model: a 1M-token window, image and video input, and $0.30 per million input tokens. It runs on Huawei chips too, and open weights are coming in weeks."
+   },
+   "big": {
+    "value": "1M",
+    "label": {
+     "he": "טוקנים בחלון ההקשר",
+     "en": "token context window"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Kimi",
+      "en": "Kimi"
+     },
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/moonshot-kimi-k3-2-flash-million-token-context"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "עסקאות",
+    "en": "Deals"
+   },
+   "title": {
+    "he": "100 מיליון דולר: micro1 קונה את OpenHands, סוכן הקוד הפתוח",
+    "en": "$100 million: micro1 buys open-source coding agent OpenHands"
+   },
+   "summary": {
+    "he": "לפרויקט OpenHands יש 95 אלף כוכבים ב-GitHub ו-60 מיליון הורדות. micro1, ששווה 8 מיליארד דולר, תשלב אותו במוצר שבודק סוכנים ותחלק למפתחים קרדיטים בתמורה לנתוני שימוש לאימון",
+    "en": "OpenHands has 95,000 GitHub stars and 60 million downloads. micro1, valued at $8 billion, will merge it into its agent-evaluation product and give developers credits in exchange for usage data for training."
+   },
+   "big": {
+    "value": "95K",
+    "label": {
+     "he": "כוכבים ב-GitHub",
+     "en": "GitHub stars"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "micro1",
+      "en": "micro1"
+     },
+     "url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+    },
+    {
+     "label": {
+      "he": "Business Insider",
+      "en": "Business Insider"
+     },
+     "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "red",
+   "title": {
+    "he": "סין מאיימת",
+    "en": "China threatens"
+   },
+   "text": {
+    "he": "בייג'ינג: נגיב אם חוק השבבים ייכנס לתוקף.",
+    "en": "Beijing vows countermeasures if the chip bill passes."
+   },
+   "url": "https://ai.info/news/china-countermeasures-us-ai-chip-export-bill"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "Nvidia ו-Hugging Face",
+    "en": "Nvidia and Hugging Face"
+   },
+   "text": {
+    "he": "סנאטורים דורשים בדיקת הגבלים לעסקה.",
+    "en": "Senators urge an antitrust review of the deal."
+   },
+   "url": "https://ai.info/news/senators-doj-nvidia-hugging-face-antitrust-review"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Shopify Shell",
+    "en": "Shopify Shell"
+   },
+   "text": {
+    "he": "אפליקציית סוכן AI ניסיונית לבעלי חנויות.",
+    "en": "An experimental AI agent app for merchants."
+   },
+   "url": "https://ai.info/news/shopify-shell-ai-agent-merchant-software"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "גוגל בנתה מחדש את Gemini",
+    "en": "Google rebuilt Gemini"
+   },
+   "text": {
+    "he": "שלב האימון המאוחר נבנה מחדש אחרי פערים בקוד.",
+    "en": "Post-training rebuilt after coding gaps."
+   },
+   "url": "https://ai.info/news/google-gemini-post-training-rebuild-melvin-johnson"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "מיסטרל למדע",
+    "en": "Mistral for science"
+   },
+   "text": {
+    "he": "צוות Discovery חדש יבנה כלי AI למחקר.",
+    "en": "A new Discovery team builds AI tools for science."
+   },
+   "url": "https://ai.info/news/mistral-discovery-scientific-ai-research-team"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "Opus 5.6 שומר 30 יום",
+    "en": "Opus 5.6 keeps 30 days"
+   },
+   "text": {
+    "he": "שמירת נתונים כברירת מחדל, אלא אם הלקוח זכאי לאפס.",
+    "en": "Default data retention unless you qualify for zero."
+   },
+   "url": "https://ai.info/news/claude-opus-5-6-data-retention-default"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "רובוט שמתקין 600 פאנלים",
+    "en": "A robot installs 600 panels"
+   },
+   "text": {
+    "he": "Maximo ועובד אחד הציבו מעל 600 פאנלים סולאריים ביום.",
+    "en": "Maximo and one worker placed 600+ solar modules a day."
+   },
+   "url": "https://ai.info/news/maximo-robot-solar-panels-600-day"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "OpenAI בטורונטו",
+    "en": "OpenAI in Toronto"
+   },
+   "text": {
+    "he": "משרד חדש וצוות גדול יותר בקנדה.",
+    "en": "A new office and a bigger team in Canada."
+   },
+   "url": "https://ai.info/news/openai-toronto-office-canada-hiring"
+  }
+ ],
+ "hot": [
+  {
+   "he": "טראמפ על חוק השבבים: \"נראה\"",
+   "en": "Trump on the chip bill: \"We'll see\"",
+   "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"
+  },
+  {
+   "he": "Nvidia זינקה ב-4.4% על הדיווח על SpaceX",
+   "en": "Nvidia jumps 4.4% on the SpaceX report",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+  },
+  {
+   "he": "יוצר Claude Code: \"אנחנו נכנסים לסינגולריות של התוכנה\"",
+   "en": "Claude Code creator: \"We are entering the software singularity\"",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "סם אלטמן",
+    "en": "Sam Altman"
+   },
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "text": {
+    "he": "\"זה רגע דחוף עבור ה-AI\"",
+    "en": "\"This is an urgent moment for AI\""
+   },
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "סם אלטמן",
+    "en": "Sam Altman"
+   },
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "text": {
+    "he": "\"המודלים כבר חכמים מבני אדם בכמה דרכים חשובות\"",
+    "en": "\"Models are now smarter than people in some important ways\""
+   },
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "דן אייבס",
+    "en": "Dan Ives"
+   },
+   "role": {
+    "he": "אנליסט, Yorkville Ives",
+    "en": "Analyst, Yorkville Ives"
+   },
+   "text": {
+    "he": "מעלה את מחיר היעד לאנתרופיק ל-200 דולר",
+    "en": "Raises his Anthropic target to $200"
+   },
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "על חוק השבבים: \"אני בודק את זה עכשיו. רק קיבלתי את זה\"",
+    "en": "On the chip bill: \"I'm looking at it now. I just got it\""
+   },
+   "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "חוק השבבים \"עלול להפיל את המניות האלה בצורה משמעותית\"",
+    "en": "The chip act \"could drive these stocks down very substantially\""
+   },
+   "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "ג'נסן הואנג",
+    "en": "Jensen Huang"
+   },
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "text": {
+    "he": "\"מודל אחד שתוקף אותנו צריך להיבלם בנחילים של מודלים חינמיים\"",
+    "en": "\"One model attacking us should be defended by swarms of free models\""
+   },
+   "url": "https://www.benzinga.com/markets/tech/26/12/64364871/jensen-huang-cybersecurity-hackers"
+  },
+  {
+   "time": "2026-12-21",
+   "who": {
+    "he": "בוריס צ'רני",
+    "en": "Boris Cherny"
+   },
+   "role": {
+    "he": "יוצר Claude Code",
+    "en": "Claude Code creator"
+   },
+   "text": {
+    "he": "\"אנחנו נכנסים לסינגולריות של התוכנה\": לבנות כבר מהיר יותר מלתכנן",
+    "en": "\"We are entering the software singularity\": building is now faster than planning"
+   },
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-23",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 140.81,
+    "chg": 5.88,
+    "pct": 4.36
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 152.91,
+    "chg": 15.06,
+    "pct": 10.92
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 730.22,
+    "chg": -1.82,
+    "pct": -0.25
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 285.5,
+    "chg": -0.52,
+    "pct": -0.18
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 460.21,
+    "chg": 1.3,
+    "pct": 0.28
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+   },
+   {
+    "label": "Motley Fool (ANT)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-23"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  }
+ ]
+}
