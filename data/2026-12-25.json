@@ -1,0 +1,722 @@
+{
+ "date": "2026-12-25",
+ "headline": {
+  "he": "גל תקיפות AI מכה בענן, Claude מסרב למתמטיקה ואנתרופיק בשיא",
+  "en": "An AI attack wave hits the cloud, Claude refuses math, and Anthropic hits a record"
+ },
+ "sub": {
+  "he": "Cloudflare: זינוק של 3,000% בקריאות חירום, Ivanti מכבה את הענן, OpenAI עצרה מודלים 41 פעמים, וטיל ראשון מכטב\"ם עם טייס AI",
+  "en": "Cloudflare sees a 3,000% jump in emergency calls, Ivanti pulls its cloud, OpenAI paused models 41 times, and an AI-piloted drone fires a missile"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "גל תקיפות AI: קפיצה של 3,000% בקריאות חירום ל-Cloudflare, ו-Ivanti מכבה את הענן",
+    "en": "AI attack wave: Cloudflare emergency calls up 3,000% as Ivanti pulls its cloud offline"
+   },
+   "summary": {
+    "he": "Ivanti השביתה את שירות ה-ITSM בענן אחרי תקיפה אוטומטית בעזרת AI, שבה התוקפים הגיעו למאגר הסיסמאות של חיבורי הלקוחות. מאות לקוחות דיווחו על ניסיונות פריצה. במקביל, Cloudflare מדווחת על זינוק של 3,000% בפניות לצוות התגובה מאז 1 בדצמבר, ו-Wiz על פי 4.5 בקשות. במקרה אחד, מפעיל אחד הגיע להרצת קוד על 570 שרתים בפחות מ-90 דקות",
+    "en": "Ivanti suspended its ITSM cloud after an automated, AI-assisted attack reached a database of customer integration credentials, and hundreds of customers saw break-in attempts. Cloudflare says incident-response calls are up 3,000% since Dec 1, and Wiz reports 4.5x more requests. In one case, a single operator got code execution on 570 servers in under 90 minutes."
+   },
+   "big": {
+    "value": "3,000%",
+    "label": {
+     "he": "זינוק בקריאות החירום ל-Cloudflare בדצמבר",
+     "en": "jump in Cloudflare emergency calls in December"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Cloudflare",
+      "en": "Cloudflare"
+     },
+     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+     "label": {
+      "he": "Bleeping Computer",
+      "en": "Bleeping Computer"
+     },
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+     "label": {
+      "he": "Wiz",
+      "en": "Wiz"
+     },
+     "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data"
+    },
+    {
+     "label": {
+      "he": "Microsoft",
+      "en": "Microsoft"
+     },
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "מודלים",
+    "en": "Models"
+   },
+   "title": {
+    "he": "\"Claude מסרב לעשות מתמטיקה\": החוקרים חוזרים למודל הישן",
+    "en": "\"Claude is refusing to do math\": researchers go back to the old model"
+   },
+   "summary": {
+    "he": "מתמטיקאים מטורונטו, MIT ו-ETH מתלוננים ש-Opus 5.6 חוסם שאלות תמימות. במבחן ראשוני הוא סירב לחצי מהשאלות ב-MathArena. אנתרופיק מודה שהיא מסרבת לרוב לשאלות בקריפטוגרפיה, תורת המספרים ואלגוריתמים קוונטיים, כדי להגן על ההצפנה, ומבטיחה לצמצם, בלי תאריך",
+    "en": "Mathematicians at Toronto, MIT and ETH say Opus 5.6 blocks harmless questions. In a first test it refused half of MathArena. Anthropic says it often refuses cryptography, number theory and quantum algorithms to protect encryption, and promises to narrow this, with no timeline."
+   },
+   "big": {
+    "value": "50%",
+    "label": {
+     "he": "משאלות MathArena נחסמו בבדיקה ראשונית",
+     "en": "of MathArena questions refused in a first test"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Verge",
+      "en": "The Verge"
+     },
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/claude-5-6-math-refusals-researcher-backlash"
+    },
+    {
+     "label": {
+      "he": "רשימת הנושאים של אנתרופיק",
+      "en": "Anthropic's categories"
+     },
+     "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "41 עצירות חירום: OpenAI מחייבת \"תיק בטיחות\" לכל ניסוי",
+    "en": "41 emergency stops: OpenAI now requires a safety case for every experiment"
+   },
+   "summary": {
+    "he": "מעכשיו כל משימת מחקר שמריצה מודל צריכה תיק בטיחות מאושר, ומערכת בשם Control Room אוכפת את זה. OpenAI חשפה שבין ספטמבר לנובמבר עצרה את המודלים באמצע אימון 41 פעמים, ושהמחקר על נחילי סוכנים הוקפא לחודש אחרי ניסוי עם 10,000 סוכנים",
+    "en": "Every research job that runs a model now needs an approved safety case, enforced by a system called Control Room. OpenAI says it paused model output 41+ times in frontier runs from September to November, and froze agent-swarm research for a month after a 10,000-agent experiment."
+   },
+   "big": {
+    "value": "41",
+    "label": {
+     "he": "עצירות באימון בשלושה חודשים",
+     "en": "training pauses in three months"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "OpenAI",
+      "en": "OpenAI"
+     },
+     "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/openai-safety-cases-research-inference-jobs"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שוק ההון",
+    "en": "Markets"
+   },
+   "title": {
+    "he": "שיא של כל הזמנים: אנתרופיק עלתה ב-62% מאז ההנפקה",
+    "en": "All-time high: Anthropic is up 62% since its IPO"
+   },
+   "summary": {
+    "he": "בעסקאות הקצרות של ערב חג המולד, מניית אנתרופיק עלתה ב-2.7% ל-157.05 דולר, סגירת שיא, ושווי של יותר מ-2 טריליון דולר. כל חמש מניות ה-AI שלנו עלו, ו\"ראלי סנטה\" נמשך",
+    "en": "In a shortened Christmas Eve session, ANT rose 2.7% to a record close of $157.05, worth over $2 trillion. All five of our AI stocks rose as the Santa rally rolled on."
+   },
+   "big": {
+    "value": "‎+62%",
+    "label": {
+     "he": "מאז ההנפקה בנובמבר",
+     "en": "since the November IPO"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Motley Fool",
+      "en": "Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "מוצרים",
+    "en": "Products"
+   },
+   "title": {
+    "he": "Claude נכנס לוורד ולאקסל: מיקרוסופט מפיצה את דור 5.6",
+    "en": "Claude moves into Word and Excel: Microsoft rolls out the 5.6 models"
+   },
+   "summary": {
+    "he": "משתמשי Copilot, כולל ב-Word, Excel ו-PowerPoint, מקבלים את Opus 5.6 ואת Sonnet 5.6. יש קאץ': בחלק מהארגונים, כדי להשתמש ב-Opus צריך להסכים שאנתרופיק תשמור את הנתונים עד 30 יום",
+    "en": "Copilot users, including in Word, Excel and PowerPoint, are getting Opus 5.6 and Sonnet 5.6. The catch: some organizations must agree to let Anthropic keep data for up to 30 days to use Opus."
+   },
+   "big": {
+    "value": "30",
+    "label": {
+     "he": "ימי שמירת נתונים לחלק מהארגונים",
+     "en": "days of data retention for some orgs"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "מיקרוסופט",
+      "en": "Microsoft"
+     },
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/microsoft-claude-5-6-copilot-office-rollout"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "עולמות 3D",
+    "en": "3D worlds"
+   },
+   "title": {
+    "he": "תמונה אחת, עולם שלם: המעבדה של פיי-פיי לי חושפת את Martel",
+    "en": "One image, a whole world: Fei-Fei Li's lab unveils Martel"
+   },
+   "summary": {
+    "he": "World Labs הציגה מודל שהופך תמונה אחת לעולם תלת-ממדי שאפשר לערוך: להזיז, להעתיק ולסובב חפצים בזמן אמת. כל בלוק של 10 מטרים נבנה בכדקה, והמודל רץ על שלושה טרנספורמרים של 14 מיליארד פרמטרים",
+    "en": "World Labs showed a model that turns a single image into an editable 3D world, where objects can be moved, copied and rotated in real time. Each 10-meter block takes about a minute, built on three 14B-parameter diffusion transformers."
+   },
+   "big": {
+    "value": "‎1 min",
+    "label": {
+     "he": "לכל בלוק של 10 מטרים",
+     "en": "per 10-meter block"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/world-labs-martel-editable-3d-worlds"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "ביטחון",
+    "en": "Defense"
+   },
+   "title": {
+    "he": "לראשונה: טייס AI ירה טיל מכטב\"ם של חיל האוויר האמריקאי",
+    "en": "A first: an AI pilot fires a missile from a US Air Force drone"
+   },
+   "summary": {
+    "he": "כטב\"ם Fury עם התוכנה Hivemind של Shield AI ירה טיל AIM-120 על מטרה חיה בניסוי בפלורידה. ראש מטה חיל האוויר, שטס במטוס F-15EX, אישר את הירי, והתוכנה תכננה, טסה ושיגרה לבד. חיל האוויר מתכנן לקנות 500 כטב\"מים כאלה עד 2032",
+    "en": "A Fury drone running Shield AI's Hivemind fired an AIM-120 at a live target in a Florida test. The Air Force chief of staff, flying an F-15EX, authorized the shot; the software planned, flew and launched on its own. The Air Force plans to buy 500 such drones by 2032."
+   },
+   "big": {
+    "value": "500",
+    "label": {
+     "he": "כטב\"מים כאלה עד 2032",
+     "en": "such drones by 2032"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Shield AI",
+      "en": "Shield AI"
+     },
+     "url": "https://shield.ai/shields-hivemind-fires-first-missile-from-an-air-force-collaborative-combat-aircraft/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/shield-hivemind-air-force-fury-missile-test"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "green",
+   "title": {
+    "he": "Claude בונה בתלת-ממד",
+    "en": "Claude 3D Builds"
+   },
+   "text": {
+    "he": "מתיאור או סקיצה לקובץ להדפסה, בבטא למנויים.",
+    "en": "From a sketch to a printable file, in beta for subscribers."
+   },
+   "url": "https://ai.info/news/anthropic-claude-3d-builds-beta-paid-subscribers"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "10 מיליון טוקנים בקוד פתוח",
+    "en": "10M tokens, open source"
+   },
+   "text": {
+    "he": "APUS משחררת את Reflex4 ברישיון Apache.",
+    "en": "APUS releases Reflex4 under Apache 2.0."
+   },
+   "url": "https://ai.info/news/apus-reflex4-10m-open-source-model"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "21,337 באגים תוקנו",
+    "en": "21,337 bugs fixed"
+   },
+   "text": {
+    "he": "מתחזקי קוד פתוח תיקנו בעיות שהסורק של אנתרופיק מצא.",
+    "en": "Maintainers fixed issues flagged by Anthropic's scanner."
+   },
+   "url": "https://ai.info/news/anthropic-oss-scanner-december-results"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "200 אלף Rubin",
+    "en": "200,000 Rubins"
+   },
+   "text": {
+    "he": "Epoch: כך מכרה Nvidia ברבעון הראשון של השבב.",
+    "en": "Epoch's estimate for Nvidia's debut quarter."
+   },
+   "url": "https://ai.info/news/epoch-ai-nvidia-rubin-gpu-sales-estimate"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "552 מיליארד על 12GB",
+    "en": "552B on a 12GB GPU"
+   },
+   "text": {
+    "he": "Magnitude מריצה מודל DeepSeek ענק על כרטיס ביתי.",
+    "en": "Magnitude runs a giant DeepSeek model on a home GPU."
+   },
+   "url": "https://ai.info/news/magnitude-deepseek-552b-12gb-gpu-ssd-streaming"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "רובוטקסי בברלין",
+    "en": "Robotaxis in Berlin"
+   },
+   "text": {
+    "he": "Pony.ai ו-Verne יפעלו דרך Uber.",
+    "en": "Pony.ai and Verne plan rides via Uber."
+   },
+   "url": "https://ai.info/news/pony-ai-verne-uber-berlin-autonomous-rides"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "AI והקלפי",
+    "en": "AI and the ballot"
+   },
+   "text": {
+    "he": "חצי ממשתמשי ה-AI בסקר: זה כנראה שינה את ההצבעה שלנו.",
+    "en": "Half of AI-using voters say it likely changed their vote."
+   },
+   "url": "https://ai.info/news/epoch-ai-survey-2026-midterm-voting"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Mujin גייסה 168 מיליון",
+    "en": "Mujin raises $168M"
+   },
+   "text": {
+    "he": "AI לרובוטים במפעלים.",
+    "en": "AI for factory robots."
+   },
+   "url": "https://ai.info/news/mujin-168-million-series-d-extension-factory-ai"
+  }
+ ],
+ "hot": [
+  {
+   "he": "Ivanti: כל הסיסמאות ששיתפתם \"צריך להחשיב כפרוצות\"",
+   "en": "Ivanti: shared credentials \"should be considered compromised\"",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+  },
+  {
+   "he": "אנתרופיק בשיא: 157.05 דולר",
+   "en": "Anthropic at a record: $157.05",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+  },
+  {
+   "he": "Claude 3D Builds נפתח לכל המנויים",
+   "en": "Claude 3D Builds opens to subscribers",
+   "url": "https://claude.com/resources/articles/claude-3d-builds"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "יאספר דקונינק",
+    "en": "Jasper Dekoninck"
+   },
+   "role": {
+    "he": "חוקר, ETH ציריך",
+    "en": "Researcher, ETH Zurich"
+   },
+   "text": {
+    "he": "Opus 5.6 סירב לחצי משאלות MathArena, ורוב הסירובים \"לא מוצדקים\"",
+    "en": "Opus 5.6 refused half of MathArena, many refusals unwarranted"
+   },
+   "url": "https://ai.info/news/claude-5-6-math-refusals-researcher-backlash"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "ריאן ויליאמס",
+    "en": "Ryan Williams"
+   },
+   "role": {
+    "he": "פרופסור, MIT",
+    "en": "MIT professor"
+   },
+   "text": {
+    "he": "אף שאלה מהעבודה שלו לא עברה ב-Opus 5.6, ביותר מ-20 שיחות",
+    "en": "None of his research questions got through Opus 5.6 in 20+ chats"
+   },
+   "url": "https://ai.info/news/claude-5-6-math-refusals-researcher-backlash"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "דניאל ליט",
+    "en": "Daniel Litt"
+   },
+   "role": {
+    "he": "מתמטיקאי, טורונטו",
+    "en": "Mathematician, Toronto"
+   },
+   "text": {
+    "he": "חזר ל-Opus 5.5 אחרי ששאלה בגאומטריה נחסמה",
+    "en": "Went back to Opus 5.5 after a geometry question was blocked"
+   },
+   "url": "https://ai.info/news/claude-5-6-math-refusals-researcher-backlash"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "סם אלטמן",
+    "en": "Sam Altman"
+   },
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "text": {
+    "he": "\"זה רגע דחוף עבור ה-AI\": מבקש סוכנות פדרלית שתגביל את המודלים",
+    "en": "\"This is an urgent moment for AI\": calls for a federal agency to cap models"
+   },
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "דן אייבס",
+    "en": "Dan Ives"
+   },
+   "role": {
+    "he": "אנליסט, Yorkville Ives",
+    "en": "Analyst, Yorkville Ives"
+   },
+   "text": {
+    "he": "מעלה את מחיר היעד לאנתרופיק ל-200 דולר",
+    "en": "Raises his Anthropic target to $200"
+   },
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "חוק השבבים \"עלול להפיל את המניות האלה בצורה משמעותית\"",
+    "en": "The chip act \"could drive these stocks down very substantially\""
+   },
+   "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"
+  },
+  {
+   "time": "2026-12-21",
+   "who": {
+    "he": "בוריס צ'רני",
+    "en": "Boris Cherny"
+   },
+   "role": {
+    "he": "יוצר Claude Code",
+    "en": "Claude Code creator"
+   },
+   "text": {
+    "he": "\"אנחנו נכנסים לסינגולריות של התוכנה\"",
+    "en": "\"We are entering the software singularity\""
+   },
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-24",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.83,
+    "chg": 1.02,
+    "pct": 0.72
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 157.05,
+    "chg": 4.14,
+    "pct": 2.71
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 736.89,
+    "chg": 6.67,
+    "pct": 0.91
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 289.2,
+    "chg": 3.7,
+    "pct": 1.3
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 466.63,
+    "chg": 6.42,
+    "pct": 1.4
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+   },
+   {
+    "label": "Motley Fool (market)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-24"
+  }
+ ]
+}
