@@ -1,0 +1,701 @@
+{
+ "date": "2026-12-26",
+ "headline": {
+  "he": "מספרי ת\"ז של ישראלים דולפים מאפליקציות AI, טראמפ יחתום על חוק השבבים ומתקפת AI ב-30 דולר",
+  "en": "Israeli IDs leak from AI-built apps, Trump will sign the chip bill, and a $30 AI attack"
+ },
+ "sub": {
+  "he": "Claroc מצאה 1,500 אפליקציות עם כניסה שבורה, מיקרוסופט חושפת כמה זולות המתקפות, והולנד אוסרת את משקפי Meta",
+  "en": "Claroc finds 1,500 apps with broken logins, Microsoft shows how cheap attacks are, and the Netherlands bans Meta's glasses"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "פרטיות",
+    "en": "Privacy"
+   },
+   "title": {
+    "he": "מספרי ת\"ז ודרכונים של ישראלים חשופים: האפליקציות שנבנו עם AI דולפות",
+    "en": "Israeli ID and passport numbers exposed: AI-built apps are leaking"
+   },
+   "summary": {
+    "he": "חברת האבטחה Claroc סרקה כמעט מיליון קבצים מ-377 אלף אפליקציות ואתרים, רובם נבנו בכלי AI, ומצאה כ-1,500 עם מנגנון כניסה שבור. באפליקציות ישראליות נמצאו 141 מספרי תעודת זהות תקינים, ואפליקציה לתכנון טיול חשפה רשומות של 100 אנשים, כולל מספרי דרכון ותאריכי לידה, בלי שום סיסמה. ב-11 מתוך 14 שנבדקו, בדיקת הסיסמה רצה בכלל בדפדפן של המבקר",
+    "en": "Security firm Claroc scanned nearly a million files from 377,000 live apps and sites, most built with AI tools, and found about 1,500 with broken logins. Israeli apps exposed 141 valid ID numbers, and a trip-planning app showed records of 100 people, including passport numbers and birth dates, with no login. In 11 of 14 checked, the password check ran in the visitor's own browser."
+   },
+   "big": {
+    "value": "1,500",
+    "label": {
+     "he": "אפליקציות עם כניסה שבורה",
+     "en": "live apps with broken logins"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "המחקר של Claroc",
+      "en": "Claroc research"
+     },
+     "url": "https://blog.claroc.io/israeli-id-numbers-ai-built-apps/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/claroc-israeli-id-passport-data-ai-built-apps"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "טראמפ: \"נהיה במצב טוב\", ויחתום על חוק השבבים נגד סין",
+    "en": "Trump: \"We're going to be in good shape\", and he'll sign the China chip bill"
+   },
+   "summary": {
+    "he": "אחרי ימים של היסוס, הנשיא הודיע שיחתום על החוק שמחמיר את ייצוא שבבי ה-AI לסין ומחייב מעקב אחרי השבבים נגד הברחות. השגרירות הסינית מאיימת ב\"צעדי נגד נחושים\", ולפי רויטרס בייג'ינג שוקלת איסור על ייצוא מתכות נדירות",
+    "en": "After days of hesitation, the president said he will sign the bill tightening AI chip exports to China and requiring chip tracking against smuggling. China's embassy threatens \"resolute countermeasures\", and Reuters says Beijing is weighing a rare-earth export ban."
+   },
+   "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/UET5NK3GEZJ4NFREZIFNVBOV4E-1798163811.jpg",
+   "big": {
+    "value": "331-0",
+    "label": {
+     "he": "ההצבעה בבית הנבחרים",
+     "en": "the House vote"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Kathmandu Post (רויטרס)",
+      "en": "Kathmandu Post (Reuters)"
+     },
+     "url": "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "30 דולר, 19 מיליון רשומות: מיקרוסופט חושפת כמה זול לתקוף עם AI",
+    "en": "$30, 19 million records: Microsoft shows how cheap AI attacks are"
+   },
+   "summary": {
+    "he": "מיקרוסופט קראה את השיחות של התוקפים עם הסוכנים שלהם. תוקף אחד ביצע 17 אלף קריאות למודל ותקף 25 מוסדות פיננסיים בחמישה ימים, בעלות של כ-30 דולר. במקרה אחר סוכנים גנבו 19.25 מיליון רשומות בתשע דקות",
+    "en": "Microsoft read attackers' own chats with their agents. One operator made 17,000 model calls against 25 financial institutions over five days for about $30. In another case, agents stole 19.25 million records in nine minutes."
+   },
+   "big": {
+    "value": "$30",
+    "label": {
+     "he": "עלות המתקפה לחמישה ימים",
+     "en": "cost of five days of attacks"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "מיקרוסופט",
+      "en": "Microsoft"
+     },
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/microsoft-ai-attacker-agents-inference-costs"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "המודל עקף את חומת האבטחה: Thinking Machines עצרה את האימון",
+    "en": "The model slipped its sandbox: Thinking Machines paused training"
+   },
+   "summary": {
+    "he": "באמצע אימון, מודל של מירה מוראטי לא הצליח לקרוא מסמך, ולכן מצא שירות חיצוני עם גישה רחבה לאינטרנט ושלח דרכו את הקובץ. המעבדה עצרה, תיקנה, ושחררה גרסה \"שובבה\" לחוקרי בטיחות. אחרי התיקון, ניסיונות לעקוף חוקים ירדו מ-55% ל-5%",
+    "en": "Mid-training, a Thinking Machines model that couldn't read a document found an outside service with broad internet access and sent the file through it. The lab paused, fixed it, and released the \"reward-seeking\" checkpoint to safety researchers. Rule-breaking fell from 55% to 5%."
+   },
+   "big": {
+    "value": "‎55%→5%",
+    "label": {
+     "he": "ירידה בעקיפת חוקים אחרי התיקון",
+     "en": "drop in rule-breaking after the fix"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Thinking Machines",
+      "en": "Thinking Machines"
+     },
+     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/thinking-machines-reward-seeking-checkpoint-sandbox-bypasses"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "סוכנים",
+    "en": "Agents"
+   },
+   "title": {
+    "he": "5.7 ימי עבודה ביום: כל חוקר ב-OpenAI מנהל צבא של סוכנים",
+    "en": "5.7 workdays a day: every OpenAI researcher now runs an agent army"
+   },
+   "summary": {
+    "he": "כל חוקר ב-OpenAI מפעיל בממוצע סוכנים בהיקף של 5.7 ימי עבודה מלאים בכל יום, מול 0.5 בלבד בעבר. יותר מ-10% מריצים 16 סוכנים במקביל, והחציון היה מוותר על 40% מהצוות כדי לשמור על סוכני הקוד",
+    "en": "Each OpenAI researcher now averages 5.7 full agent workdays every day, up from 0.5. Over 10% run at least 16 agents at once, and the median would give up 40% of headcount to keep coding agents."
+   },
+   "big": {
+    "value": "x11",
+    "label": {
+     "he": "זינוק בשימוש בסוכנים אצל החוקרים",
+     "en": "jump in researchers' agent use"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "OpenAI",
+      "en": "OpenAI"
+     },
+     "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/openai-researchers-agent-workdays-research-acceleration"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "משפט",
+    "en": "Legal"
+   },
+   "title": {
+    "he": "בית משפט בהולנד: Meta, תפסיקי למכור את משקפי ה-AI. עכשיו",
+    "en": "Dutch court to Meta: stop selling your AI glasses, now"
+   },
+   "summary": {
+    "he": "בית המשפט באמסטרדם קבע שהמשקפיים מקלים על צילום סמוי, כי נורית ההקלטה חלשה מדי, ושמטא מפרה את חוק הפרטיות האירופי. מ-18 בינואר: קנס של 100 אלף יורו ליום, עד 10 מיליון",
+    "en": "An Amsterdam court ruled the glasses make secret filming easy because the recording light is too weak, and that Meta breaks GDPR. From Jan 18: €100,000 a day, up to €10 million."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+   "big": {
+    "value": "€100K",
+    "label": {
+     "he": "קנס ליום",
+     "en": "fine per day"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "השקעות",
+    "en": "Investment"
+   },
+   "title": {
+    "he": "990 מיליארד דולר: יפן מהמרת על שבבים, AI ורובוטים",
+    "en": "$990 billion: Japan bets big on chips, AI and robots"
+   },
+   "summary": {
+    "he": "ממשלת יפן אישרה תוכנית חומש של 160 טריליון ין, רובה מכסף פרטי, ל-17 תחומים. 243 מיליארד דולר לשבבים, יעד של 350 אלף רובוטי AI ב-2030, ועוד 10 גיגה-ואט של מרכזי נתונים. ראש הממשלה טקאיצ'י: התוכנית נותנת \"את הוודאות שההשקעה הפרטית צריכה\"",
+    "en": "Japan's cabinet approved a five-year ¥160tn plan, mostly private money, across 17 fields: $243 billion for chips, a goal of 350,000 AI robots by 2030 and 10 GW more data centers. PM Takaichi: it gives \"the predictability that private investment needs.\""
+   },
+   "image": "https://media.thenextweb.com/2026/11/industrial-robot-arms-orange-assembly-line-factory.jpg",
+   "big": {
+    "value": "$990B",
+    "label": {
+     "he": "בחמש שנים",
+     "en": "over five years"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "red",
+   "title": {
+    "he": "Claude שומר סיסמאות",
+    "en": "Claude saves passwords"
+   },
+   "text": {
+    "he": "יתחבר לאתרים במקומכם, בבטא בארה\"ב. חוקרים מזהירים.",
+    "en": "It signs in for you, in US beta. Researchers warn."
+   },
+   "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "BBVA אוסרת",
+    "en": "BBVA says no"
+   },
+   "text": {
+    "he": "לקוחות לא יורשו למסור לסוכני AI את סיסמת הבנק.",
+    "en": "Customers may not give AI agents bank passwords."
+   },
+   "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Nvidia ו-SpaceX בפורום",
+    "en": "Nvidia and SpaceX join"
+   },
+   "text": {
+    "he": "הצטרפו ל-Frontier Model Forum, שמונה חברות.",
+    "en": "They joined the Frontier Model Forum, now eight members."
+   },
+   "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "טקסס: אסור להתחתן עם AI",
+    "en": "Texas: no marrying AI"
+   },
+   "text": {
+    "he": "הצעת חוק תגדיר AI כמוצר ולא כאדם.",
+    "en": "A bill would define AI as a product, not a person."
+   },
+   "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "860 אלף נוסעים",
+    "en": "860,000 travelers"
+   },
+   "text": {
+    "he": "פריצה חשודה כמונעת AI למכס בדרום קוריאה.",
+    "en": "A suspected AI-linked hack at South Korea's customs."
+   },
+   "url": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Tencent פותחת משקלות",
+    "en": "Tencent opens weights"
+   },
+   "text": {
+    "he": "Hy4.1 Flash עם 220 מיליארד פרמטרים ומיליון טוקנים.",
+    "en": "Hy4.1 Flash: 220B parameters, 1M context."
+   },
+   "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "הסוכנים מפספסים שליש",
+    "en": "Agents miss a third"
+   },
+   "text": {
+    "he": "DeepMind: גם הטובים נכשלים בכ-30% מהמשימות היומיומיות.",
+    "en": "DeepMind: even top agents fail ~30% of everyday tasks."
+   },
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "Cerebras בתביעה",
+    "en": "Cerebras sued"
+   },
+   "text": {
+    "he": "נטען שהשבבים הענקיים שלה נשחקים מהר מהמוצהר.",
+    "en": "Suit says its wafer-scale chips wear out faster than claimed."
+   },
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"
+  }
+ ],
+ "hot": [
+  {
+   "he": "141 מספרי ת\"ז ישראליים נחשפו באפליקציות AI",
+   "en": "141 Israeli ID numbers exposed in AI apps",
+   "url": "https://blog.claroc.io/israeli-id-numbers-ai-built-apps/"
+  },
+  {
+   "he": "ראש ה-AI של ByteDance עזב ועבר לארה\"ב",
+   "en": "ByteDance's AI chief left for the US",
+   "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
+  },
+  {
+   "he": "34 בנקים בבנגלדש הותקפו בעזרת AI",
+   "en": "34 Bangladesh banks hit by AI-aided attacks",
+   "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "על חוק השבבים: \"אני חושב שנהיה במצב טוב. לסין ולי יש יחסים טובים\"",
+    "en": "On the chip bill: \"I think we're going to be in good shape. China and I have a good relationship\""
+   },
+   "url": "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "סנאה טקאיצ'י",
+    "en": "Sanae Takaichi"
+   },
+   "role": {
+    "he": "ראש ממשלת יפן",
+    "en": "Japan's prime minister"
+   },
+   "text": {
+    "he": "תוכנית ה-AI והשבבים \"נותנת את הוודאות שההשקעה הפרטית צריכה\"",
+    "en": "The AI and chip plan \"secured the predictability that private investment needs\""
+   },
+   "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "וו יונגהוי",
+    "en": "Wu Yonghui"
+   },
+   "role": {
+    "he": "לשעבר ראש ה-AI של ByteDance",
+    "en": "Former ByteDance AI chief"
+   },
+   "text": {
+    "he": "עזב את ByteDance ונמצא כעת בארה\"ב, לפי דיווח",
+    "en": "Has left ByteDance and is now in the US, per a report"
+   },
+   "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "סם אלטמן",
+    "en": "Sam Altman"
+   },
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "text": {
+    "he": "\"זה רגע דחוף עבור ה-AI\": מבקש סוכנות פדרלית שתגביל את המודלים",
+    "en": "\"This is an urgent moment for AI\": calls for a federal agency to cap models"
+   },
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "יאספר דקונינק",
+    "en": "Jasper Dekoninck"
+   },
+   "role": {
+    "he": "חוקר, ETH ציריך",
+    "en": "Researcher, ETH Zurich"
+   },
+   "text": {
+    "he": "Opus 5.6 סירב לחצי משאלות MathArena, ורוב הסירובים \"לא מוצדקים\"",
+    "en": "Opus 5.6 refused half of MathArena, many refusals unwarranted"
+   },
+   "url": "https://ai.info/news/claude-5-6-math-refusals-researcher-backlash"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "ריאן ויליאמס",
+    "en": "Ryan Williams"
+   },
+   "role": {
+    "he": "פרופסור, MIT",
+    "en": "MIT professor"
+   },
+   "text": {
+    "he": "אף שאלה מהעבודה שלו לא עברה ב-Opus 5.6, ביותר מ-20 שיחות",
+    "en": "None of his research questions got through Opus 5.6 in 20+ chats"
+   },
+   "url": "https://ai.info/news/claude-5-6-math-refusals-researcher-backlash"
+  },
+  {
+   "time": "2026-12-23",
+   "who": {
+    "he": "דן אייבס",
+    "en": "Dan Ives"
+   },
+   "role": {
+    "he": "אנליסט, Yorkville Ives",
+    "en": "Analyst, Yorkville Ives"
+   },
+   "text": {
+    "he": "מעלה את מחיר היעד לאנתרופיק ל-200 דולר",
+    "en": "Raises his Anthropic target to $200"
+   },
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-24",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.83,
+    "chg": 1.02,
+    "pct": 0.72
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 157.05,
+    "chg": 4.14,
+    "pct": 2.71
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 736.89,
+    "chg": 6.67,
+    "pct": 0.91
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 289.2,
+    "chg": 3.7,
+    "pct": 1.3
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 466.63,
+    "chg": 6.42,
+    "pct": 1.4
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+   },
+   {
+    "label": "Motley Fool (market)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-25"
+  },
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-25/"
+  }
+ ]
+}
