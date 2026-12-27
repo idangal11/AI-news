@@ -1,0 +1,705 @@
+{
+ "date": "2026-12-27",
+ "headline": {
+  "he": "Claude מצא ניסוי גרעיני בתמונה מאפולו 8, סאקס נגד METR והאפיפיור מזהיר מ-AI",
+  "en": "Claude finds a nuclear test in an Apollo 8 photo, Sacks vs METR, and the pope warns on AI"
+ },
+ "sub": {
+  "he": "תמונה מ-1968 הסתירה פיצוץ גרעיני סיני, Nvidia הפכה קוד לסרט, ו-ChatGPT מקבל קול",
+  "en": "A 1968 photo hid a Chinese nuclear blast, Nvidia turns code into film, and ChatGPT gets sound"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "גילוי",
+    "en": "Discovery"
+   },
+   "title": {
+    "he": "\"עבר בלי שאיש שם לב 58 שנה\": Claude מצא ניסוי גרעיני סיני בתמונה מאפולו 8",
+    "en": "\"Unnoticed for 58 years\": Claude spots a Chinese nuclear test in an Apollo 8 photo"
+   },
+   "summary": {
+    "he": "חוקר באנתרופיק ביקש מ-Opus 5.6 לבחון תמונות של כדור הארץ שצילמו אסטרונאוטים של אפולו 8 ב-27 בדצמבר 1968. המודל זיהה סימן חשוד מעל Lop Nur, בדיוק ביום שבו סין פוצצה שם פצצת מימן של שלוש מגה-טון. מומחה גרעין מעריך שהתמונה צולמה שניות ספורות אחרי הפיצוץ",
+    "en": "An Anthropic researcher asked Opus 5.6 to study Earth photos taken by Apollo 8 astronauts on December 27, 1968. The model spotted a likely mark above Lop Nur, the exact day China set off a three-megaton hydrogen bomb there. A nuclear expert estimates the photo came seconds after the blast."
+   },
+   "image": "https://media.thenextweb.com/2026/12/earth-half-lit-apollo-8-december-1968-nasa.jpg",
+   "big": {
+    "value": "58",
+    "label": {
+     "he": "שנים שאיש לא הבחין",
+     "en": "years nobody noticed"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "הפוסט של רג'קומאר",
+      "en": "Rajkumar's post"
+     },
+     "url": "https://x.com/nitarshan/status/2135440252584055211"
+    },
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "דייוויד סאקס נגד METR: \"המחקר היה על אנתרופיק, לא על כל התעשייה\"",
+    "en": "David Sacks vs METR: \"The study was of Anthropic, not 'the industry'\""
+   },
+   "summary": {
+    "he": "אחרי שהחוקרת אג'יה קוטרה מ-METR כתבה ש\"תעשיית ה-AI מייצרת סיכון מהר יותר משאפשר להעריך אותו\", צאר ה-AI לשעבר של טראמפ תקף: זו \"התחמקות מאחריות\", ו-METR צריכה לדרוש מאנתרופיק להאט. ברקע: הבודקים של אנתרופיק לא סימנו אף אחת מ-861 מתקפות מבוימות של סוכנים",
+    "en": "After METR's Ajeya Cotra wrote that \"the AI industry is producing risk faster than we can assess it\", Trump's former AI czar hit back: a \"deflection of responsibility\", and METR should tell Anthropic to slow down. Background: Anthropic's reviewers flagged none of 861 staged agent attacks."
+   },
+   "big": {
+    "value": "0/861",
+    "label": {
+     "he": "מתקפות מבוימות שסומנו",
+     "en": "staged attacks flagged"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "וידאו",
+    "en": "Video"
+   },
+   "title": {
+    "he": "515 סוכנים, 33 שעות, 4,500 דולר: Nvidia הפכה קוד לסרט מרוצים",
+    "en": "515 agents, 33 hours, $4,500: Nvidia turns code into a rally film"
+   },
+   "summary": {
+    "he": "Nvidia שחררה בקוד פתוח סוכן שבונה סצנות תלת-ממד ב-Blender רק מכתיבת קוד, וכל דבר בהן אפשר לערוך. סרט ההדגמה של מרוץ ראלי דרש 6.28 מיליארד טוקנים. כלי חדש חוסך 69% מהטוקנים",
+    "en": "Nvidia open-sourced an agent that builds fully editable 3D Blender scenes just by writing code. The rally-racing demo used 6.28 billion tokens, and a new skill cuts token use by 69%."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+   "video": {
+    "type": "mp4",
+    "src": "https://the-decoder.com/wp-content/uploads/2026/12/Nanolize-Video-2.mp4"
+   },
+   "big": {
+    "value": "515",
+    "label": {
+     "he": "סוכנים לסרט אחד",
+     "en": "agents for one film"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+    },
+    {
+     "label": {
+      "he": "צפו בסרטון",
+      "en": "Watch the video"
+     },
+     "url": "https://the-decoder.com/wp-content/uploads/2026/12/Nanolize-Video-2.mp4",
+     "video": true
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/nvidia-nano-code2video-editable-3d-films"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "חברה",
+    "en": "Society"
+   },
+   "title": {
+    "he": "האפיפיור בנאום חג המולד: אל תשעבדו את חיי האדם לכוח ולכסף",
+    "en": "The pope's Christmas warning: don't subjugate human life to power and money"
+   },
+   "summary": {
+    "he": "האפיפיור ליאו ה-14 הקדיש חלק מדרשת חג המולד לסכנות ה-AI, וקרא לחשוב מחדש מה זה להיות אדם. הוא מתח ביקורת על \"הנטייה לשעבד את חיי האדם לאינטרסים כלכליים ולרדיפת כוח\". גם המלך צ'ארלס קרא בנאומו לחמלה על פני טכנולוגיה",
+    "en": "Pope Leo XIV devoted part of his Christmas homily to AI's risks, urging people to rethink what it means to be human. He criticized \"the tendency to subjugate human life to economic interests and the pursuit of power.\" King Charles also urged compassion over technology."
+   },
+   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/05/Pope-Leo-XIV-signing-his-first-encyclical-.jpg?resize=1200%2C630&ssl=1",
+   "big": {
+    "value": "XIV",
+    "label": {
+     "he": "האפיפיור ליאו נגד ה-AI",
+     "en": "Pope Leo on AI"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Digital Trends",
+      "en": "Digital Trends"
+     },
+     "url": "https://www.digitaltrends.com/computing/pope-leo-ai-warning-in-christmas-speech/"
+    },
+    {
+     "label": {
+      "he": "Mashable",
+      "en": "Mashable"
+     },
+     "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "מוצרים",
+    "en": "Products"
+   },
+   "title": {
+    "he": "ChatGPT מקבל קול: אפקטים, מוזיקה ודיבור, אבל בלי שירים",
+    "en": "ChatGPT gets sound: effects, music and speech, but no songs"
+   },
+   "summary": {
+    "he": "מנויים בתשלום יכולים ליצור ב-ChatGPT וב-Codex אפקטים, אווירה, מוזיקה אינסטרומנטלית ודיבור. אין שירים, אין שירה ואין שיבוט קולות, וכל קטע מקבל סימן מים בלתי נשמע",
+    "en": "Paid users can create sound effects, ambience, instrumental music and speech in ChatGPT and Codex. No songs, singing or voice cloning, and every clip gets an inaudible watermark."
+   },
+   "big": {
+    "value": "96%+",
+    "label": {
+     "he": "חסימה של תוכן פוגעני במבחנים",
+     "en": "harmful-content block rate in tests"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "OpenAI",
+      "en": "OpenAI"
+     },
+     "url": "https://deploymentsafety.openai.com/sound/safety-and-policy-evaluations"
+    },
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "זכויות",
+    "en": "Rights"
+   },
+   "title": {
+    "he": "11,857 מול 96: ענקית פודקאסטים סינית חוסמת את Claude",
+    "en": "11,857 vs 96: a Chinese podcast giant blocks Claude"
+   },
+   "summary": {
+    "he": "WavPub ספרה 11,857 בקשות של הסורקים של אנתרופיק להורדת אודיו בשנה, מול 96 בלבד של משתמשי Claude, וחסמה את הגישה. \"פתיחות צריכה להיבנות על רצון טוב, כבוד והדדיות\", כתבה",
+    "en": "WavPub counted 11,857 requests from Anthropic's crawlers for its audio in a year vs just 96 from Claude users, and cut off access. \"Openness should be built on goodwill, respect, and reciprocity,\" it wrote."
+   },
+   "image": "https://media.thenextweb.com/2026/10/anthropic-logo-smartphone-laptop-purple.jpg",
+   "big": {
+    "value": "11,857",
+    "label": {
+     "he": "בקשות של הסורקים של אנתרופיק",
+     "en": "requests from Anthropic's crawlers"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "רגולציה",
+    "en": "Regulation"
+   },
+   "title": {
+    "he": "ניו יורק נגד מרכזי הנתונים: אנרגיה ירוקה, תשלום לקהילה והקפאה",
+    "en": "New York takes on data centers: green power, community payments and a freeze"
+   },
+   "summary": {
+    "he": "מרכזי נתונים גדולים יצטרכו לעמוד ביעדי אנרגיה מתחדשת, יאבדו הטבות מס מ-20 מגה-ואט ומעלה, וישלמו לפחות מיליון דולר לכל מגה-ואט לקרן קהילתית. ההקפאה על היתרים חדשים הוארכה",
+    "en": "Large data centers must meet renewable targets, lose sales-tax breaks at 20 MW and up, and pay at least $1 million per MW into community funds. The permit freeze was extended."
+   },
+   "big": {
+    "value": "$1M",
+    "label": {
+     "he": "לכל מגה-ואט, לקרן קהילתית",
+     "en": "per MW to community funds"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/new-york-data-center-rules-moratorium-community-funds"
+    },
+    {
+     "label": {
+      "he": "Unite AI",
+      "en": "Unite AI"
+     },
+     "url": "https://www.unite.ai/hochul-signs-law-requiring-hyperscale-data-center-community-payments/"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "red",
+   "title": {
+    "he": "PaperCut תחת מתקפה",
+    "en": "PaperCut under attack"
+   },
+   "text": {
+    "he": "פרצות שנבנו עם AI בשרתי הדפסה; תיקון ב-29 בדצמבר.",
+    "en": "AI-built exploits hit print servers; fix due Dec 29."
+   },
+   "url": "https://ai.info/news/papercut-ai-generated-attacks-security-update"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "אמזון מכניסה בוטים",
+    "en": "Amazon lets bots in"
+   },
+   "text": {
+    "he": "עוזרי AI יכולים לקנות באמזון, אבל לא לסיים רכישה.",
+    "en": "AI assistants can shop on Amazon but not check out."
+   },
+   "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "שופט: די לעתירות AI",
+    "en": "Judge: enough AI filings"
+   },
+   "text": {
+    "he": "בריטניה מפרסמת מדריך עם פרומפטים לתובעים.",
+    "en": "UK tribunal publishes a guide with AI prompts."
+   },
+   "url": "https://thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "נטפליקס מחקה סצנת AI",
+    "en": "Netflix cuts an AI scene"
+   },
+   "text": {
+    "he": "בסרט של דייוויד פינצ'ר, אחרי לעג ברשת.",
+    "en": "In a David Fincher film, after online mockery."
+   },
+   "url": "https://www.digitaltrends.com/computing/netflix-removed-ai-glitches-in-david-fincher-movie/"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "הקוד הפתוח לוושינגטון",
+    "en": "Open source goes to DC"
+   },
+   "text": {
+    "he": "Hugging Face ו-Mozilla נגד בדיקת זהות בהורדת מודלים.",
+    "en": "Hugging Face and Mozilla fight ID checks for downloads."
+   },
+   "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "ענן ה-AI בסין +123%",
+    "en": "China AI cloud +123%"
+   },
+   "text": {
+    "he": "IDC: צמיחה במחצית הראשונה של 2026.",
+    "en": "IDC: growth in the first half of 2026."
+   },
+   "url": "https://ai.info/news/china-ai-cloud-market-first-half-2026-idc"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "דלת אחורית ב-Qwen",
+    "en": "A backdoor in Qwen"
+   },
+   "text": {
+    "he": "חוקרים שתלו קריאת רשת נסתרת במודל פתוח.",
+    "en": "Researchers planted a hidden network call in an open model."
+   },
+   "url": "https://ai.info/news/quesma-open-weight-model-backdoor-one-day"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "מדבבים נגד AI",
+    "en": "Dubbers vs AI"
+   },
+   "text": {
+    "he": "שחקני דיבוב בגרמניה חוששים מחוזה שיחליף אותם.",
+    "en": "German voice actors fear a contract will replace them."
+   },
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo"
+  }
+ ],
+ "hot": [
+  {
+   "he": "האפיפיור ליאו ה-14 הזהיר מ-AI בדרשת חג המולד",
+   "en": "Pope Leo XIV warned about AI in his Christmas homily",
+   "url": "https://www.digitaltrends.com/computing/pope-leo-ai-warning-in-christmas-speech/"
+  },
+  {
+   "he": "ג'ק קלארק: 2027 תרגיש מהירה פי 10",
+   "en": "Jack Clark: 2027 will feel 10 times faster",
+   "url": "https://trak.in/stories/anthropic-cofounder-warns-2027-ai-pace-10-times-faster/"
+  },
+  {
+   "he": "ענקית פודקאסטים סינית חסמה את Claude",
+   "en": "A Chinese podcast giant blocked Claude",
+   "url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-25",
+   "who": {
+    "he": "האפיפיור ליאו ה-14",
+    "en": "Pope Leo XIV"
+   },
+   "role": {
+    "he": "האפיפיור",
+    "en": "The pope"
+   },
+   "text": {
+    "he": "נגד \"הנטייה לשעבד את חיי האדם לאינטרסים כלכליים ולרדיפת כוח\"",
+    "en": "Against \"the tendency to subjugate human life to economic interests and the pursuit of power\""
+   },
+   "url": "https://www.digitaltrends.com/computing/pope-leo-ai-warning-in-christmas-speech/"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "דייוויד סאקס",
+    "en": "David Sacks"
+   },
+   "role": {
+    "he": "צאר ה-AI לשעבר של טראמפ",
+    "en": "Trump's former AI czar"
+   },
+   "text": {
+    "he": "\"המחקר היה על אנתרופיק, לא על 'התעשייה'\"",
+    "en": "\"The study was of Anthropic, not 'the industry'\""
+   },
+   "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "על חוק השבבים: \"אני חושב שנהיה במצב טוב\"",
+    "en": "On the chip bill: \"I think we're going to be in good shape\""
+   },
+   "url": "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "סנאה טקאיצ'י",
+    "en": "Sanae Takaichi"
+   },
+   "role": {
+    "he": "ראש ממשלת יפן",
+    "en": "Japan's prime minister"
+   },
+   "text": {
+    "he": "תוכנית ה-AI והשבבים \"נותנת את הוודאות שההשקעה הפרטית צריכה\"",
+    "en": "The plan \"secured the predictability that private investment needs\""
+   },
+   "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "אג'יה קוטרה",
+    "en": "Ajeya Cotra"
+   },
+   "role": {
+    "he": "חוקרת, METR",
+    "en": "Researcher, METR"
+   },
+   "text": {
+    "he": "\"תעשיית ה-AI מייצרת סיכון מהר יותר משאנחנו מספיקים להעריך אותו\"",
+    "en": "\"The AI industry is producing risk faster than we can assess it\""
+   },
+   "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "ניטרשן רג'קומאר",
+    "en": "Nitarshan Rajkumar"
+   },
+   "role": {
+    "he": "חוקר, אנתרופיק",
+    "en": "Anthropic researcher"
+   },
+   "text": {
+    "he": "על הניסוי הגרעיני שמצא Claude: \"עבר בלי שאיש שם לב 58 שנה\"",
+    "en": "On the nuclear test Claude found: \"It went publicly unnoticed for 58 years\""
+   },
+   "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-24",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.83,
+    "chg": 1.02,
+    "pct": 0.72
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 157.05,
+    "chg": 4.14,
+    "pct": 2.71
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 736.89,
+    "chg": 6.67,
+    "pct": 0.91
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 289.2,
+    "chg": 3.7,
+    "pct": 1.3
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 466.63,
+    "chg": 6.42,
+    "pct": 1.4
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+   },
+   {
+    "label": "Motley Fool (market)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Sam Altman",
+   "role": {
+    "he": "מנכ\"ל OpenAI",
+    "en": "OpenAI CEO"
+   },
+   "outlet": "Bloomberg Government",
+   "date": "2026-12-16",
+   "title": {
+    "he": "אלטמן בוושינגטון: \"מגבלות משותפות ותקני בטיחות\" ל-AI",
+    "en": "Altman in Washington: \"common limits and safety standards\" for AI"
+   },
+   "url": "https://spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-",
+   "color": "green"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-26/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-26"
+  }
+ ]
+}
