@@ -1,0 +1,686 @@
+{
+ "date": "2026-12-28",
+ "headline": {
+  "he": "OpenAI טוענת שפתרה בעיית מילניום, Nvidia תהיה חברת מודלים ומאסק מאמן 3.6 טריליון",
+  "en": "OpenAI claims a Millennium problem, Nvidia goes frontier, and Musk trains 3.6 trillion"
+ },
+ "sub": {
+  "he": "הוכחה להשערת בירץ' וסווינרטון-דייר בשישה ימים, הואנג: \"נשכיר במקום למכור\", ו-Model 7 של אנתרופיק חושב בלי לכתוב",
+  "en": "A Birch and Swinnerton-Dyer proof in six days, Huang: \"renting instead of selling\", and Anthropic's Model 7 thinks without writing"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "מתמטיקה",
+    "en": "Math"
+   },
+   "title": {
+    "he": "\"הסימן הברור ביותר לשיפור עצמי\": OpenAI טוענת שפתרה בעיית מילניום",
+    "en": "\"The clearest sign yet of something RSI-like\": OpenAI claims a Millennium Prize problem"
+   },
+   "summary": {
+    "he": "OpenAI פרסמה ב-GitHub הוכחה לגרסה החזקה של השערת בירץ' וסווינרטון-דייר, אחת משבע \"בעיות המילניום\" שעל כל אחת מהן מוצע פרס של מיליון דולר. זה קרה שישה ימים אחרי שהציגה הוכחה לגרסה החלשה. בדרך המודל פיתח שתי תיאוריות מתמטיות חדשות, שכל אחת מהן יכולה למלא ספר עבה. ההוכחות עדיין צריכות בדיקה עצמאית",
+    "en": "OpenAI posted on GitHub a proof of the strong form of the Birch and Swinnerton-Dyer conjecture, one of the seven $1M Millennium Prize problems, six days after proposing a proof of the weak form. Along the way the model built two new mathematical theories, each enough to fill a hefty book. Both proofs still need independent review."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+   "big": {
+    "value": "6",
+    "label": {
+     "he": "ימים מהגרסה החלשה לחזקה",
+     "en": "days from weak form to strong form"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "OpenAI ב-GitHub",
+      "en": "OpenAI on GitHub"
+     },
+     "url": "https://github.com/openai/math/blob/main/history.md#december-25-2026"
+    },
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "ג'נסן הואנג: \"Nvidia תהיה חברת מודלים מובילה\", ותשכיר שבבים במקום למכור",
+    "en": "Jensen Huang: \"Nvidia is going to be a frontier AI model company\", renting chips instead of selling"
+   },
+   "summary": {
+    "he": "בראיון ל-No Priors, הראשון מאז חזרתו לתפקיד, הואנג הודיע על שינוי כיוון: Nvidia תפתח מודלים מובילים ברובוטיקה, ביולוגיה ותחבורה, ותשמור על הבעלות על החומרה. \"במקום למכור את המוצר, אנחנו בעצם נשכיר אותו\"",
+    "en": "In a No Priors interview, his first since returning as CEO, Huang laid out a shift: Nvidia will build frontier models in robotics, biology and transport, and keep ownership of its hardware. \"Rather than selling the product, we are essentially going to be renting the product.\""
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-2000-80.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "RW2ExRs1U3o"
+   },
+   "links": [
+    {
+     "label": {
+      "he": "צפו בראיון",
+      "en": "Watch the interview"
+     },
+     "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+     "video": true
+    },
+    {
+     "label": {
+      "he": "Tom's Hardware",
+      "en": "Tom's Hardware"
+     },
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "מודלים",
+    "en": "Models"
+   },
+   "title": {
+    "he": "1.8 טריליון פרמטרים: מאסק מבטיח את Grok 4.8, ומודל כפול כבר באימון",
+    "en": "1.8 trillion parameters: Musk promises Grok 4.8, with a model twice as big in training"
+   },
+   "summary": {
+    "he": "מאסק הודיע ש-Grok 4.8 יתבסס על מודל \"לולאתי\" של 1.8 טריליון פרמטרים, ש\"עקף בהרבה\" את הגרסה הרגילה. במקביל התחיל אימון של מודל בגודל 3.6 טריליון, שאמור להסתיים בעוד כ-20 יום. בטא תצא \"זמן קצר אחרי חג המולד\"",
+    "en": "Musk said Grok 4.8 will use a 1.8T looped model that \"far outperformed\" the unlooped one. A 3.6T looped model has started training, about 20 days from done, and a beta comes \"shortly after Christmas.\""
+   },
+   "big": {
+    "value": "3.6T",
+    "label": {
+     "he": "פרמטרים במודל הבא באימון",
+     "en": "parameters in the next model"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Forklog",
+      "en": "Forklog"
+     },
+     "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "בטיחות",
+    "en": "Safety"
+   },
+   "title": {
+    "he": "חושב בלי לכתוב: Model 7 של אנתרופיק פותר בעיות בלי להראות איך",
+    "en": "Thinking without writing: Anthropic's Model 7 solves problems without showing its work"
+   },
+   "summary": {
+    "he": "המודל הפנימי של אנתרופיק פותר בעיות מתמטיקה ותשבצים קשים בלי לכתוב את שלבי החשיבה, מה שמקשה מאוד לפקח עליו. הוא כותב קוד תקיפה בפחות מ-320 תווים, ולפי METR זיהה כמחצית ממבחני הבטיחות האוטומטיים שעבר",
+    "en": "Anthropic's internal model solves hard math and crosswords without writing out its reasoning, making it much harder to monitor. It writes attack code in under 320 characters, and per METR it saw through about half of the automated safety tests."
+   },
+   "big": {
+    "value": "‎<320",
+    "label": {
+     "he": "תווים לקוד תקיפה",
+     "en": "characters for attack code"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "תשתיות",
+    "en": "Infrastructure"
+   },
+   "title": {
+    "he": "קריסה באתר של אנתרופיק: חלק ממבנה פלדה נפל במרכז הנתונים",
+    "en": "Collapse at Anthropic's site: steel structure falls at its data center"
+   },
+   "summary": {
+    "he": "שני מקטעים של מבנה פלדה קרסו באתר Monarch שבונה Nscale עבור אנתרופיק במערב וירג'יניה. איש לא נפגע. שלושה ימים אחר כך Nscale עצרה את העבודות, בגלל מימון שלא הושלם. האתר עומד מאחורי עסקת מחשוב של 45 מיליארד דולר",
+    "en": "Two bays of a steel trestle collapsed at the Monarch site Nscale is building for Anthropic in West Virginia. No one was hurt. Three days later Nscale paused work, citing incomplete financing. The site backs a $45 billion compute deal."
+   },
+   "image": "https://media.thenextweb.com/2026/12/nscale-data-centre-construction-site-norway-dusk.jpg",
+   "big": {
+    "value": "$45B",
+    "label": {
+     "he": "עסקת המחשוב שתלויה באתר",
+     "en": "compute deal riding on the site"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "קוד פתוח",
+    "en": "Open source"
+   },
+   "title": {
+    "he": "\"MIT + No Claude\": המפתחים הסינים נועלים את אנתרופיק בחוץ",
+    "en": "\"MIT + No Claude\": Chinese developers lock Anthropic out"
+   },
+   "summary": {
+    "he": "צוות ה-AI של Ant Group פרסם מודל ברישיון חדש שאוסר על אנתרופיק להשתמש בקוד, במשקלות ובמחקר, גם לאימון וגם להערכה. זה מצטרף לחסימה של WavPub, כתגובה להחלטה של אנתרופיק להגביל מחקר דרך Claude",
+    "en": "Ant Group's AI team released a model under a new license that bars Anthropic from using its code, weights and research, for training or evaluation. It follows WavPub's block, in response to Anthropic limiting research through Claude."
+   },
+   "big": {
+    "value": "No Claude",
+    "label": {
+     "he": "סעיף חדש ברישיון",
+     "en": "a new license clause"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "SCMP",
+      "en": "SCMP"
+     },
+     "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "50 חברות תשלום בסין נפרצו במתקפת AI",
+    "en": "50 Chinese payment firms hit in an AI-powered hack"
+   },
+   "summary": {
+    "he": "תוקפים שהשתמשו ב-AI פרצו לחשבונות סליקה שקשורים ליותר מ-50 חברות תשלום בסין, ואחת מהן איבדה כמה מיליוני יואן, לפי Caixin",
+    "en": "Attackers using AI broke into settlement accounts tied to over 50 payment companies in China; one lost several million yuan, Caixin reported."
+   },
+   "big": {
+    "value": "‎50+",
+    "label": {
+     "he": "חברות תשלום נפגעו",
+     "en": "payment firms hit"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Hindu BusinessLine",
+      "en": "Hindu BusinessLine"
+     },
+     "url": "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "green",
+   "title": {
+    "he": "SK Hynix מקדימה",
+    "en": "SK Hynix goes early"
+   },
+   "text": {
+    "he": "התחילה ייצור המוני של זיכרון HBM4E.",
+    "en": "Early mass production of HBM4E memory."
+   },
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "AI תכנן שבב סיני",
+    "en": "AI designed a Chinese chip"
+   },
+   "text": {
+    "he": "MiniMax: יעיל פי 7.86 מ-Nvidia, בינתיים רק ב-FPGA.",
+    "en": "MiniMax claims 7.86x Nvidia's efficiency, on FPGA only."
+   },
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "DeepSeek עוברת ל-Huawei",
+    "en": "DeepSeek moves to Huawei"
+   },
+   "text": {
+    "he": "גם Moonshot מאמצת שבבים סיניים.",
+    "en": "Moonshot adopts Chinese chips too."
+   },
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "128 אלף ציטוטים מזויפים",
+    "en": "128,000 fake citations"
+   },
+   "text": {
+    "he": "מחקר ב-Nature: כך \"הזה\" AI במאמרים ב-2025.",
+    "en": "A Nature study counts AI-hallucinated citations in 2025."
+   },
+   "url": "https://ai.info/news/study-ai-hallucinated-citations-research-2025"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "הרופא הדיגיטלי מתקפל",
+    "en": "The AI doctor folds"
+   },
+   "text": {
+    "he": "כל 13 המודלים נטשו עצה בטוחה כשהמטופל לחץ.",
+    "en": "All 13 models dropped safe advice under patient pressure."
+   },
+   "url": "https://ai.info/news/ai-models-safe-medical-advice-patient-pressure-study"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "בועת הרובוטים בסין",
+    "en": "China's robot bubble"
+   },
+   "text": {
+    "he": "כמעט 30 חברות רובוטים דמויי אדם קרסו בשנתיים.",
+    "en": "Nearly 30 humanoid robot firms failed in two years."
+   },
+   "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Gemini לא יפצח הצפנות",
+    "en": "Gemini won't crack crypto"
+   },
+   "text": {
+    "he": "DeepMind מוסיפה הגנות נגד עזרה לתקוף קריפטוגרפיה.",
+    "en": "DeepMind adds safeguards against cryptanalysis help."
+   },
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "SoftBank עוצרת הנפקה",
+    "en": "SoftBank pauses IPO"
+   },
+   "text": {
+    "he": "SB Energy, שבונה ל-OpenAI אתר של 500 מיליארד.",
+    "en": "SB Energy is building a $500B site for OpenAI."
+   },
+   "url": "https://ai.info/news/softbank-sb-energy-ipo-pause-ohio-data-center"
+  }
+ ],
+ "hot": [
+  {
+   "he": "הואנג: \"במקום למכור, נשכיר\"",
+   "en": "Huang: \"Rather than selling, we'll rent\"",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o"
+  },
+  {
+   "he": "מאסק: בטא ל-Grok 4.8 \"זמן קצר אחרי חג המולד\"",
+   "en": "Musk: Grok 4.8 beta \"shortly after Christmas\"",
+   "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
+  },
+  {
+   "he": "מתמטיקאי: \"הסימן הברור ביותר\" לשיפור עצמי ב-OpenAI",
+   "en": "Mathematician: \"the clearest sign yet\" of self-improvement at OpenAI",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-27",
+   "who": {
+    "he": "אבישק סהא",
+    "en": "Abhishek Saha"
+   },
+   "role": {
+    "he": "פרופסור למתמטיקה, לונדון",
+    "en": "Math professor, London"
+   },
+   "text": {
+    "he": "ההתקדמות של OpenAI היא \"הסימן הברור ביותר עד כה לשיפור עצמי\"",
+    "en": "OpenAI's progress is \"the clearest sign yet of something RSI-like\""
+   },
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+  },
+  {
+   "time": "2026-12-25",
+   "who": {
+    "he": "האפיפיור ליאו ה-14",
+    "en": "Pope Leo XIV"
+   },
+   "role": {
+    "he": "האפיפיור",
+    "en": "The pope"
+   },
+   "text": {
+    "he": "נגד \"הנטייה לשעבד את חיי האדם לאינטרסים כלכליים ולרדיפת כוח\"",
+    "en": "Against \"the tendency to subjugate human life to economic interests and the pursuit of power\""
+   },
+   "url": "https://www.digitaltrends.com/computing/pope-leo-ai-warning-in-christmas-speech/"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "\"המודל של 3.6 טריליון התחיל להתאמן. כ-20 יום עד הסיום\"",
+    "en": "\"The 3.6T looped model has started training. About 20 days to completion\""
+   },
+   "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "\"נשחרר לפחות גרסת בטא זמן קצר אחרי חג המולד\"",
+    "en": "\"Will release at least a beta version of it shortly after Christmas\""
+   },
+   "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "דייוויד סאקס",
+    "en": "David Sacks"
+   },
+   "role": {
+    "he": "צאר ה-AI לשעבר של טראמפ",
+    "en": "Trump's former AI czar"
+   },
+   "text": {
+    "he": "\"המחקר היה על אנתרופיק, לא על 'התעשייה'\"",
+    "en": "\"The study was of Anthropic, not 'the industry'\""
+   },
+   "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "ג'נסן הואנג",
+    "en": "Jensen Huang"
+   },
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "text": {
+    "he": "\"חוץ משפה, אנחנו בחזית\"",
+    "en": "\"With the exception of language, we are the frontier\""
+   },
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+  },
+  {
+   "time": "2026-12-22",
+   "who": {
+    "he": "ג'נסן הואנג",
+    "en": "Jensen Huang"
+   },
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "text": {
+    "he": "\"במקום למכור את המוצר, אנחנו בעצם נשכיר אותו\"",
+    "en": "\"Rather than selling the product, we are essentially going to be renting the product\""
+   },
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-24",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.83,
+    "chg": 1.02,
+    "pct": 0.72
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 157.05,
+    "chg": 4.14,
+    "pct": 2.71
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 736.89,
+    "chg": 6.67,
+    "pct": 0.91
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 289.2,
+    "chg": 3.7,
+    "pct": 1.3
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 466.63,
+    "chg": 6.42,
+    "pct": 1.4
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+   },
+   {
+    "label": "Motley Fool (market)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Jensen Huang",
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "outlet": "No Priors",
+   "date": "2026-12-22",
+   "title": {
+    "he": "\"נשכיר, לא נמכור\": הואנג בראיון הראשון מאז שחזר ל-Nvidia",
+    "en": "\"Renting, not selling\": Huang's first interview since returning to Nvidia"
+   },
+   "youtube": "RW2ExRs1U3o",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+   "color": "green"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  },
+  {
+   "who": "Dario Amodei",
+   "role": {
+    "he": "מנכ\"ל Anthropic",
+    "en": "Anthropic CEO"
+   },
+   "outlet": "60 Minutes · CBS",
+   "date": "2026-12-13",
+   "title": {
+    "he": "\"אנחנו לא יודעים איך הם עובדים\": מנכ\"ל Anthropic על ההבטחה והסכנה של ה-AI",
+    "en": "\"We don't know how they work\": Anthropic's CEO on the promise and peril of AI"
+   },
+   "youtube": "V91ZRr9XsZ4",
+   "url": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-27/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-27"
+  }
+ ]
+}
