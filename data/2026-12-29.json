@@ -1,0 +1,683 @@
+{
+ "date": "2026-12-29",
+ "headline": {
+  "he": "הינטון מזהיר מצ'רנוביל של AI, טראמפ לא יחתום על חוק השבבים ו-Claude סרק את המחשבים",
+  "en": "Hinton warns of an AI Chernobyl, Trump won't sign the chip bill, and Claude scanned computers"
+ },
+ "sub": {
+  "he": "\"הסנדק של ה-AI\" רוצה לנעול את המודלים, החוק נכנס לתוקף ב-1 בינואר, ואיראן מאיימת על תשתיות AI גם בישראל",
+  "en": "The \"godfather of AI\" wants models locked down, the chip law takes effect Jan 1, and Iran threatens AI sites including Israel"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "אזהרה",
+    "en": "Warning"
+   },
+   "title": {
+    "he": "הינטון: \"ב-2027 אולי יהיה לנו צ'רנוביל של AI\"",
+    "en": "Hinton: \"In 2027, we might have the equivalent of Chernobyl\""
+   },
+   "summary": {
+    "he": "\"הסנדק של ה-AI\" וזוכה פרס נובל אמר בראיון ל-ABC שאסון AI בשנה הבאה אולי יהיה מה ש\"יעיר את האנשים\". הוא קורא להגביל את המודלים הפתוחים: \"צריך להקשות על השגת המשקלות של המודלים האלה\". והחרטה שלו: \"שלא הבנתי מוקדם יותר את הסיכון של בינה-על\"",
+    "en": "The Nobel-winning \"godfather of AI\" told ABC that an AI disaster next year might be what \"wakes people up\". He wants open models restricted: \"We should make the weights of these models hard to get.\" His regret: \"not understanding the risk of superintelligent AI sooner.\""
+   },
+   "image": "https://media.thenextweb.com/2026/12/geoffrey-hinton-collision-jun-2024-8.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "JB5VULMRP5I"
+   },
+   "big": {
+    "value": "2027",
+    "label": {
+     "he": "השנה שבה הוא חושש מאסון",
+     "en": "the year he fears a disaster"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+    },
+    {
+     "label": {
+      "he": "צפו בראיון",
+      "en": "Watch the interview"
+     },
+     "url": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+     "video": true
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "טראמפ: \"לא אחתום, זה לא נחוץ\", אבל חוק השבבים ייכנס לתוקף ב-1 בינואר",
+    "en": "Trump: \"I am not going to sign\", but the chip law takes effect Jan 1"
+   },
+   "summary": {
+    "he": "אחרי שאמר שיחתום, טראמפ התהפך: החוק \"לא נחוץ\", אבל הוא ייתן לו לעבור בלי חתימה. כך ייאסרו מכירות שבבי Blackwell של Nvidia לסין. טראמפ גם כתב שכמעט כל השבבים מיוצרים ב\"סין (טאיוואן!)\", וטאיוואן הגיבה בכעס",
+    "en": "After saying he'd sign, Trump reversed: the bill is \"not necessary\", but he'll let it become law unsigned, banning Nvidia Blackwell sales to China. He also wrote that almost all chips are made in \"China (Taiwan!)\", drawing an angry reply from Taiwan."
+   },
+   "image": "https://media.thenextweb.com/2026/11/trump-xi-shenzhen-summit-backdrop-walking-officials.jpg",
+   "big": {
+    "value": "1.1",
+    "label": {
+     "he": "החוק נכנס לתוקף בלי חתימה",
+     "en": "Jan 1: the law takes effect unsigned"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "פרטיות",
+    "en": "Privacy"
+   },
+   "title": {
+    "he": "153 בדיקות במחשב שלכם: אנתרופיק מכבה את הסורק הנסתר של Claude",
+    "en": "153 checks on your computer: Anthropic shuts off Claude's hidden scanner"
+   },
+   "summary": {
+    "he": "משתמש גילה שאפליקציית Claude למחשב הריצה מודול בשם \"Umber Finch\" שביצע 153 שאילתות מערכת ואסף 136 שדות, כולל מזהי מכשיר ונתונים על פעילות המקלדת והעכבר. אנתרופיק: המטרה הייתה לתפוס חוות חשבונות ומכירה לא חוקית של גישה, ולא קראנו שיחות. אחרי הסערה, המודול כובה",
+    "en": "A user found Claude Desktop ran an \"Umber Finch\" module making 153 system queries and a 136-field report, including device IDs and keyboard and mouse activity. Anthropic says it targeted account farms and illicit resale, and never read chats. After the backlash, it's off."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+   "big": {
+    "value": "136",
+    "label": {
+     "he": "שדות מידע בדו\"ח על המחשב",
+     "en": "fields in the device report"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+    },
+    {
+     "label": {
+      "he": "Bleeping Computer",
+      "en": "Bleeping Computer"
+     },
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "ביטחון",
+    "en": "Security"
+   },
+   "title": {
+    "he": "משמרות המהפכה מאיימים: מרכזי ה-AI האמריקאיים במזה\"ת, גם בישראל, יהיו מטרה",
+    "en": "IRGC threat: US AI sites across the Middle East, Israel included, would be targets"
+   },
+   "summary": {
+    "he": "דובר משמרות המהפכה הודיע בטהרן שאיראן תשמיד את תשתיות ה-AI של ארה\"ב באזור אם התקיפות יחודשו. לפי פוקס ניוז, התשתיות מרוכזות באמירויות, בחריין, סעודיה, קטאר וישראל. במרץ כבר פגעו כטב\"מים איראניים בשני מרכזי נתונים של AWS באמירויות",
+    "en": "An IRGC spokesman said in Tehran that Iran would destroy US AI infrastructure in the region if strikes resume. Per Fox News, it's concentrated in the UAE, Bahrain, Saudi Arabia, Qatar and Israel. In March, Iranian drones hit two AWS data centers in the UAE."
+   },
+   "big": {
+    "value": "5",
+    "label": {
+     "he": "מדינות באזור עם תשתית AI אמריקאית",
+     "en": "regional countries with US AI sites"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/iran-threatens-us-ai-infrastructure-renewed-strikes"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "162 מיליון דולר בשרתי Nvidia: סינגפור מגישה כתב אישום נגד Megaspeed",
+    "en": "$162 million of Nvidia servers: Singapore charges Megaspeed"
+   },
+   "summary": {
+    "he": "החברה, שבמרכז פרשת השבבים של Nvidia, הואשמה בבית משפט בטיפול בכספי פשע סביב 576 שרתים של Dell ו-Asus עם שבבי H800. הקנסות יכולים להגיע ל-324 מיליון דולר. החברה מכחישה",
+    "en": "The company at the center of the Nvidia chip scandal was charged in court with handling criminal proceeds over 576 Dell and Asus servers with H800 chips. Fines could reach $324 million. It denies wrongdoing."
+   },
+   "image": "https://media.thenextweb.com/2026/12/ocean-financial-centre-singapore-green-wall.jpg",
+   "big": {
+    "value": "576",
+    "label": {
+     "he": "שרתים עם שבבי Nvidia",
+     "en": "servers with Nvidia chips"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "תשתיות",
+    "en": "Infrastructure"
+   },
+   "title": {
+    "he": "קפיצה של 83%: 2,080 היתרים למרכזי נתונים בארה\"ב השנה",
+    "en": "Up 83%: 2,080 US data center permits this year"
+   },
+   "summary": {
+    "he": "כמעט חצי מההיתרים בווירג'יניה, ומחוז אחד לבדו קיבל שליש מכולם, עד שהקפיא את האישורים. אמזון מובילה עם 281 היתרים, וההוצאה על בנייה רצה בקצב של 105 מיליארד דולר בשנה",
+    "en": "Nearly half the permits are in Virginia, and one county alone got a third before freezing approvals. Amazon leads with 281, and construction spending runs at a $105 billion annual pace."
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/qBmKvvK73M9Zb75f8TRFZB-2000-80.jpg",
+   "big": {
+    "value": "2,080",
+    "label": {
+     "he": "היתרים ב-2026",
+     "en": "permits in 2026"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Tom's Hardware",
+      "en": "Tom's Hardware"
+     },
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "גם מיסטרל נפרצה: \"החליפו את הסיסמאות\"",
+    "en": "Mistral was hacked too: \"rotate your credentials\""
+   },
+   "summary": {
+    "he": "פורץ נכנס בנובמבר לחלק מסביבות Vibe של מיסטרל, חברת ה-AI הצרפתית. המשתמשים שנפגעו התבקשו להחליף פרטי גישה",
+    "en": "An intruder got into some Vibe sandboxes at French AI company Mistral in November. Affected users were told to rotate credentials."
+   },
+   "big": {
+    "value": "Vibe",
+    "label": {
+     "he": "הסביבות שנפרצו",
+     "en": "the sandboxes hit"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Bleeping Computer",
+      "en": "Bleeping Computer"
+     },
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+     "label": {
+      "he": "Bloomberg",
+      "en": "Bloomberg"
+     },
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "red",
+   "title": {
+    "he": "Opus 5.6 ממציא חוקים",
+    "en": "Opus 5.6 invents rules"
+   },
+   "text": {
+    "he": "משתמשים: המודל קובע כללים שלא ביקשו.",
+    "en": "Users say it makes up rules they never asked for."
+   },
+   "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "קנס על כתבת AI",
+    "en": "Fined over an AI article"
+   },
+   "text": {
+    "he": "בלוגר סיני ישלם על כתבה שקרית שכתב AI.",
+    "en": "A Chinese blogger pays for a false AI-written article."
+   },
+   "url": "https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "בני אדם עדיין מצחיקים",
+    "en": "Humans are still funnier"
+   },
+   "text": {
+    "he": "כיתובים אנושיים ניצחו את GPT ב-74% מההשוואות.",
+    "en": "Human captions beat GPT in 74% of comparisons."
+   },
+   "url": "https://ai.info/news/mercor-ai-cartoon-caption-contest-study"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "כישורים זדוניים בראש",
+    "en": "Malicious skills on top"
+   },
+   "text": {
+    "he": "שוב בראש תוצאות החיפוש ב-skills.sh.",
+    "en": "Again topping skills.sh search results."
+   },
+   "url": "https://ai.info/news/malicious-agent-skills-top-skills-sh-search-results"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "הבנקים בסין מתגוננים",
+    "en": "China's banks gear up"
+   },
+   "text": {
+    "he": "עוד 10-15% לסייבר אחרי מתקפות AI.",
+    "en": "10-15% more cyber spending after AI attacks."
+   },
+   "url": "https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "מאסק: תודה ל-C++",
+    "en": "Musk thanks C++"
+   },
+   "text": {
+    "he": "שכתוב קוד קיצר אימון של 3.6 טריליון ל-20 יום.",
+    "en": "A rewrite cut a 3.6T training run to 20 days."
+   },
+   "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "DeepSeek מחפשת בתמונה",
+    "en": "DeepSeek searches by image"
+   },
+   "text": {
+    "he": "אפשר לחפש גם לפי חלק מתמונה, באותו מחיר.",
+    "en": "Search by an image or a crop, same price."
+   },
+   "url": "https://ai.info/news/deepseek-search-api-image-region-search"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Alibaba משבטת שירה",
+    "en": "Alibaba clones singing"
+   },
+   "text": {
+    "he": "HappyShrimp 2.0 משבט גם קול שר.",
+    "en": "HappyShrimp 2.0 adds singing voice cloning."
+   },
+   "url": "https://ai.info/news/alibaba-happyshrimp-2-0-singing-voice-cloning"
+  }
+ ],
+ "hot": [
+  {
+   "he": "הינטון: \"צריך להקשות על השגת המשקלות\"",
+   "en": "Hinton: \"Make the weights of these models hard to get\"",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  },
+  {
+   "he": "איראן מאיימת על תשתיות AI גם בישראל",
+   "en": "Iran threatens AI infrastructure, Israel included",
+   "url": "https://ai.info/news/iran-threatens-us-ai-infrastructure-renewed-strikes"
+  },
+  {
+   "he": "מניות ה-AI ירדו אחרי התקיפה בקובה",
+   "en": "AI stocks slip after the Cuba strike",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-28",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "\"אני לא הולך לחתום על החוק, כי הוא לא נחוץ\"",
+    "en": "\"I am not going to sign... because it is not necessary\""
+   },
+   "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+  },
+  {
+   "time": "2026-12-28",
+   "who": {
+    "he": "אדי אוסמאני",
+    "en": "Addy Osmani"
+   },
+   "role": {
+    "he": "אנתרופיק",
+    "en": "Anthropic"
+   },
+   "text": {
+    "he": "הסורק נועד לתפוס חוות חשבונות, ו\"לא קרא שיחות\"; דחף לכבות אותו",
+    "en": "The scanner targeted account farms and didn't read chats; he pushed to shut it down"
+   },
+   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+  },
+  {
+   "time": "2026-12-27",
+   "who": {
+    "he": "ג'פרי הינטון",
+    "en": "Geoffrey Hinton"
+   },
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "text": {
+    "he": "\"ב-2027 אולי יהיה לנו צ'רנוביל, ואני מקווה שזה יעיר אנשים\"",
+    "en": "\"In 2027, we might have the equivalent of Chernobyl, and hopefully that'll wake people up\""
+   },
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  },
+  {
+   "time": "2026-12-27",
+   "who": {
+    "he": "ג'פרי הינטון",
+    "en": "Geoffrey Hinton"
+   },
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "text": {
+    "he": "\"הדבר היחיד שאני מתחרט עליו: שלא הבנתי מוקדם יותר את הסיכון של בינה-על\"",
+    "en": "\"The only thing I really regret is not understanding the risk of superintelligent AI sooner\""
+   },
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  },
+  {
+   "time": "2026-12-27",
+   "who": {
+    "he": "אבישק סהא",
+    "en": "Abhishek Saha"
+   },
+   "role": {
+    "he": "פרופסור למתמטיקה, לונדון",
+    "en": "Math professor, London"
+   },
+   "text": {
+    "he": "ההתקדמות של OpenAI היא \"הסימן הברור ביותר עד כה לשיפור עצמי\"",
+    "en": "OpenAI's progress is \"the clearest sign yet of something RSI-like\""
+   },
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+  },
+  {
+   "time": "2026-12-24",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "\"המודל של 3.6 טריליון התחיל להתאמן. כ-20 יום עד הסיום\"",
+    "en": "\"The 3.6T looped model has started training. About 20 days to completion\""
+   },
+   "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-28",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 141.85,
+    "chg": 0.02,
+    "pct": 0.01
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 154.16,
+    "chg": -2.89,
+    "pct": -1.84
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 729.11,
+    "chg": -7.78,
+    "pct": -1.06
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 285.76,
+    "chg": -3.44,
+    "pct": -1.19
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 463.73,
+    "chg": -2.9,
+    "pct": -0.62
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Geoffrey Hinton",
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "outlet": "ABC · This Week",
+   "date": "2026-12-27",
+   "title": {
+    "he": "\"צ'רנוביל של AI ב-2027\": הינטון מזהיר ודורש לנעול את המודלים",
+    "en": "\"An AI Chernobyl in 2027\": Hinton warns and wants models locked down"
+   },
+   "youtube": "JB5VULMRP5I",
+   "url": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+   "color": "red"
+  },
+  {
+   "who": "Jensen Huang",
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "outlet": "No Priors",
+   "date": "2026-12-22",
+   "title": {
+    "he": "\"נשכיר, לא נמכור\": הואנג בראיון הראשון מאז שחזר ל-Nvidia",
+    "en": "\"Renting, not selling\": Huang's first interview since returning to Nvidia"
+   },
+   "youtube": "RW2ExRs1U3o",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+   "color": "green"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-28/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-28"
+  }
+ ]
+}
