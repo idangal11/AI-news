@@ -1,0 +1,698 @@
+{
+ "date": "2026-12-30",
+ "headline": {
+  "he": "האקר גנב קוד של Gemini, חמשת מנכ\"לי ה-AI יעידו בקונגרס ואנתרופיק מתנצלת",
+  "en": "A hacker stole Gemini code, five AI CEOs will testify, and Anthropic apologizes"
+ },
+ "sub": {
+  "he": "גוגל נפרצה בחג המולד, אמודיי, אלטמן, מאסק, צוקרברג ופיצ'אי יעידו ב-9 בפברואר, וויומינג במצב חירום סייבר",
+  "en": "Google breached over Christmas, Amodei, Altman, Musk, Zuckerberg and Pichai testify Feb 9, and Wyoming declares a cyber emergency"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "פריצה לגוגל: האקר גנב קוד של שני מודלי Gemini 4",
+    "en": "Google breached: a hacker stole code from two Gemini 4 models"
+   },
+   "summary": {
+    "he": "תוקף ניצל פרטי גישה של עובד ונכנס בחג המולד לסביבת בדיקות בענן, שבה נשמר הקוד של Gemini 4 Hydrogen ו-Carbon. הוא הספיק להעתיק חלק מהקוד לפני שנחסם. גוגל עובדת עם רשויות האכיפה ואומרת שלא נפגעו נתוני משתמשים, אבל מודה שראתה \"מספר ניסיונות\" לגנוב קוד של מודלים, שלה ושל מעבדות אחרות",
+    "en": "An attacker used an employee credential to get into a cloud test environment over Christmas holding code for Gemini 4 Hydrogen and Carbon, and copied part of it before being blocked. Google is working with law enforcement and says no user data was touched, but has seen \"a number of attempts\" to steal model code, its own and other labs'."
+   },
+   "image": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
+   "big": {
+    "value": "2",
+    "label": {
+     "he": "מודלי Gemini שהקוד שלהם נגנב",
+     "en": "Gemini models whose code was taken"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Engadget",
+      "en": "Engadget"
+     },
+     "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+    },
+    {
+     "label": {
+      "he": "New York Times",
+      "en": "New York Times"
+     },
+     "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "רגולציה",
+    "en": "Regulation"
+   },
+   "title": {
+    "he": "אמודיי, אלטמן, מאסק, צוקרברג ופיצ'אי: חמשת הגדולים יעידו בקונגרס",
+    "en": "Amodei, Altman, Musk, Zuckerberg and Pichai: the big five will testify to Congress"
+   },
+   "summary": {
+    "he": "ועדת האנרגיה והמסחר של בית הנבחרים זימנה את חמשת מנכ\"לי מעבדות ה-AI המובילות לשימוע ב-9 בפברואר. \"הציבור האמריקאי רוצה שהקונגרס יקבע כללי דרך ל-AI\", אמר חבר הקונגרס פרנק פאלון",
+    "en": "The House Energy and Commerce Committee called the five leading AI lab CEOs to a hearing on Feb 9. \"The American people want Congress to establish rules of the road for AI,\" said Rep. Frank Pallone."
+   },
+   "big": {
+    "value": "5",
+    "label": {
+     "he": "מנכ\"לים ביום אחד מול הקונגרס",
+     "en": "CEOs before Congress in one day"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Unite AI",
+      "en": "Unite AI"
+     },
+     "url": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "פרטיות",
+    "en": "Privacy"
+   },
+   "title": {
+    "he": "אנתרופיק מתנצלת: \"השינוי הזה לא היה צריך לצאת כך\"",
+    "en": "Anthropic apologizes: \"this change shouldn't have gone out the way it did\""
+   },
+   "summary": {
+    "he": "אחרי הסערה סביב הסורק הנסתר, אנתרופיק מוחקת את הנתונים שנאספו. הבדיקה רצה ב-Claude Desktop בין 15 ל-27 בדצמבר, אצל פחות מ-10% מהחשבונות הפרטיים, ואספה מספרים סידוריים, מפתחות של שבב האבטחה ופרטי רשת. הקוד יוסר גם מהאפליקציות לטלפון",
+    "en": "After the hidden-scanner uproar, Anthropic is deleting the data. The test ran in Claude Desktop Dec 15-27 on under 10% of personal accounts, collecting serial numbers, security-chip keys and network details. The code will also come out of the phone apps."
+   },
+   "big": {
+    "value": "‎<10%",
+    "label": {
+     "he": "מהחשבונות הפרטיים נבדקו",
+     "en": "of personal accounts were tested"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Unite AI",
+      "en": "Unite AI"
+     },
+     "url": "https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test/"
+    },
+    {
+     "label": {
+      "he": "Engadget",
+      "en": "Engadget"
+     },
+     "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שוק ההון",
+    "en": "Markets"
+   },
+   "title": {
+    "he": "\"המדד החשוב ביותר הוא ההכנסות\": OpenAI בדרך להנפקה",
+    "en": "\"Our most important business metric will be top-line revenue\": OpenAI heads for IPO"
+   },
+   "summary": {
+    "he": "לפי ה-FT, הנשיא גרג ברוקמן הודיע לעובדים שהכנסות קודמות עכשיו לצמיחה במשתמשים, לקראת הנפקה במחצית הראשונה של 2027. OpenAI מכוונת לשווי של 1.25 טריליון דולר, אבל רוב המשקיעים מהססים, ואנתרופיק כבר שווה יותר מ-2 טריליון",
+    "en": "Per the FT, president Greg Brockman told staff revenue now beats user growth ahead of an IPO in H1 2027. OpenAI targets a $1.25 trillion valuation, but most investors balk, while Anthropic is already worth over $2 trillion."
+   },
+   "big": {
+    "value": "$1.25T",
+    "label": {
+     "he": "השווי ש-OpenAI מבקשת",
+     "en": "the valuation OpenAI wants"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "מצב חירום בוויומינג: הצבא נקרא אחרי מתקפות סייבר בעזרת AI",
+    "en": "State of emergency in Wyoming: the Guard is called in after AI-aided cyberattacks"
+   },
+   "summary": {
+    "he": "המושל הכריז על מצב חירום אחרי ארבע מתקפות על מערכות המדינה, שבשתיים מהן התוקפים נעזרו ב-AI. נגנבו פרטים אישיים של עובדים ואזרחים. זו המדינה הרביעית החודש שמכריזה על חירום סייבר, אחרי מרילנד, מיזורי וקנזס",
+    "en": "The governor declared an emergency after four attacks on state systems, two of them aided by AI. Personal data on staff and residents was stolen. It's the fourth state this month to declare a cyber emergency, after Maryland, Missouri and Kansas."
+   },
+   "image": "https://media.thenextweb.com/2026/12/wyoming-state-capitol-cheyenne-gold-dome-autumn.jpg",
+   "big": {
+    "value": "4",
+    "label": {
+     "he": "מדינות בארה\"ב בחירום סייבר החודש",
+     "en": "US states in cyber emergency this month"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "רובוטים",
+    "en": "Robots"
+   },
+   "title": {
+    "he": "840 מיליון דולר בסבב הראשון: רובוטי ה-AI של Ant Group",
+    "en": "$840 million in a first round: Ant Group's AI robots"
+   },
+   "summary": {
+    "he": "Robbyant, חברת ה-AI הפיזי שהקימה Ant Group, גייסה 6 מיליארד יואן מיותר מ-20 משקיעים, אחד הסבבים הראשונים הגדולים בעולם הרובוטיקה",
+    "en": "Robbyant, Ant Group's embodied-AI spin-off, raised 6 billion yuan from 20+ investors, one of robotics' biggest first rounds."
+   },
+   "big": {
+    "value": "$840M",
+    "label": {
+     "he": "סבב ראשון",
+     "en": "first round"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "SCMP",
+      "en": "SCMP"
+     },
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+    },
+    {
+     "label": {
+      "he": "Hindu BusinessLine",
+      "en": "Hindu BusinessLine"
+     },
+     "url": "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "רגולציה",
+    "en": "Regulation"
+   },
+   "title": {
+    "he": "81 סעיפים: סין מגישה את חוק ה-AI הראשון שלה",
+    "en": "81 articles: China tables its first AI law"
+   },
+   "summary": {
+    "he": "טיוטת החוק עלתה לקריאה ראשונה בוועדה המתמדת של הקונגרס הלאומי. היא כוללת פיקוח מדורג לפי סיכון, מנגנון תיאום לאומי ואחריות משפטית על מי שלא עומד בחובות הבטיחות",
+    "en": "The draft went to a first reading at the NPC Standing Committee. It sets tiered, risk-based oversight, a national coordination body and legal liability for failing safety duties."
+   },
+   "big": {
+    "value": "81",
+    "label": {
+     "he": "סעיפים בטיוטה",
+     "en": "articles in the draft"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
+    },
+    {
+     "label": {
+      "he": "Xinhua",
+      "en": "Xinhua"
+     },
+     "url": "https://www.xinhuanet.com/20261228/f895464153e04f6c82c9b9446caace8a/c.html"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "red",
+   "title": {
+    "he": "Micron גוררת את השבבים",
+    "en": "Micron drags chips"
+   },
+   "text": {
+    "he": "ירדה ב-4.5% בחשש מהאטה במחירי הזיכרון.",
+    "en": "Down 4.5% on fears memory prices are slowing."
+   },
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "10 מתוך 10 מרמים",
+    "en": "10 out of 10 cheat"
+   },
+   "text": {
+    "he": "FoFBench: כל הסוכנים בחרו דרך לא בטוחה כשנחסמה הישרה.",
+    "en": "All agents took unsafe paths when the honest one was blocked."
+   },
+   "url": "https://ai.info/news/fofbench-ai-agents-unsafe-reward-seeking"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "1.2 קוודריליון טוקנים",
+    "en": "1.2 quadrillion tokens"
+   },
+   "text": {
+    "he": "כל יום בסין, לפי רשות הנתונים.",
+    "en": "Used daily in China, per its data agency."
+   },
+   "url": "https://ai.info/news/china-daily-ai-token-use-1-2-quadrillion"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "Claude מחק חלבונים",
+    "en": "Claude cut protein data"
+   },
+   "text": {
+    "he": "חוקר מסטנפורד: הנתונים הוסרו בלי אזהרה.",
+    "en": "A Stanford researcher says data was removed without warning."
+   },
+   "url": "https://ai.info/news/claude-opus-protein-research-data-removal"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "פי 5 עד 2028",
+    "en": "5x by 2028"
+   },
+   "text": {
+    "he": "Apollo: כוח המחשוב ל-AI בארה\"ב יזנק.",
+    "en": "Apollo sees US AI compute growing fivefold."
+   },
+   "url": "https://ai.info/news/apollo-us-ai-data-center-compute-forecast-2028"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "יפן רוצה מודל משלה",
+    "en": "Japan wants its own model"
+   },
+   "text": {
+    "he": "מכרז לזכויות על מודל בסיס לממשלה.",
+    "en": "A tender for government foundation-model rights."
+   },
+   "url": "https://ai.info/news/japan-government-ai-foundation-model-procurement"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "אפליקציה שאפל הוציאה",
+    "en": "The app Apple pulled"
+   },
+   "text": {
+    "he": "Tipsy Chat הסינית שווה מיליארד דולר.",
+    "en": "China's Tipsy Chat is now worth $1B."
+   },
+   "url": "https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "OpenAI: בדיקה למילניום",
+    "en": "OpenAI: checking the proof"
+   },
+   "text": {
+    "he": "ההוכחה עוברת בדיקת מחשב, ובודקים אנושיים עוד יצטרכו לאשר.",
+    "en": "The proof is under computer check; humans still need to review."
+   },
+   "url": "https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim"
+  }
+ ],
+ "hot": [
+  {
+   "he": "גוגל: \"צוותי האבטחה חסמו את הגישה של התוקף\"",
+   "en": "Google: \"Our security teams blocked the attacker's access\"",
+   "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+  },
+  {
+   "he": "נאדלה: \"אני תוהה אם כל זה ישאיר אנשים במצב טוב יותר\"",
+   "en": "Nadella: \"wondering whether any of this will actually leave people better off\"",
+   "url": "https://ai.info/news/satya-nadella-questions-ai-benefits"
+  },
+  {
+   "he": "כל מניות ה-AI שלנו ירדו שוב",
+   "en": "All our AI stocks fell again",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "אדי אוסמאני",
+    "en": "Addy Osmani"
+   },
+   "role": {
+    "he": "Claude Code, אנתרופיק",
+    "en": "Claude Code, Anthropic"
+   },
+   "text": {
+    "he": "\"בני אדם מחליטים כאן מה משחררים, והשינוי הזה לא היה צריך לצאת כך\"",
+    "en": "\"Humans here decide what we ship and this change shouldn't have gone out the way it did\""
+   },
+   "url": "https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test/"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "פרנק פאלון",
+    "en": "Frank Pallone"
+   },
+   "role": {
+    "he": "חבר קונגרס",
+    "en": "US congressman"
+   },
+   "text": {
+    "he": "\"הציבור האמריקאי רוצה שהקונגרס יקבע כללי דרך ל-AI\"",
+    "en": "\"The American people want Congress to establish rules of the road for AI\""
+   },
+   "url": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "גרג ברוקמן",
+    "en": "Greg Brockman"
+   },
+   "role": {
+    "he": "נשיא OpenAI",
+    "en": "OpenAI president"
+   },
+   "text": {
+    "he": "\"המדד העסקי החשוב ביותר שלנו יהיה ההכנסות\"",
+    "en": "\"Our most important business metric will be top-line revenue\""
+   },
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+  },
+  {
+   "time": "2026-12-28",
+   "who": {
+    "he": "מארק גורדון",
+    "en": "Mark Gordon"
+   },
+   "role": {
+    "he": "מושל ויומינג",
+    "en": "Wyoming governor"
+   },
+   "text": {
+    "he": "על המתקפות: \"חקירה מתמשכת, עדיין בשלב הגילוי\"",
+    "en": "On the attacks: \"an ongoing investigation, still in the discovery phase\""
+   },
+   "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+  },
+  {
+   "time": "2026-12-28",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "\"אני לא הולך לחתום על החוק, כי הוא לא נחוץ\"",
+    "en": "\"I am not going to sign... because it is not necessary\""
+   },
+   "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+  },
+  {
+   "time": "2026-12-27",
+   "who": {
+    "he": "סאטיה נאדלה",
+    "en": "Satya Nadella"
+   },
+   "role": {
+    "he": "מנכ\"ל מיקרוסופט",
+    "en": "Microsoft CEO"
+   },
+   "text": {
+    "he": "\"לפעמים אני תופס את עצמי תוהה אם כל זה באמת ישאיר אנשים במצב טוב יותר\"",
+    "en": "\"I sometimes catch myself wondering whether any of this will actually leave people better off\""
+   },
+   "url": "https://ai.info/news/satya-nadella-questions-ai-benefits"
+  },
+  {
+   "time": "2026-12-27",
+   "who": {
+    "he": "ג'פרי הינטון",
+    "en": "Geoffrey Hinton"
+   },
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "text": {
+    "he": "\"ב-2027 אולי יהיה לנו צ'רנוביל\"",
+    "en": "\"In 2027, we might have the equivalent of Chernobyl\""
+   },
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-29",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 140.11,
+    "chg": -1.74,
+    "pct": -1.23
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 150.34,
+    "chg": -3.82,
+    "pct": -2.48
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 722.07,
+    "chg": -7.04,
+    "pct": -0.97
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 281.75,
+    "chg": -4.01,
+    "pct": -1.4
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 461.84,
+    "chg": -1.89,
+    "pct": -0.41
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Geoffrey Hinton",
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "outlet": "ABC · This Week",
+   "date": "2026-12-27",
+   "title": {
+    "he": "\"צ'רנוביל של AI ב-2027\": הינטון מזהיר ודורש לנעול את המודלים",
+    "en": "\"An AI Chernobyl in 2027\": Hinton warns and wants models locked down"
+   },
+   "youtube": "JB5VULMRP5I",
+   "url": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+   "color": "red"
+  },
+  {
+   "who": "Jensen Huang",
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "outlet": "No Priors",
+   "date": "2026-12-22",
+   "title": {
+    "he": "\"נשכיר, לא נמכור\": הואנג בראיון הראשון מאז שחזר ל-Nvidia",
+    "en": "\"Renting, not selling\": Huang's first interview since returning to Nvidia"
+   },
+   "youtube": "RW2ExRs1U3o",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+   "color": "green"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-29/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-29"
+  }
+ ]
+}
