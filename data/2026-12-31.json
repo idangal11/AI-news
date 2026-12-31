@@ -1,0 +1,693 @@
+{
+ "date": "2026-12-31",
+ "headline": {
+  "he": "SpaceX אימנה את Grok על Claude בסתר, גוגל מדווחת על גניבה \"מהותית\" וראש ה-AI של Meta מתנצל",
+  "en": "SpaceX secretly trained Grok on Claude, Google reports a \"material\" theft, and Meta's AI chief apologizes"
+ },
+ "sub": {
+  "he": "אנתרופיק חסמה את מהנדסי מאסק, ה-FBI חוקר את פריצת Gemini, ו-Opus 5.6 ישמור שיחות 30 יום",
+  "en": "Anthropic cut off Musk's engineers, the FBI probes the Gemini breach, and Opus 5.6 keeps chats for 30 days"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "מודלים",
+    "en": "Models"
+   },
+   "title": {
+    "he": "מיליון דוגמאות קוד: מהנדסי SpaceX אימנו בסתר את Grok על Claude",
+    "en": "A million code examples: SpaceX engineers secretly trained Grok on Claude"
+   },
+   "summary": {
+    "he": "לפי הניו יורק טיימס, עובדי SpaceX של מאסק השתמשו ב-Claude במשך יותר משנה, דרך חשבונות פרטיים ושירותים מוצפנים, כדי לשפר את Grok. פרויקט אחד ניסה לאסוף מיליון דוגמאות קוד מאנתרופיק. אנתרופיק חסמה את הגישה של מהנדסי SpaceX ו-Tesla, ועכשיו יכולה לבדוק את השימוש שלהם. הפרדוקס: אנתרופיק אמורה לשלם ל-SpaceX כ-3 מיליארד דולר בחודש על כוח מחשוב",
+    "en": "Per The New York Times, Musk's SpaceX staff used Claude for over a year, via personal accounts and encrypted services, to improve Grok. One project aimed to collect a million coding examples from Anthropic. Anthropic cut off SpaceX and Tesla engineers and can now audit their use. The twist: Anthropic reportedly pays SpaceX about $3 billion a month for compute."
+   },
+   "image": "https://imageio.forbes.com/specials-images/imageserve/6b354955c99f8b17f47cefbb/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+   "big": {
+    "value": "1M",
+    "label": {
+     "he": "דוגמאות קוד שניסו לאסוף מ-Claude",
+     "en": "coding examples they tried to collect"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Forbes",
+      "en": "Forbes"
+     },
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+    },
+    {
+     "label": {
+      "he": "New York Times",
+      "en": "New York Times"
+     },
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "\"מהותי\": Alphabet מדווחת לרשות ניירות ערך על גניבת הקוד של Gemini",
+    "en": "\"Material\": Alphabet tells the SEC about the Gemini code theft"
+   },
+   "summary": {
+    "he": "גוגל הגדירה את הפריצה בחג המולד כאירוע \"מהותי\" בדיווח רשמי, וה-FBI חוקר. השאלה הגדולה: האם נגנבו גם המשקלות של המודלים? גוגל לא אומרת. מקור אמר ל-FT שיהיה קשה לשחזר את המודלים רק מהקוד",
+    "en": "Google called the Christmas breach \"material\" in an SEC filing, and the FBI is investigating. The big question, whether model weights were also taken, Google won't answer. A source told the FT the models would be hard to rebuild from the code alone."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+   "big": {
+    "value": "‎8-K",
+    "label": {
+     "he": "דיווח רשמי לרשות ניירות ערך",
+     "en": "official SEC filing"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+    },
+    {
+     "label": {
+      "he": "Tom's Hardware",
+      "en": "Tom's Hardware"
+     },
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "אנשים",
+    "en": "People"
+   },
+   "title": {
+    "he": "ראש ה-AI של Meta מתנצל: \"זה היה טיפשי ושגוי לגמרי\"",
+    "en": "Meta's AI chief apologizes: \"It was totally dumb and wrong\""
+   },
+   "summary": {
+    "he": "בהקלטה שהשיג הניו יורק טיימס, אלכסנדר וואנג כינה בני אדם \"טיפשים\" במילה גסה ואמר שה-AI יהיה טוב מהם בעשיית כסף ובבניית עסקים. וואנג התנצל, אבל טוען שהדברים הוצאו מהקשרם",
+    "en": "In a recording obtained by the NYT, Alexandr Wang used a slur to call humans \"stupid\" and said AI will beat them at making money and building businesses. Wang apologized but says the quotes were taken out of context."
+   },
+   "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/AP26364553442199.jpg",
+   "big": {
+    "value": "45",
+    "label": {
+     "he": "דקות של שיחה שהוקלטה",
+     "en": "minutes of recorded talk"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Fast Company",
+      "en": "Fast Company"
+     },
+     "url": "https://www.fastcompany.com/91664614/meta-slur-apology-alexandr-wang"
+    },
+    {
+     "label": {
+      "he": "New York Times",
+      "en": "New York Times"
+     },
+     "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "פרטיות",
+    "en": "Privacy"
+   },
+   "title": {
+    "he": "30 יום בזיכרון: אנתרופיק תשמור את השיחות עם Opus 5.6, גם ללקוחות שביקשו שלא",
+    "en": "30 days on file: Anthropic will keep Opus 5.6 chats, even for zero-retention customers"
+   },
+   "summary": {
+    "he": "גם לקוחות עסקיים עם הסכם \"אפס שמירת נתונים\" יראו את הפרומפטים והתשובות של Opus 5.6 נשמרים 30 יום. אנתרופיק: זה נחוץ כדי לזהות פריצות מרובות-בקשות וקמפיינים של ריגול. הנתונים לא ישמשו לאימון",
+    "en": "Even business customers with zero-data-retention deals will have Opus 5.6 prompts and outputs kept for 30 days. Anthropic says it needs this to catch multi-request jailbreaks and espionage campaigns, and won't train on the data."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+   "big": {
+    "value": "30",
+    "label": {
+     "he": "ימים שהשיחות נשמרות",
+     "en": "days chats are kept"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "השקעות",
+    "en": "Investment"
+   },
+   "title": {
+    "he": "3.3 מיליארד דולר ו-10,000 שבבים: דרום קוריאה מקימה חברת AI לאומית",
+    "en": "$3.3 billion and 10,000 GPUs: South Korea builds a national frontier AI company"
+   },
+   "summary": {
+    "he": "הממשלה תשקיע 4.6 טריליון וון בחברת AI מובילה בשליטה פרטית. הקונסורציום שייבחר יצטרך להפעיל 10,000 שבבי Vera Rubin של Nvidia ולבנות מודל של לפחות 2 טריליון פרמטרים כבר ב-2027",
+    "en": "The government will put KRW 4.6 trillion into a privately controlled frontier AI company. The winning consortium must run 10,000 Nvidia Vera Rubin GPUs and build a model of at least 2 trillion parameters in 2027."
+   },
+   "big": {
+    "value": "$3.3B",
+    "label": {
+     "he": "כסף ציבורי ב-2027",
+     "en": "public money in 2027"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Unite AI",
+      "en": "Unite AI"
+     },
+     "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "סוכנים",
+    "en": "Agents"
+   },
+   "title": {
+    "he": "בוט מתקשר? מותר לנתק: דרום קוריאה מול גל שיחות הסוכנים",
+    "en": "A bot is calling? You may hang up: South Korea faces a wave of agent calls"
+   },
+   "summary": {
+    "he": "עובדי ממשלה בקוריאה קיבלו הנחיה שמותר להם לנתק לסוכני AI שמתקשרים בשם אזרחים. אפליקציה אחת כזו זינקה פי 50 בתוך פחות מחודשיים, ל-1.17 מיליון משתמשים בשבוע",
+    "en": "Korean civil servants were told they may hang up on AI agents calling on citizens' behalf. One such app grew 50-fold in under two months to 1.17 million weekly users."
+   },
+   "big": {
+    "value": "x50",
+    "label": {
+     "he": "זינוק במשתמשים בפחות מחודשיים",
+     "en": "user growth in under two months"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "מודלים",
+    "en": "Models"
+   },
+   "title": {
+    "he": "סוף 2027: מוסטפא סולימאן מעריך שה-AI יעקוף את בני האדם",
+    "en": "End of 2027: Mustafa Suleyman expects AI to surpass humans"
+   },
+   "summary": {
+    "he": "מנכ\"ל Microsoft AI מעריך שה-AI עשוי לעלות על היכולות האנושיות עד סוף השנה הבאה, ומזהיר מפגיעה במשרות ומסיכוני סייבר",
+    "en": "Microsoft AI's CEO says AI could surpass human capabilities by the end of next year, and warns of job and cyber risks."
+   },
+   "big": {
+    "value": "2027",
+    "label": {
+     "he": "השנה שבה ה-AI עשוי לעקוף אותנו",
+     "en": "when AI may surpass us"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "LiveMint",
+      "en": "LiveMint"
+     },
+     "url": "https://www.livemint.com/technology/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns-11798599792280.html"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "green",
+   "title": {
+    "he": "מניות הסייבר זינקו",
+    "en": "Cyber stocks jump"
+   },
+   "text": {
+    "he": "CrowdStrike עלתה ב-3.4% ו-BlackBerry ב-11.7%.",
+    "en": "CrowdStrike up 3.4%, BlackBerry up 11.7%."
+   },
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "15.7 מיליארד לשבבי OpenAI",
+    "en": "$15.7B for OpenAI chips"
+   },
+   "text": {
+    "he": "Oracle גייסה מימון מ-Broadcom.",
+    "en": "Oracle lined up financing from Broadcom."
+   },
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "צרפת תחת מתקפה",
+    "en": "France under attack"
+   },
+   "text": {
+    "he": "ראש הממשלה: גל מתקפות AI בהיקף חסר תקדים.",
+    "en": "PM: an unprecedented wave of AI-enabled attacks."
+   },
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "מעצר בספרד",
+    "en": "Arrest in Spain"
+   },
+   "text": {
+    "he": "חשוד בתקיפת רשות התנועה בעזרת AI.",
+    "en": "A suspect in an AI-aided attack on the traffic authority."
+   },
+   "url": "https://www.unite.ai/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use/"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "Meta מפרקת שירים",
+    "en": "Meta splits songs"
+   },
+   "text": {
+    "he": "Stem Fission מפרידה שיר לערוצים.",
+    "en": "Stem Fission separates songs into tracks."
+   },
+   "url": "https://ai.info/news/meta-stem-fission-music-separation-models"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Codex מריץ אפליקציות אייפון",
+    "en": "Codex runs iPhone apps"
+   },
+   "text": {
+    "he": "תצוגה מקדימה של אפליקציות בדפדפן.",
+    "en": "Preview iPhone and iPad apps in a browser."
+   },
+   "url": "https://ai.info/news/openai-codex-cloud-iphone-app-browser-previews"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "Sony נגד סרט AI",
+    "en": "Sony vs an AI film"
+   },
+   "text": {
+    "he": "ביקשה להסיר סרט מעריצים של Demon Slayer שנוצר ב-AI.",
+    "en": "Sought removal of an AI-made Demon Slayer fan film."
+   },
+   "url": "https://ai.info/news/sony-music-japan-demon-slayer-ai-fan-film-takedown"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "הודו מגייסת פחות",
+    "en": "India hires less"
+   },
+   "text": {
+    "he": "תוספת עובדי הטק ירדה ב-13.5% ב-2026.",
+    "en": "Tech workforce additions fell 13.5% in 2026."
+   },
+   "url": "https://www.thehindubusinessline.com/economy/indias-tech-workforce-net-additions-fall-135-to-257-lakh-in-2026/article71871677.ece"
+  }
+ ],
+ "hot": [
+  {
+   "he": "אנתרופיק חסמה את מהנדסי SpaceX ו-Tesla",
+   "en": "Anthropic cut off SpaceX and Tesla engineers",
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+  },
+  {
+   "he": "ה-FBI חוקר את גניבת הקוד של Gemini",
+   "en": "The FBI is investigating the Gemini code theft",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+  },
+  {
+   "he": "וואנג מ-Meta: \"זה היה טיפשי ושגוי לגמרי\"",
+   "en": "Meta's Wang: \"It was totally dumb and wrong\"",
+   "url": "https://www.fastcompany.com/91664614/meta-slur-apology-alexandr-wang"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "אלכסנדר וואנג",
+    "en": "Alexandr Wang"
+   },
+   "role": {
+    "he": "ראש ה-AI של Meta",
+    "en": "Meta AI chief"
+   },
+   "text": {
+    "he": "\"אני מתנצל על השפה שבה השתמשתי. זה היה טיפשי ושגוי לגמרי, וזה עליי\"",
+    "en": "\"I apologize for language I used... It was totally dumb and wrong and that's on me\""
+   },
+   "url": "https://www.fastcompany.com/91664614/meta-slur-apology-alexandr-wang"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "אדי אוסמאני",
+    "en": "Addy Osmani"
+   },
+   "role": {
+    "he": "Claude Code, אנתרופיק",
+    "en": "Claude Code, Anthropic"
+   },
+   "text": {
+    "he": "\"בני אדם מחליטים כאן מה משחררים, והשינוי הזה לא היה צריך לצאת כך\"",
+    "en": "\"Humans here decide what we ship and this change shouldn't have gone out the way it did\""
+   },
+   "url": "https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test/"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "פרנק פאלון",
+    "en": "Frank Pallone"
+   },
+   "role": {
+    "he": "חבר קונגרס",
+    "en": "US congressman"
+   },
+   "text": {
+    "he": "\"הציבור האמריקאי רוצה שהקונגרס יקבע כללי דרך ל-AI\"",
+    "en": "\"The American people want Congress to establish rules of the road for AI\""
+   },
+   "url": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "גרג ברוקמן",
+    "en": "Greg Brockman"
+   },
+   "role": {
+    "he": "נשיא OpenAI",
+    "en": "OpenAI president"
+   },
+   "text": {
+    "he": "\"המדד העסקי החשוב ביותר שלנו יהיה ההכנסות\"",
+    "en": "\"Our most important business metric will be top-line revenue\""
+   },
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+  },
+  {
+   "time": "2026-12-28",
+   "who": {
+    "he": "מארק גורדון",
+    "en": "Mark Gordon"
+   },
+   "role": {
+    "he": "מושל ויומינג",
+    "en": "Wyoming governor"
+   },
+   "text": {
+    "he": "על המתקפות: \"חקירה מתמשכת, עדיין בשלב הגילוי\"",
+    "en": "On the attacks: \"an ongoing investigation, still in the discovery phase\""
+   },
+   "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+  },
+  {
+   "time": "2026-12-28",
+   "who": {
+    "he": "דונלד טראמפ",
+    "en": "Donald Trump"
+   },
+   "role": {
+    "he": "נשיא ארה\"ב",
+    "en": "US president"
+   },
+   "text": {
+    "he": "\"אני לא הולך לחתום על החוק, כי הוא לא נחוץ\"",
+    "en": "\"I am not going to sign... because it is not necessary\""
+   },
+   "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+  },
+  {
+   "time": "2026-12-27",
+   "who": {
+    "he": "סאטיה נאדלה",
+    "en": "Satya Nadella"
+   },
+   "role": {
+    "he": "מנכ\"ל מיקרוסופט",
+    "en": "Microsoft CEO"
+   },
+   "text": {
+    "he": "\"לפעמים אני תופס את עצמי תוהה אם כל זה באמת ישאיר אנשים במצב טוב יותר\"",
+    "en": "\"I sometimes catch myself wondering whether any of this will actually leave people better off\""
+   },
+   "url": "https://ai.info/news/satya-nadella-questions-ai-benefits"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-30",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 136.67,
+    "chg": -3.44,
+    "pct": -2.46
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 153.37,
+    "chg": 3.03,
+    "pct": 2.02
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 705.19,
+    "chg": -16.88,
+    "pct": -2.34
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 278.39,
+    "chg": -3.36,
+    "pct": -1.19
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 462.17,
+    "chg": 0.33,
+    "pct": 0.07
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Geoffrey Hinton",
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "outlet": "ABC · This Week",
+   "date": "2026-12-27",
+   "title": {
+    "he": "\"צ'רנוביל של AI ב-2027\": הינטון מזהיר ודורש לנעול את המודלים",
+    "en": "\"An AI Chernobyl in 2027\": Hinton warns and wants models locked down"
+   },
+   "youtube": "JB5VULMRP5I",
+   "url": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+   "color": "red"
+  },
+  {
+   "who": "Jensen Huang",
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "outlet": "No Priors",
+   "date": "2026-12-22",
+   "title": {
+    "he": "\"נשכיר, לא נמכור\": הואנג בראיון הראשון מאז שחזר ל-Nvidia",
+    "en": "\"Renting, not selling\": Huang's first interview since returning to Nvidia"
+   },
+   "youtube": "RW2ExRs1U3o",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+   "color": "green"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-30/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-30"
+  }
+ ]
+}
