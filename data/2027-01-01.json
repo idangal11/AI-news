@@ -1,0 +1,696 @@
+{
+ "date": "2027-01-01",
+ "headline": {
+  "he": "ה-NSA: ה-AI כבר שובר הצפנות נפוצות, אנתרופיק הדפה מתקפות ומאסק מגיב",
+  "en": "NSA: AI can already break common encryption, Anthropic fends off attacks, Musk responds"
+ },
+ "sub": {
+  "he": "סוכני AI מצאו חור בן 26 שנה בלינוקס, גוגל משתווה ל-Nvidia בשבבים ומניות ה-AI סיימו את 2026 באדום",
+  "en": "AI agents find a 26-year-old Linux hole, Google catches Nvidia on chips and AI stocks end 2026 red"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "הצפנה בסכנה: ה-NSA מפרסם רשימת שיטות שה-AI כבר יודע לשבור",
+    "en": "Encryption at risk: the NSA lists methods AI can already break"
+   },
+   "summary": {
+    "he": "חמש סוכנויות אמריקאיות קוראות לחברות להחליף מהר מהמתוכנן שיטות הצפנה נפוצות, כולל P-256 שמגן על חלק גדול מהאינטרנט. את החולשות מצאו מודלים שעוד לא שוחררו של OpenAI ואנתרופיק. NIST תפסיק לאשר את השיטות האלה בסוף 2027. בכיר בממשל: \"זה משמעותי מאוד\"",
+    "en": "Five US agencies urge companies to replace common encryption faster than planned, including P-256, which protects much of the web. Unreleased OpenAI and Anthropic models found the weaknesses. NIST will stop approving these methods after 2027. A senior official: \"This is very significant.\""
+   },
+   "image": "https://media.thenextweb.com/2026/12/nsa-headquarters-fort-meade-night.jpg",
+   "big": {
+    "value": "P-256",
+    "label": {
+     "he": "ההצפנה הנפוצה שנכנסה לרשימה",
+     "en": "the common curve now on the list"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "\"נמנענו מפריצה\": אנתרופיק הדפה מתקפות באותו שבוע שבו גוגל נפרצה",
+    "en": "\"We avoided being compromised\": Anthropic fended off attacks the week Google was breached"
+   },
+   "summary": {
+    "he": "אנתרופיק אישרה שניסו לפרוץ אליה סביב חג המולד, בלי שום גניבה של קוד, נתונים או משקלות. דריו אמודאי הודיע שאבטחה תהיה העדיפות הראשונה של החברה ב-2027, גם אם זה יאט את פיתוח המודלים",
+    "en": "Anthropic confirmed failed break-in attempts around Christmas, with no code, data or weights taken. Dario Amodei says security will be the company's top priority in 2027, even if it slows model work."
+   },
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+   "big": {
+    "value": "0",
+    "label": {
+     "he": "קבצים שנגנבו מאנתרופיק",
+     "en": "files stolen from Anthropic"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "BleepingComputer",
+      "en": "BleepingComputer"
+     },
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "אנשים",
+    "en": "People"
+   },
+   "title": {
+    "he": "מאסק: \"מספר מיקרוסקופי\" של דוגמאות Claude, והגישה כבר חזרה",
+    "en": "Musk: a \"microscopic number\" of Claude examples, and access is back"
+   },
+   "summary": {
+    "he": "אחרי הדיווח שמהנדסי SpaceX אימנו את Grok על Claude, מאסק טוען שמדובר בשבריר זניח מתוך כ-130 טריליון טוקנים, ושהסכסוך עם אנתרופיק נפתר תוך ימים. לפי הדיווח, הפרויקט נעצר אחרי 100 אלף דוגמאות מתוך מיליון",
+    "en": "After reports that SpaceX engineers trained Grok on Claude, Musk says it was a tiny fraction of about 130 trillion tokens and the dispute was settled within days. The project reportedly stopped at 100,000 of a planned million examples."
+   },
+   "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1769083722492-e3f4391e-103a-400d-ae3b-5508232fc630-sz8a7.webp&v=2",
+   "big": {
+    "value": "100K",
+    "label": {
+     "he": "דוגמאות נאספו לפני שהפרויקט נעצר",
+     "en": "examples before the project stopped"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Hindu",
+      "en": "The Hindu"
+     },
+     "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece"
+    },
+    {
+     "label": {
+      "he": "Analytics India",
+      "en": "Analytics India"
+     },
+     "url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "סוכנים",
+    "en": "Agents"
+   },
+   "title": {
+    "he": "26 שנה בלי שאיש שם לב: סוכני AI מצאו חור אבטחה בלינוקס",
+    "en": "Unnoticed for 26 years: AI agents find a Linux security hole"
+   },
+   "summary": {
+    "he": "חברת Wakefield הפעילה סוכני AI שמצאו חולשה ב-glibc שמאפשרת לכל משתמש רגיל להשתלט על המחשב. זה עובד על Debian, Ubuntu, Red Hat ועוד. עלות קוד התקיפה: \"כמה סנטים\". תיקון כבר זמין",
+    "en": "Wakefield's AI agents found a glibc flaw that lets any ordinary user take over the machine. It works on Debian, Ubuntu, Red Hat and more. The attack code cost \"a couple of cents\". A fix is already out."
+   },
+   "image": "https://media.thenextweb.com/2026/12/server-racks-network-cables-green-lights-dark.jpg",
+   "big": {
+    "value": "26",
+    "label": {
+     "he": "שנים שהחולשה הסתתרה",
+     "en": "years the flaw hid"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "שבבים",
+    "en": "Chips"
+   },
+   "title": {
+    "he": "כתף אל כתף עם Nvidia: גוגל תייצר ב-2027 כמעט אותה כמות שבבי AI",
+    "en": "Neck and neck with Nvidia: Google will make almost as many AI chips in 2027"
+   },
+   "summary": {
+    "he": "לפי רויטרס, TSMC ושאר היצרנים יבנו לגוגל כמעט כמו ל-Nvidia. JPMorgan צופה זינוק ל-9.5 מיליון שבבי TPU. אבל יש מלכוד: השבב החדש של Nvidia חזק כמעט פי 3 באימון. אנתרופיק לבדה תקבל 17% מהשרתים",
+    "en": "Per Reuters, TSMC and others will build nearly as many chips for Google as for Nvidia. JPMorgan sees TPUs jumping to 9.5 million. The catch: Nvidia's newest chip is almost 3x faster at training. Anthropic alone gets 17% of the servers."
+   },
+   "image": "https://propakistani.pk/wp-content/uploads/2026/12/google-tpu-nvidia-ai-data-centre.jpg",
+   "big": {
+    "value": "9.5M",
+    "label": {
+     "he": "שבבי TPU צפויים ב-2027",
+     "en": "TPUs expected in 2027"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "ProPakistani",
+      "en": "ProPakistani"
+     },
+     "url": "https://propakistani.pk/2026/12/31/google-is-about-to-make-as-many-ai-chips-as-nvidia-but-theres-a-catch/"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "שוק",
+    "en": "Markets"
+   },
+   "title": {
+    "he": "סוף שנה אדום: Anthropic צנחה ב-5.7% ו-Nvidia סיימה את 2026 בירידה",
+    "en": "A red finish: Anthropic drops 5.7% and Nvidia ends 2026 down"
+   },
+   "summary": {
+    "he": "ביום המסחר האחרון של השנה כל חמש מניות ה-AI ירדו. Nvidia נפגעה מחקירת הברחת שבבים בסינגפור ומביטולי הזמנות, והנאסד\"ק איבד כ-1%",
+    "en": "On the last trading day of the year all five AI stocks fell. Nvidia was hit by a chip-smuggling case in Singapore and order cancellations, and the Nasdaq lost about 1%."
+   },
+   "big": {
+    "value": "‎-5.7%",
+    "label": {
+     "he": "Anthropic ביום האחרון של 2026",
+     "en": "Anthropic on 2026's last day"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Motley Fool",
+      "en": "Motley Fool"
+     },
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "פרטיות",
+    "en": "Privacy"
+   },
+   "title": {
+    "he": "\"תוכנת ריגול\": משתמשי Claude תובעים את אנתרופיק בגלל סריקה נסתרת",
+    "en": "\"Spyware\": Claude users sue Anthropic over hidden scanning"
+   },
+   "summary": {
+    "he": "תביעה ייצוגית שהוגשה בקליפורניה טוענת שתוכנה בשם Umber Finch בדקה את המכשירים של משתמשי Free, Pro, Max ו-Ultra בין 15 ל-27 בדצמבר. זה ההמשך לבדיקת טביעת האצבע של המכשיר שעליה אנתרופיק כבר התנצלה",
+    "en": "A proposed class action in California says software called Umber Finch checked devices of Free, Pro, Max and Ultra users between Dec 15 and 27. It follows the device-fingerprinting test Anthropic already apologized for."
+   },
+   "big": {
+    "value": "13",
+    "label": {
+     "he": "ימים של סריקה לפי התביעה",
+     "en": "days of scanning, per the suit"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "Tom's Hardware",
+      "en": "Tom's Hardware"
+     },
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "red",
+   "title": {
+    "he": "למשוך כספים עכשיו",
+    "en": "Withdraw now"
+   },
+   "text": {
+    "he": "ג'סטין דרייק: ה-AI מאיים על הצפנת BN254.",
+    "en": "Justin Drake: AI threatens BN254 crypto."
+   },
+   "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "Qwen מדברת",
+    "en": "Qwen talks"
+   },
+   "text": {
+    "he": "עליבאבא השיקה 3 מודלי קול חדשים.",
+    "en": "Alibaba launched three new voice models."
+   },
+   "url": "https://ai.info/news/alibaba-qwen-audio-4-voice-model-family"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "הרובוט הגיע הביתה",
+    "en": "The robot is home"
+   },
+   "text": {
+    "he": "1X התחילה למסור את NEO למשפחות העובדים.",
+    "en": "1X began delivering NEO to staff families."
+   },
+   "url": "https://ai.info/news/1x-neo-limited-deliveries-friends-family"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "אמני AI מאבדים קהל",
+    "en": "AI artists lose fans"
+   },
+   "text": {
+    "he": "ירידה של 66% במאזינים בספוטיפיי.",
+    "en": "A 66% drop in Spotify listeners."
+   },
+   "url": "https://ai.info/news/spotify-ai-artists-listeners-decline-december-2026"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "אזהרה בבריטניה",
+    "en": "UK warning"
+   },
+   "text": {
+    "he": "ה-FCA מזהירה מסוכני AI שמשקיעים בשבילכם.",
+    "en": "The FCA warns about AI agents that invest for you."
+   },
+   "url": "https://ai.info/news/fca-warning-ai-agents-investing-consumers"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "הבנקים בהודו מתאמנים",
+    "en": "India's banks drill"
+   },
+   "text": {
+    "he": "תרגילי סייבר מול איומי AI.",
+    "en": "Cyberattack drills against AI threats."
+   },
+   "url": "https://ai.info/news/rbi-banks-cyberattack-drills-ai-threats"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "מודל פתוח קטן",
+    "en": "A small open model"
+   },
+   "text": {
+    "he": "MiniCPM-o 5.5 שוחרר בקוד פתוח.",
+    "en": "MiniCPM-o 5.5 released with open weights."
+   },
+   "url": "https://ai.info/news/openbmb-minicpm-o-5-5-open-weights"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "השימוע נקבע",
+    "en": "Hearing set"
+   },
+   "text": {
+    "he": "5 מנכ\"לי AI בקונגרס ב-9 בפברואר.",
+    "en": "Five AI CEOs in Congress on Feb 9."
+   },
+   "url": "https://ai.info/news/house-ai-ceos-hearing-february-2027"
+  }
+ ],
+ "hot": [
+  {
+   "he": "אמודאי: אבטחה היא העדיפות הראשונה של 2027",
+   "en": "Amodei: security is the top priority for 2027",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+  },
+  {
+   "he": "NIST תפסיק לאשר את P-256 בסוף 2027",
+   "en": "NIST stops approving P-256 after 2027",
+   "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+  },
+  {
+   "he": "מ-1 בינואר: אנתרופיק מקצרת את חלון חשיפת החולשות ל-30 יום",
+   "en": "From Jan 1: Anthropic cuts its disclosure window to 30 days",
+   "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2026-12-31",
+   "who": {
+    "he": "דריו אמודאי",
+    "en": "Dario Amodei"
+   },
+   "role": {
+    "he": "מנכ\"ל אנתרופיק",
+    "en": "Anthropic CEO"
+   },
+   "text": {
+    "he": "\"נמנענו מפריצה במתקפות של השבוע הזה. התגובה הנכונה היא להגדיל מאוד את ההשקעה באבטחה\"",
+    "en": "\"We have avoided being compromised by this week's attacks\"; the right response is \"to greatly ramp up our investment in security\""
+   },
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+  },
+  {
+   "time": "2026-12-31",
+   "who": {
+    "he": "ג'סטין דרייק",
+    "en": "Justin Drake"
+   },
+   "role": {
+    "he": "חוקר אתריום",
+    "en": "Ethereum researcher"
+   },
+   "text": {
+    "he": "קורא למשוך כספים מ-Tornado Cash ו-RAILGUN \"ברגע שזה בטוח\" בגלל האיום של ה-AI",
+    "en": "Urges Tornado Cash and RAILGUN users to withdraw \"as soon as safely possible\" over AI risk"
+   },
+   "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/"
+  },
+  {
+   "time": "2026-12-30",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "\"מספר מיקרוסקופי של דוגמאות קוד מאנתרופיק הוא לא רלוונטי\"",
+    "en": "\"Some microscopic number of Anthropic coding examples is irrelevant\""
+   },
+   "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece"
+  },
+  {
+   "time": "2026-12-30",
+   "who": {
+    "he": "אלכסנדר וואנג",
+    "en": "Alexandr Wang"
+   },
+   "role": {
+    "he": "ראש ה-AI של Meta",
+    "en": "Meta AI chief"
+   },
+   "text": {
+    "he": "לעובדים: \"אני לא חושב שבני אדם טיפשים או ניתנים להחלפה\"",
+    "en": "To staff: he doesn't believe humans are \"stupid or replaceable\""
+   },
+   "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "אדי אוסמאני",
+    "en": "Addy Osmani"
+   },
+   "role": {
+    "he": "Claude Code, אנתרופיק",
+    "en": "Claude Code, Anthropic"
+   },
+   "text": {
+    "he": "\"בני אדם מחליטים כאן מה משחררים, והשינוי הזה לא היה צריך לצאת כך\"",
+    "en": "\"Humans here decide what we ship and this change shouldn't have gone out the way it did\""
+   },
+   "url": "https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test/"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "פרנק פאלון",
+    "en": "Frank Pallone"
+   },
+   "role": {
+    "he": "חבר קונגרס",
+    "en": "US congressman"
+   },
+   "text": {
+    "he": "\"הציבור האמריקאי רוצה שהקונגרס יקבע כללי דרך ל-AI\"",
+    "en": "\"The American people want Congress to establish rules of the road for AI\""
+   },
+   "url": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "גרג ברוקמן",
+    "en": "Greg Brockman"
+   },
+   "role": {
+    "he": "נשיא OpenAI",
+    "en": "OpenAI president"
+   },
+   "text": {
+    "he": "\"המדד העסקי החשוב ביותר שלנו יהיה ההכנסות\"",
+    "en": "\"Our most important business metric will be top-line revenue\""
+   },
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+  },
+  {
+   "time": "2026-12-28",
+   "who": {
+    "he": "מארק גורדון",
+    "en": "Mark Gordon"
+   },
+   "role": {
+    "he": "מושל ויומינג",
+    "en": "Wyoming governor"
+   },
+   "text": {
+    "he": "על המתקפות: \"חקירה מתמשכת, עדיין בשלב הגילוי\"",
+    "en": "On the attacks: \"an ongoing investigation, still in the discovery phase\""
+   },
+   "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-31",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 134.85,
+    "chg": -1.82,
+    "pct": -1.33
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 144.7,
+    "chg": -8.67,
+    "pct": -5.65
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 703.13,
+    "chg": -2.06,
+    "pct": -0.29
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 277.68,
+    "chg": -0.71,
+    "pct": -0.26
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 457.31,
+    "chg": -4.86,
+    "pct": -1.05
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Geoffrey Hinton",
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "outlet": "ABC · This Week",
+   "date": "2026-12-27",
+   "title": {
+    "he": "\"צ'רנוביל של AI ב-2027\": הינטון מזהיר ודורש לנעול את המודלים",
+    "en": "\"An AI Chernobyl in 2027\": Hinton warns and wants models locked down"
+   },
+   "youtube": "JB5VULMRP5I",
+   "url": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+   "color": "red"
+  },
+  {
+   "who": "Jensen Huang",
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "outlet": "No Priors",
+   "date": "2026-12-22",
+   "title": {
+    "he": "\"נשכיר, לא נמכור\": הואנג בראיון הראשון מאז שחזר ל-Nvidia",
+    "en": "\"Renting, not selling\": Huang's first interview since returning to Nvidia"
+   },
+   "youtube": "RW2ExRs1U3o",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+   "color": "green"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2026-12-31/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2026-12-31"
+  }
+ ]
+}
