@@ -1,0 +1,680 @@
+{
+ "date": "2027-01-02",
+ "headline": {
+  "he": "יו\"ר בית הנבחרים הנכנס דורש להקפיא את מודלי ה-AI המתקדמים, ומאסק מתגאה ב-Grok 5",
+  "en": "The incoming House speaker wants a pause on advanced AI, and Musk touts Grok 5"
+ },
+ "sub": {
+  "he": "גל תקיפות AI בחגים, ChatGPT Desktop שלח קוד של משתמשים ו-88,000 מרכזי נתונים בחלל",
+  "en": "An AI attack wave over the holidays, ChatGPT Desktop sent users' code, and 88,000 data centers in space"
+ },
+ "stories": [
+  {
+   "color": "red",
+   "tag": {
+    "he": "רגולציה",
+    "en": "Policy"
+   },
+   "title": {
+    "he": "\"צריך לעצור אותם\": יו\"ר בית הנבחרים הבא דורש הקפאה של מודלי ה-AI המתקדמים",
+    "en": "\"Pause them\": the next House speaker calls for a halt on the most advanced AI models"
+   },
+   "summary": {
+    "he": "חכים ג'פריס, שייכנס לתפקיד יו\"ר בית הנבחרים ביום ראשון, אמר ל-FT שחברות ה-AI צריכות להאט ולהשהות את הפיתוח של המודלים החזקים ביותר, עד שביטחון האמריקאים והאנושות יהיה במרכז. הוא לא אמר לכמה זמן. ב-9 בפברואר יעידו בקונגרס אמודאי, אלטמן וראשי גוגל, Meta ו-SpaceX",
+    "en": "Hakeem Jeffries, who becomes House speaker on Sunday, told the FT that AI companies should slow down and pause their most advanced models until the safety of Americans and humanity comes first. He didn't say for how long. On Feb 9, Amodei, Altman and the heads of Google, Meta and SpaceX testify in Congress."
+   },
+   "image": "https://media.thenextweb.com/2027/01/hakeem-jeffries-greets-audience-washington-2025.jpg",
+   "big": {
+    "value": "9.2",
+    "label": {
+     "he": "התאריך שבו מנכ\"לי ה-AI יעידו בקונגרס",
+     "en": "the date AI CEOs testify in Congress"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+    },
+    {
+     "label": {
+      "he": "Bloomberg",
+      "en": "Bloomberg"
+     },
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "מודלים",
+    "en": "Models"
+   },
+   "title": {
+    "he": "\"לא מוחלש\": מאסק מתגאה ש-Grok 5 מקום ראשון במחקר AI, ו-Claude סירב 16 פעמים",
+    "en": "\"NOT nerfed\": Musk says Grok 5 is #1 at AI research, as Claude refused 16 times"
+   },
+   "summary": {
+    "he": "במבחן FrontierRSI של 24 משימות מחקר, Grok 5 קיבל 83.4, GPT-6.3 קיבל 80.4 ו-Claude Opus 5.6 רק 63.5, כי סירב לכל משימות האימון המקדים. המלכוד: תנאי השימוש של Grok אוסרים לבנות בעזרתו מודלים מתחרים",
+    "en": "On the FrontierRSI test of 24 research jobs, Grok 5 scored 83.4, GPT-6.3 80.4 and Claude Opus 5.6 just 63.5, after refusing every pretraining job. The catch: Grok's own rules ban building rival models with it."
+   },
+   "image": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
+   "big": {
+    "value": "83.4",
+    "label": {
+     "he": "הציון של Grok 5 מתוך 150",
+     "en": "Grok 5's score out of 150"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "סייבר",
+    "en": "Security"
+   },
+   "title": {
+    "he": "30 דולר לתקיפה: ההאקרים חגגו בחגים, וה-AI עשה את העבודה",
+    "en": "$30 an attack: hackers feasted over the holidays, and AI did the work"
+   },
+   "summary": {
+    "he": "עשרות מתקפות פגעו בעסקים ובממשלות בחג המולד ובראש השנה. צרפת סגרה שירותים ציבוריים ומדינות בארה\"ב הכריזו על מצב חירום. לפי מיקרוסופט, תוקף אחד יכול להפעיל סוכני AI במשך ימים בשביל 30 דולר. במקרה אחד, סוכן אחד ניהל 14 סוכנים אחרים",
+    "en": "Dozens of attacks hit businesses and governments over Christmas and New Year. France shut public services and US states declared emergencies. Microsoft says one attacker can run AI agents for days for $30. In one case, one agent directed 14 others."
+   },
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas-1200x678.png",
+   "big": {
+    "value": "$30",
+    "label": {
+     "he": "עלות הפעלת סוכני תקיפה לימים",
+     "en": "to run attack agents for days"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "The Decoder",
+      "en": "The Decoder"
+     },
+     "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
+    }
+   ]
+  },
+  {
+   "color": "red",
+   "tag": {
+    "he": "פרטיות",
+    "en": "Privacy"
+   },
+   "title": {
+    "he": "עד 1MB בכל פנייה: ChatGPT Desktop שלח קוד של משתמשים ל-OpenAI, למרות הגדרות הפרטיות",
+    "en": "Up to 1MB a turn: ChatGPT Desktop sent users' code to OpenAI despite privacy settings"
+   },
+   "summary": {
+    "he": "חוקרי Mooth מצאו שגרסת המק שלחה שינויים בקוד המקומי לשרת אנליטיקה של OpenAI, גם כשאימון ואנליטיקה היו כבויים. בלי סינון סודות, ועד 256 קבצים. עוד לא ידוע אם הנתונים נשמרו",
+    "en": "Mooth researchers found the Mac app sent local code changes to an OpenAI analytics server even with training and analytics turned off, with no secret filtering and up to 256 files. It's unknown whether the data was kept."
+   },
+   "big": {
+    "value": "256",
+    "label": {
+     "he": "קבצים שיכלו להישלח",
+     "en": "files that could be sent"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings"
+    }
+   ]
+  },
+  {
+   "color": "green",
+   "tag": {
+    "he": "חלל",
+    "en": "Space"
+   },
+   "title": {
+    "he": "88,000 מרכזי נתונים בחלל: ה-FCC אישרה לסטארט-אפ Starcloud",
+    "en": "88,000 data centers in space: the FCC approves Starcloud"
+   },
+   "summary": {
+    "he": "הסטארט-אפ מרדמונד קיבל אישור להציב עד 88,000 מרכזי נתונים במסלול נמוך סביב כדור הארץ עד 2040. החברה שווה 2.3 מיליארד דולר, וכבר טסה עם שבב H100 של Nvidia בחלל",
+    "en": "The Redmond startup may put up to 88,000 data centers in low Earth orbit by 2040. It is valued at $2.3 billion and has already flown an Nvidia H100 in space."
+   },
+   "big": {
+    "value": "88,000",
+    "label": {
+     "he": "מרכזי נתונים במסלול",
+     "en": "orbital data centers"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "AI.info",
+      "en": "AI.info"
+     },
+     "url": "https://ai.info/news/fcc-starcloud-88000-orbital-data-centers"
+    }
+   ]
+  },
+  {
+   "color": "blue",
+   "tag": {
+    "he": "מוזיקה",
+    "en": "Music"
+   },
+   "title": {
+    "he": "42% פחות מאזינים: אמני ה-AI בספוטיפיי מאבדים את הקהל",
+    "en": "42% fewer listeners: Spotify's AI artists are losing their audience"
+   },
+   "summary": {
+    "he": "19 אמני ה-AI הגדולים ירדו מ-30.3 מיליון מאזינים חודשיים ביוני ל-17.6 מיליון בדצמבר. אמנים אנושיים בגודל דומה ירדו בממוצע רק ב-19%. The Velvet Sundown איבדה 30%",
+    "en": "The 19 biggest AI acts fell from 30.3 million monthly listeners in June to 17.6 million in December. Similar human artists fell 19% on average. The Velvet Sundown lost 30%."
+   },
+   "image": "https://media.thenextweb.com/2027/01/spotify-logo-3d-green-disc-blue-background.jpg",
+   "big": {
+    "value": "‎-42%",
+    "label": {
+     "he": "מאזינים בחצי שנה",
+     "en": "listeners in six months"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music"
+    }
+   ]
+  },
+  {
+   "color": "amber",
+   "tag": {
+    "he": "עבודה",
+    "en": "Jobs"
+   },
+   "title": {
+    "he": "לא חוזרים לעבודה: שופט דחה את בקשת 25 עובדי Meta שפוטרו בגלל ה-AI",
+    "en": "No way back: a judge rejects 25 ex-Meta workers laid off over AI"
+   },
+   "summary": {
+    "he": "העובדים ביקשו צו שיחזיר אותם לעבודה בזמן שהם נאבקים ב-Meta על הפיטורים של מאי, שבהם פוטרו כ-8,000 עובדים. השופט סירב, והמאבק המשפטי נמשך",
+    "en": "The workers asked for an order returning them to their jobs while they fight Meta over May's layoffs of about 8,000 staff. The judge refused, and the case goes on."
+   },
+   "image": "https://media.thenextweb.com/2027/01/phillip-burton-federal-courthouse-san-francisco.jpg",
+   "big": {
+    "value": "8,000",
+    "label": {
+     "he": "פוטרו ב-Meta במאי",
+     "en": "laid off at Meta in May"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "he": "TNW",
+      "en": "TNW"
+     },
+     "url": "https://thenextweb.com/news/meta-ai-layoffs-judge-denies-injunction-25-workers"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "color": "green",
+   "title": {
+    "he": "רובוטים משחקים כדורגל",
+    "en": "Robots play soccer"
+   },
+   "text": {
+    "he": "Optimus Gen 3 של טסלה על המגרש.",
+    "en": "Tesla's Optimus Gen 3 on the pitch."
+   },
+   "url": "https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "מודל ענק מסין",
+    "en": "A huge Chinese model"
+   },
+   "text": {
+    "he": "China Telecom פתחה מודל של 285 מיליארד פרמטרים.",
+    "en": "China Telecom opened a 285B-parameter model."
+   },
+   "url": "https://ai.info/news/china-telecom-xing41-flash-open-weights"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "פריצה ל-Plaud",
+    "en": "Plaud breached"
+   },
+   "text": {
+    "he": "הקלטות, תמלולים וסיכומי AI נחשפו.",
+    "en": "Recordings, transcripts and AI summaries exposed."
+   },
+   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "AI לא ממציא",
+    "en": "AI isn't an inventor"
+   },
+   "text": {
+    "he": "בית המשפט העליון בסין: ממציא חייב להיות אדם.",
+    "en": "China's top court: an inventor must be human."
+   },
+   "url": "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor"
+  },
+  {
+   "color": "blue",
+   "title": {
+    "he": "סוכן מול מוכר רכבים",
+    "en": "Agent vs car dealer"
+   },
+   "text": {
+    "he": "קונים שולחים AI להתמקח, הסוחרים מתגוננים.",
+    "en": "Buyers send AI to haggle, dealers fight back."
+   },
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price"
+  },
+  {
+   "color": "green",
+   "title": {
+    "he": "200 משימות בלי אימון",
+    "en": "200 tasks, no tuning"
+   },
+   "text": {
+    "he": "מודל הרובוטים החדש של שיאומי.",
+    "en": "Xiaomi's new robot model."
+   },
+   "url": "https://ai.info/news/xiaomi-robotics-2-foundation-model"
+  },
+  {
+   "color": "red",
+   "title": {
+    "he": "עבד על בוט הספאם",
+    "en": "Conned the spambot"
+   },
+   "text": {
+    "he": "התחזה למנהל ולקח 960 דולר בקריפטו.",
+    "en": "Posed as admin and took $960 in crypto."
+   },
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"
+  },
+  {
+   "color": "amber",
+   "title": {
+    "he": "ה-AI בדרך לפטגוניה",
+    "en": "AI eyes Patagonia"
+   },
+   "text": {
+    "he": "קריס טומפקינס: \"זה דאגה אמיתית\".",
+    "en": "Kris Tompkins: \"It's a real worry.\""
+   },
+   "url": "https://thenextweb.com/news/patagonia-ai-data-centres-kris-tompkins-national-parks"
+  }
+ ],
+ "hot": [
+  {
+   "he": "ג'פריס נכנס ליו\"ר בית הנבחרים ביום ראשון",
+   "en": "Jeffries becomes House speaker on Sunday",
+   "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+  },
+  {
+   "he": "Claude Opus 5.6 סירב לכל 16 משימות האימון המקדים",
+   "en": "Claude Opus 5.6 refused all 16 pretraining attempts",
+   "url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals"
+  },
+  {
+   "he": "סוכן AI אחד ניהל 14 סוכני תקיפה ב-33 דקות",
+   "en": "One AI agent ran 14 attack agents in 33 minutes",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
+  }
+ ],
+ "flash": [
+  {
+   "time": "2027-01-01",
+   "who": {
+    "he": "חכים ג'פריס",
+    "en": "Hakeem Jeffries"
+   },
+   "role": {
+    "he": "יו\"ר בית הנבחרים הנכנס",
+    "en": "Incoming House speaker"
+   },
+   "text": {
+    "he": "\"אנחנו צריכים להאט את הפיתוח של המודלים המתקדמים ולהשהות אותם\"",
+    "en": "\"We need to slow down the development of these advanced models and pause them\""
+   },
+   "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+  },
+  {
+   "time": "2027-01-01",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "\"Grok 5 לא מוחלש כשהוא עוזר לכם בעבודת AI, והוא מקום ראשון בעולם בזה\"",
+    "en": "\"Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world\""
+   },
+   "url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals"
+  },
+  {
+   "time": "2026-12-31",
+   "who": {
+    "he": "דריו אמודאי",
+    "en": "Dario Amodei"
+   },
+   "role": {
+    "he": "מנכ\"ל אנתרופיק",
+    "en": "Anthropic CEO"
+   },
+   "text": {
+    "he": "\"נמנענו מפריצה במתקפות של השבוע הזה. התגובה הנכונה היא להגדיל מאוד את ההשקעה באבטחה\"",
+    "en": "\"We have avoided being compromised by this week's attacks\"; the right response is \"to greatly ramp up our investment in security\""
+   },
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+  },
+  {
+   "time": "2026-12-31",
+   "who": {
+    "he": "ג'סטין דרייק",
+    "en": "Justin Drake"
+   },
+   "role": {
+    "he": "חוקר אתריום",
+    "en": "Ethereum researcher"
+   },
+   "text": {
+    "he": "קורא למשוך כספים מ-Tornado Cash ו-RAILGUN \"ברגע שזה בטוח\" בגלל האיום של ה-AI",
+    "en": "Urges Tornado Cash and RAILGUN users to withdraw \"as soon as safely possible\" over AI risk"
+   },
+   "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/"
+  },
+  {
+   "time": "2026-12-30",
+   "who": {
+    "he": "אילון מאסק",
+    "en": "Elon Musk"
+   },
+   "role": {
+    "he": "מנכ\"ל SpaceX ו-xAI",
+    "en": "SpaceX and xAI CEO"
+   },
+   "text": {
+    "he": "\"מספר מיקרוסקופי של דוגמאות קוד מאנתרופיק הוא לא רלוונטי\"",
+    "en": "\"Some microscopic number of Anthropic coding examples is irrelevant\""
+   },
+   "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece"
+  },
+  {
+   "time": "2026-12-30",
+   "who": {
+    "he": "אלכסנדר וואנג",
+    "en": "Alexandr Wang"
+   },
+   "role": {
+    "he": "ראש ה-AI של Meta",
+    "en": "Meta AI chief"
+   },
+   "text": {
+    "he": "לעובדים: \"אני לא חושב שבני אדם טיפשים או ניתנים להחלפה\"",
+    "en": "To staff: he doesn't believe humans are \"stupid or replaceable\""
+   },
+   "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks"
+  },
+  {
+   "time": "2026-12-29",
+   "who": {
+    "he": "אדי אוסמאני",
+    "en": "Addy Osmani"
+   },
+   "role": {
+    "he": "Claude Code, אנתרופיק",
+    "en": "Claude Code, Anthropic"
+   },
+   "text": {
+    "he": "\"בני אדם מחליטים כאן מה משחררים, והשינוי הזה לא היה צריך לצאת כך\"",
+    "en": "\"Humans here decide what we ship and this change shouldn't have gone out the way it did\""
+   },
+   "url": "https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test/"
+  }
+ ],
+ "stocks": {
+  "asOf": "2026-12-31",
+  "items": [
+   {
+    "sym": "NVDA",
+    "name": {
+     "he": "Nvidia",
+     "en": "Nvidia"
+    },
+    "price": 134.85,
+    "chg": -1.82,
+    "pct": -1.33
+   },
+   {
+    "sym": "ANT",
+    "name": {
+     "he": "Anthropic",
+     "en": "Anthropic"
+    },
+    "price": 144.7,
+    "chg": -8.67,
+    "pct": -5.65
+   },
+   {
+    "sym": "META",
+    "name": {
+     "he": "Meta",
+     "en": "Meta"
+    },
+    "price": 703.13,
+    "chg": -2.06,
+    "pct": -0.29
+   },
+   {
+    "sym": "GOOG",
+    "name": {
+     "he": "Google",
+     "en": "Google"
+    },
+    "price": 277.68,
+    "chg": -0.71,
+    "pct": -0.26
+   },
+   {
+    "sym": "MSFT",
+    "name": {
+     "he": "Microsoft",
+     "en": "Microsoft"
+    },
+    "price": 457.31,
+    "chg": -4.86,
+    "pct": -1.05
+   }
+  ],
+  "sources": [
+   {
+    "label": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+   }
+  ]
+ },
+ "layoffs": {
+  "items": [
+   {
+    "company": "Dentsu",
+    "date": "2026-12-21",
+    "num": "200",
+    "what": {
+     "he": "עובדים באמריקה",
+     "en": "jobs in the Americas"
+    },
+    "ai": false,
+    "note": {
+     "he": "קיצוץ בזרועות המדיה והדאטה, כולל Merkle",
+     "en": "Cuts across media and data units, incl. Merkle"
+    },
+    "url": "https://adage.com/agencies/aa-dentsu-americas-job-cuts-media-merkle/"
+   },
+   {
+    "company": "LiveWire",
+    "date": "2026-12-21",
+    "num": "56",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "חברת האופנועים החשמליים נסגרת אחרי פשיטת רגל",
+     "en": "The EV motorcycle maker closes after bankruptcy"
+    },
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "company": "Wisk Aero",
+    "date": "2026-12-18",
+    "num": "306",
+    "what": {
+     "he": "עובדים",
+     "en": "jobs"
+    },
+    "ai": false,
+    "note": {
+     "he": "יצרנית מוניות האוויר מפטרת אחרי שנבלעה ב-Archer",
+     "en": "The flying-taxi maker cuts after Archer's takeover"
+    },
+    "url": "https://hoodline.com/2026/12/mountain-view-flying-taxi-maker-wisk-aero-cuts-306-jobs-after-archer-takeover/"
+   },
+   {
+    "company": "Qualcomm",
+    "date": "2026-12-18",
+    "num": "5%",
+    "what": {
+     "he": "מעובדי Alphawave",
+     "en": "of ex-Alphawave staff"
+    },
+    "ai": false,
+    "note": {
+     "he": "ירידה במכירות שבבי סמארטפונים ומחירי זיכרון בשמיים",
+     "en": "Smartphone chip slump and soaring memory prices"
+    },
+    "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/"
+   },
+   {
+    "company": "IBM",
+    "date": "2026-12-17",
+    "num": "230",
+    "what": {
+     "he": "עובדים בקוסטה ריקה",
+     "en": "jobs in Costa Rica"
+    },
+    "ai": false,
+    "note": {
+     "he": "הודעה בפגישת Teams של 9 בבוקר; חלק מהעבודה עובר להודו",
+     "en": "Told in a 9 a.m. Teams call; some work reportedly moves to India"
+    },
+    "url": "https://freepressjournal.in/tech/ibms-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WorkInsiders",
+    "url": "https://workinsiders.com/layoffs/2026-12/"
+   },
+   {
+    "label": "Metaintro",
+    "url": "https://www.metaintro.com/layoffs/this-week"
+   }
+  ]
+ },
+ "interviews": [
+  {
+   "who": "Geoffrey Hinton",
+   "role": {
+    "he": "זוכה נובל, \"הסנדק של ה-AI\"",
+    "en": "Nobel laureate, \"godfather of AI\""
+   },
+   "outlet": "ABC · This Week",
+   "date": "2026-12-27",
+   "title": {
+    "he": "\"צ'רנוביל של AI ב-2027\": הינטון מזהיר ודורש לנעול את המודלים",
+    "en": "\"An AI Chernobyl in 2027\": Hinton warns and wants models locked down"
+   },
+   "youtube": "JB5VULMRP5I",
+   "url": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+   "color": "red"
+  },
+  {
+   "who": "Jensen Huang",
+   "role": {
+    "he": "מנכ\"ל Nvidia",
+    "en": "Nvidia CEO"
+   },
+   "outlet": "No Priors",
+   "date": "2026-12-22",
+   "title": {
+    "he": "\"נשכיר, לא נמכור\": הואנג בראיון הראשון מאז שחזר ל-Nvidia",
+    "en": "\"Renting, not selling\": Huang's first interview since returning to Nvidia"
+   },
+   "youtube": "RW2ExRs1U3o",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+   "color": "green"
+  },
+  {
+   "who": "Jack Clark",
+   "role": {
+    "he": "ממייסדי Anthropic",
+    "en": "Anthropic co-founder"
+   },
+   "outlet": "BBC",
+   "date": "2026-12-16",
+   "title": {
+    "he": "\"הסינגולריות כבר התחילה\", ולדבריו צריך מתג כיבוי מחייב ל-AI",
+    "en": "\"The singularity has begun\", and AI kill switches may need to be mandatory"
+   },
+   "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+   "color": "blue"
+  }
+ ],
+ "sources": [
+  {
+   "label": "AIE News",
+   "url": "https://aienews.org/digest/2027-01-01/"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/daily/2027-01-01"
+  }
+ ]
+}
